@@ -1,113 +1,5 @@
 [
  {
-  "id": "tm-Z698xZC2Z1k3b_k8E",
-  "cat": "music",
-  "title": "Pa Sheehy - The Magic We Found Tour",
-  "date": "2026-12-02",
-  "time": "Mi 20:00",
-  "loc": "Kranhalle, Munich",
-  "ig": "",
-  "igUrl": "https://www.ticketmaster.de/event/pa-sheehy-the-magic-we-found-tour-tickets/498646427?language=en-us",
-  "desc": "Music · Rock in Kranhalle. Tickets & Infos über Ticketmaster.",
-  "img": "https://s1.ticketm.net/dam/a/fc4/4c22c3e3-4ec8-418a-8d76-c8da85487fc4_TABLET_LANDSCAPE_LARGE_16_9.jpg"
- },
- {
-  "id": "se-c655d98400",
-  "cat": "popup",
-  "title": "Salsa Wednesday Social",
-  "date": "2026-12-02",
-  "time": "Dec 2, 9:00 PM",
-  "loc": "Salsa OnStage, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Salsa%20Wednesday%20Social",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEC1mz-HXX6p3l9PoO-YJlZnqEfU8UjL3VZQ9ZKyUDKkzyeGshLbv1OZN-qpPZzch0KlBd-VIMK0daflI"
- },
- {
-  "id": "se-7c0519b0ce",
-  "cat": "popup",
-  "title": "Open House",
-  "date": "2026-12-02",
-  "time": "Dec 2, 6:00 PM",
-  "loc": "Bellevue di Monaco, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Open%20House",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1N9rHgZNum6cNtAvTQPRm2yu0riNLwv6msNaJelqpfo1wUAZrrDYmekjyjRozCBuydxeN_V482IHXg2Y"
- },
- {
-  "id": "se-28ba667d2c",
-  "cat": "popup",
-  "title": "Dialogcafé",
-  "date": "2026-12-02",
-  "time": "Dec 2, 6:00 PM",
-  "loc": "Kulturzentrum LUISE, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Dialogcaf%C3%A9",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8pv2Jv98WGrHxA-9hWVC76iBkb6aEHbi7szVHRDxVpdo6iEmGiUpjE9CQLA_GMl0FMNWf5XiKAMHwkT8"
- },
- {
-  "id": "pk-1de23edfa2",
-  "cat": "popup",
-  "title": "Get a Grip on the Cold: Ice Bathing Session",
-  "date": "2026-12-02",
-  "time": "Mi 10:00",
-  "loc": "Atelierstraße 24, München-Berg am Laim",
-  "ig": "",
-  "igUrl": "https://luma.com/age-mt6w",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/api-uploads/wx/9a0c3a6b-9ff2-4569-a183-7e343b141cbb.jpg"
- },
- {
-  "id": "pk-dec5605047",
-  "cat": "popup",
-  "title": "Meet the Israeli Founders @ Sports Tech Nation",
-  "date": "2026-12-02",
-  "time": "Mi 17:00",
-  "loc": "München, Germany",
-  "ig": "",
-  "igUrl": "https://luma.com/mjwfg4dl",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/f4/e667dcdd-9368-4de1-bd8e-765e7b5da6d3.png"
- },
- {
-  "id": "pk-158474e2c7",
-  "cat": "popup",
-  "title": "FUTUREPYNK Revival 🩷",
-  "date": "2026-12-02",
-  "time": "Mi 18:30",
-  "loc": "Agnes-Pockels-Bogen 1, München",
-  "ig": "",
-  "igUrl": "https://luma.com/mtpf7k20",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/es/162f69cb-8049-4781-9113-161bb65cd344.jpg"
- },
- {
-  "id": "pk-0c12df2362",
-  "cat": "popup",
-  "title": "Munich Hardware Meetup",
-  "date": "2026-12-02",
-  "time": "Mi 18:30",
-  "loc": "München, Germany",
-  "ig": "",
-  "igUrl": "https://luma.com/j32ocumh",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/ed/e87875bf-0b0b-4e2d-bd6d-c9282a99fa51.png"
- },
- {
-  "id": "pk-9f00f03d44",
-  "cat": "popup",
-  "title": "Airplane Mode",
-  "date": "2026-12-02",
-  "time": "Mi 19:00",
-  "loc": "Schellingstraße 3, München",
-  "ig": "",
-  "igUrl": "https://luma.com/gjbwtg3x",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/gv/5f7663cc-8eb1-4773-bcbe-22fef423de98.jpg"
- },
- {
   "id": "tm-Z698xZC2Z1kbSGyA6",
   "cat": "music",
   "title": "WesGhost - If It's Not Forever",
@@ -132,18 +24,6 @@
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRePTbi_Y8JCiSsddRI6x0QqCFoExzwqdjx9p28YcEQ3pi-lxvRCDC0hxypfHcF3Ws3olfWwVa_qJ92xzE"
  },
  {
-  "id": "se-b1f5fe1091",
-  "cat": "popup",
-  "title": "Thinknet 6G Summit",
-  "date": "2026-12-03",
-  "time": "Dec 3, 12:00 AM",
-  "loc": "Design Offices München Macherei, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Thinknet%206G%20Summit",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_n68JxQbX4fqlPWLNWxd7OkQmJlSYhjIkhZ9yqTnctJQq28pQjKFCv5mhxHNBs8fHH0j1Tp5-foVDCHg"
- },
- {
   "id": "se-bcbaec5e2e",
   "cat": "music",
   "title": "Travelers and Locals Meetup",
@@ -154,6 +34,18 @@
   "igUrl": "https://www.google.com/search?q=Travelers%20and%20Locals%20Meetup",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkyW53wPjbWPDEIJSktz46Iylppi9QBdVlu3bUeIzjAnezBPlcvz0B6nAM1TYi7qqQPXcQB_IjLtTMbUU"
+ },
+ {
+  "id": "se-643bf66145",
+  "cat": "popup",
+  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
+  "date": "2026-12-03",
+  "time": "Dec 3, 9:00 PM",
+  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
  },
  {
   "id": "se-717716ea49",
@@ -177,67 +69,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Bellevue%20Laufgruppe",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEn1f7c-Q0C_quxgqXM_r0n6PGnow1acT3AIVDBJGyEbphmplOxw-mc8408OIQkyorBmrqYLu5cqffDV0"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRmrwZxYOmA7RgErPinjY9OW_kBiwyEeAxzZN4FCeqbpExmg0Fd59hm_z3TAPIXwHMGmOgpeusif8NtdA"
  },
  {
-  "id": "se-818170a401",
+  "id": "se-fa9c15c76d",
   "cat": "popup",
-  "title": "MUNIQUE DANÇA FORRÓ",
+  "title": "Munique Dança Forró",
   "date": "2026-12-03",
   "time": "Dec 3, 7:00 PM",
   "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=MUNIQUE%20DAN%C3%87A%20FORR%C3%93",
+  "igUrl": "https://www.google.com/search?q=Munique%20Dan%C3%A7a%20Forr%C3%B3",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9YhsK_MjZgxmkyvFMUc2tvA6w5oFtkntS3JwiudOHlz0q9NNaArx7lLe_7gTphwtgdeFEUOC8urxed9s"
- },
- {
-  "id": "se-93a9fbb4ea",
-  "cat": "popup",
-  "title": "Queeramnesty",
-  "date": "2026-12-03",
-  "time": "Dec 3, 7:15 PM",
-  "loc": "Sub - Queer/Gay Communication- and Culture Centre, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Queeramnesty",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWaqSYELI9XXEPeh9R22xRuUceIIOoXx0IEHqUVbaLEUoCGlkvHAR6jBPLybaT5D7gUPtCW1kUZr3APLM"
- },
- {
-  "id": "se-3ca6954b8a",
-  "cat": "popup",
-  "title": "paint your bear",
-  "date": "2026-12-03",
-  "time": "Dec 3, 7:00 PM",
-  "loc": "lieberscholli - space for art, club and culture, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=paint%20your%20bear",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmP2TtK7r54D5XN6ctjbq1e0VHtsY_j7PzlSYqeWSw6r6Fs9ESJD3cJdH_0GpU5pV1l8a-eEYdfV7V1Y0"
- },
- {
-  "id": "pk-21198c56d9",
-  "cat": "gastro",
-  "title": "EATALY VINO FESTIVAL - Essen, Wein & Musik",
-  "date": "2026-12-03",
-  "time": "Do",
-  "loc": "Eataly München",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/eataly-vino-festival-essen-wein-musik-tickets-1997701472882",
-  "desc": "Genieße zahlreiche Weine, köstliches italienisches Essen und Musik in der Eataly Enoteca.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188544598%2F1350960294163%2F1%2Foriginal.20260709-153251?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fe8f4788c3b0697430bf9df547d987b3"
- },
- {
-  "id": "pk-14daafcbd2",
-  "cat": "music",
-  "title": "VYNE GOES AFTER WORK",
-  "date": "2026-12-03",
-  "time": "Do",
-  "loc": "Graf Rumford Bar & Galerie",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/vyne-goes-after-work-tickets-2004504519979",
-  "desc": "VYNE – MATCH & VIBE  | Paint, Connect & Afro House",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197840400%2F3002267391256%2F1%2Foriginal.20261112-124425?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e56531ea705d0d1b5a54cf5b01226103"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9UTZlVXj53sZXFruO6Lg5q8j588hVcIzsKLEm2f68YfHc9E00usb2SoG3tsLEKyAunYPagOnF7VA1fIM"
  },
  {
   "id": "pk-01d7307618",
@@ -288,184 +132,64 @@
   "img": "https://s1.ticketm.net/dam/a/b32/410e23ca-ee21-4238-bdfb-ca99edcd3b32_SOURCE"
  },
  {
-  "id": "se-5db727beb4",
+  "id": "se-e01c365089",
   "cat": "biz",
-  "title": "Unternehmer Netzwerk-Event",
+  "title": "Entrepreneur Networking Event",
   "date": "2026-12-04",
   "time": "Dec 4, 6:00 PM",
   "loc": "MindMove München | Mietlocation & Studio, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Unternehmer%20Netzwerk-Event",
+  "igUrl": "https://www.google.com/search?q=Entrepreneur%20Networking%20Event",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbYwLOushT-P1JfU59_m9VE4gSSFeokESKDjI-a750mn2pHL8oJH2xBaXpYGDw7UeYI5CIBd1vLkmGJXs"
  },
  {
-  "id": "se-39855511fc",
+  "id": "se-b327b01f0b",
   "cat": "popup",
-  "title": "CONNECT. LEARN. SUPPORT.",
+  "title": "Lichterhäuschenfest",
+  "date": "2026-12-04",
+  "time": "Dec 4, 5:00 PM",
+  "loc": "Schloss Blutenburg, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Lichterh%C3%A4uschenfest",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTy4kuZ8aUvzqe60edjPlIL-C7pTHKMqimwUaAfyQqlbiFB9Nv-_0FtGcyeKve8fHjlpv-Rhi4e-fdpVw"
+ },
+ {
+  "id": "se-a1a40120a3",
+  "cat": "popup",
+  "title": "Connect. Learn. Support.",
   "date": "2026-12-04",
   "time": "Dec 4, 3:00 PM",
   "loc": "Alte Scheune - Historischer Veranstaltungsraum im Stemmerhof, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=CONNECT.%20LEARN.%20SUPPORT.",
+  "igUrl": "https://www.google.com/search?q=Connect.%20Learn.%20Support.",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo3JBJTx1UsHQ7XAvlwjF0xWw6z_oAGvcnUbyufwUL3HNNkk89L1T7GDJBLAgaHafC6ob8nq2IKFScWAc"
  },
  {
-  "id": "se-0b6460a21c",
+  "id": "se-de013f6be0",
   "cat": "popup",
-  "title": "PubCrawl München: 4 Locations",
+  "title": "Queer Gayorient Habibi Night München",
+  "date": "2026-12-04",
+  "time": "Dec 4, 11:30 PM",
+  "loc": "Mint Club München, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Queer%20Gayorient%20Habibi%20Night%20M%C3%BCnchen",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcpIxsq2j56nptaDTktvLyReXWRa7AlIzghPJOzfGYjW84roZgicWDeNmkb9Wnx2e7wPyKg5hV00cjJ8E"
+ },
+ {
+  "id": "se-580d24be36",
+  "cat": "popup",
+  "title": "PubCrawl: 4 Locations",
   "date": "2026-12-04",
   "time": "Dec 4, 8:45 PM",
   "loc": "Brunnenbuberl, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=PubCrawl%20M%C3%BCnchen%3A%204%20Locations",
+  "igUrl": "https://www.google.com/search?q=PubCrawl%3A%204%20Locations",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEKQ_DWUjSmvEQvvYt88c199rgCY5M6glmxSBEGn5WrV4KUEf11Af4oNW9Z_nNVtdHnlhyAAQSC0g2e0"
- },
- {
-  "id": "se-96e1c48277",
-  "cat": "popup",
-  "title": "Bühne frei für Ideen",
-  "date": "2026-12-04",
-  "time": "Dec 4, 3:00 PM",
-  "loc": "Stadtteilkultur 2411 e.V., Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=B%C3%BChne%20frei%20f%C3%BCr%20Ideen",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK-wGCR1gDqyfBekmwKkbh9hAzp0n5V9K04kAW1Vizk7B7z6_elCJa2BzsIGFq7umVzitcVhyZ02RyeeE"
- },
- {
-  "id": "se-df4ec71361",
-  "cat": "popup",
-  "title": "Das \"frühe\" Frauenfest",
-  "date": "2026-12-04",
-  "time": "Dec 4, 6:00 PM",
-  "loc": "Mint Club München, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Das%20%22fr%C3%BChe%22%20Frauenfest",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5BsW40pRDEA9lO4Xm_SIdYK0Anv4L1XC0eP1Uq5d3KgzgbluidjXO5lrATfbpn8YwOvpPRYhbfHeOhh4"
- },
- {
-  "id": "pk-408370de7f",
-  "cat": "music",
-  "title": "DEVITO Live in Concert!",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "Freiheitshalle",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/devito-live-in-concert-tickets-2001374273327",
-  "desc": "DEVITO Live in Concert! -  München 2026!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193739184%2F229145853881%2F1%2Foriginal.20260917-114249?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2486c65bdb0234d337c2473eddb60be5"
- },
- {
-  "id": "pk-2b74ae0d79",
-  "cat": "popup",
-  "title": "CABAres CABArei - Zijah Sokolović",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "Kulturhaus Milbertshofen",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/cabares-cabarei-zijah-sokolovic-tickets-2003873892756",
-  "desc": "Zijah Sokolović donosi CABAres CABArei u Minhen! Večer smijeha i vrhunske glume, 4.12.2026. u 20 h, Kulturhaus Milbertshofen.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196533706%2F564276857639%2F1%2Foriginal.20261025-103514?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.023&fp-y=0.515&s=b855a434aba8c75d07e4b242a5120319"
- },
- {
-  "id": "pk-d792d8dd98",
-  "cat": "music",
-  "title": "FS MEDIZIN LMU x MILCHBAR – FREITAG 4. DEZ – AB 21 UHR",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "Milchundbar",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/fs-medizin-lmu-x-milchbar-freitag-4-dez-ab-21-uhr-tickets-2005221773303",
-  "desc": "Prüfungen geschafft! 21–23 Uhr exklusiv für Medizinstudis mit Getränkespecials & Welcome Shots, ab 23 Uhr feiert die ganze Milli mit.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198484011%2F2347189009293%2F1%2Foriginal.20261122-155459?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=aecfb5e5e1ff54ed1d778c8d68dc6877"
- },
- {
-  "id": "pk-6af4f4b089",
-  "cat": "popup",
-  "title": "Fiestas de Quito en Múnich: Torneo de 40, Canelazo, pristiños y Baile",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "La Casita",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/fiestas-de-quito-en-munich-torneo-de-40-canelazo-pristinos-y-baile-tickets-2004769374165",
-  "desc": "Celebra las Fiestas de Quito en Múnich con torneo de 40, canelazo, pristiños y baile en persona.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197846610%2F2991577532406%2F1%2Foriginal.20261112-143130?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.522&fp-y=0.086&s=00a75697c5a6ea13fc194154ac2c6268"
- },
- {
-  "id": "pk-3c1986af82",
-  "cat": "music",
-  "title": "FR 04.12 • Tropical Escape @ FILMCASINO",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "Filmcasino",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/fr-0412-tropical-escape-filmcasino-tickets-2004859054401",
-  "desc": "Münchens heißeste Afro & Latino Party! Tropical Vibes, Afrobeats, Reggaeton & Hip Hop – Freitag, den 04.12 im Filmcasino.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198013384%2F1051638315133%2F1%2Foriginal.20261115-125516?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1aa1b323c82f62a14b1df4620088cc50"
- },
- {
-  "id": "pk-9d123099f3",
-  "cat": "popup",
-  "title": "King Kong Kicks • Milla •  München",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "Milla Club",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/king-kong-kicks-milla-munchen-tickets-1998874970846",
-  "desc": "Deine Playlist im Eskalationsmodus! This Sh*t hits different!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190644992%2F1755796095713%2F1%2Foriginal.20260809-123313?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=aac2e18938bda9bf0f97d2543cadfb18"
- },
- {
-  "id": "pk-093b74114f",
-  "cat": "music",
-  "title": "Mahrina & Aleksandra Live!",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "Der Balkon",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/mahrina-aleksandra-live-tickets-2004764052247",
-  "desc": "Uživajte u nezaboravnoj noći uz Mahrinu & Aleksandru Mladenovic  Uzivo, predstavlja vam Milligram Events!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197840600%2F229145853881%2F1%2Foriginal.20261112-124748?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d32c113c0c1cbf06bcf6a18224669850"
- },
- {
-  "id": "pk-1da9655dc4",
-  "cat": "popup",
-  "title": "Familienzeit-Workshop: Karten und kleine Kunstwerke",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "MIXT Kinderkunsthaus gGmbH",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/familienzeit-workshop-karten-und-kleine-kunstwerke-tickets-1986312493137",
-  "desc": "Familienzeit-Workshop: Karten und kleine Kunstwerke | Für 3- bis 6-Jährige mit erwachsener Begleitung",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F355003169%2F200674814992%2F1%2Foriginal.20220915-134526?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C800%2C400&s=3003d6e4b9b1817a7a50841b75473460"
- },
- {
-  "id": "pk-3ab64e2201",
-  "cat": "popup",
-  "title": "FS MEDIZIN LMU x MILCHBAR – FREITAG 4. DEZ – AB 21 UHR anzeigen",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "München",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/fs-medizin-lmu-x-milchbar-freitag-4-dez-ab-21-uhr-tickets-2005221773303?aff=ebdssbcategorybrowse",
-  "desc": "Über eventbrite.de gefunden.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198484011%2F2347189009293%2F1%2Foriginal.20261122-155459?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5ecbcc661d9094be0fd46e748f4bc418"
- },
- {
-  "id": "pk-299ab32b2f",
-  "cat": "music",
-  "title": "Jungle Comedy Showcase: Live English Standup",
-  "date": "2026-12-04",
-  "time": "Fr",
-  "loc": "The Jungle Comedy Club",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/jungle-comedy-showcase-live-english-standup-tickets-2003877792420",
-  "desc": "Discover the best of local and international comedians every Friday at Germany's first International Comedy Club.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189877486%2F2929601923841%2F1%2Foriginal.20260729-141819?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6ee47a581cce80b279fce6766a34aafb"
  },
  {
   "id": "pk-c6f1be647a",
@@ -504,64 +228,76 @@
   "img": "https://s1.ticketm.net/dam/a/a93/30d54e2d-64c0-4ba4-8ed4-da8e9c2f1a93_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "se-97a4f97bfa",
+  "id": "se-4a542113c1",
   "cat": "popup",
-  "title": "DevFest Munich - Munich Innovates: AI, Cloud & Beyond",
+  "title": "DevFest - Innovates: AI, Cloud & Beyond",
   "date": "2026-12-05",
   "time": "Dec 5, 9:00 AM",
   "loc": "Google Munich - Safety Engineering Center, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=DevFest%20Munich%20-%20Munich%20Innovates%3A%20AI%2C%20Cloud%20%26%20Beyond",
+  "igUrl": "https://www.google.com/search?q=DevFest%20-%20Innovates%3A%20AI%2C%20Cloud%20%26%20Beyond",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbgGze-NNwsbdsAaaP5JpfojScMdw4mOe0T3t95fEEATkg7jlzzfwn8isDzx8U-gkIG7culdOw1ft3qks"
  },
  {
-  "id": "se-a0621fe8ea",
+  "id": "se-967cce0bd3",
   "cat": "music",
-  "title": "Munich Pub Crawl – Nightlife Tour with 4 Bars & Club Entry",
+  "title": "Pub Crawl – Nightlife Tour with 4 Bars & Club Entry",
   "date": "2026-12-05",
   "time": "Dec 5, 8:45 PM",
   "loc": "Brunnenbuberl, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Munich%20Pub%20Crawl%20%E2%80%93%20Nightlife%20Tour%20with%204%20Bars%20%26%20Club%20Entry",
+  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%20%E2%80%93%20Nightlife%20Tour%20with%204%20Bars%20%26%20Club%20Entry",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqD_GjaOSEo32muG4aEyRkQOpHo7gN2pwSGvtIJLfXKdnAcfT5A6_ln9gUl_u-KBeov7VRkAhUsuo0y4I"
  },
  {
-  "id": "se-c556718132",
+  "id": "se-6371433aba",
   "cat": "popup",
-  "title": "Friending Around Munich: Meet Locals & Expats",
+  "title": "Friending Around: Meet Locals & Expats",
   "date": "2026-12-05",
   "time": "Dec 5, 7:00 PM",
   "loc": "KOOS Hotel & Apartments, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Friending%20Around%20Munich%3A%20Meet%20Locals%20%26%20Expats",
+  "igUrl": "https://www.google.com/search?q=Friending%20Around%3A%20Meet%20Locals%20%26%20Expats",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7RrVSVBYGfItCVdFWjECsfoFSyyTP-IDh6d2z-8xFLlQx4BCl7K2z4DM4x7Enze0dee5GXjdAuBuCeJE"
  },
  {
-  "id": "se-f3f0330c83",
+  "id": "se-8e45de5934",
+  "cat": "run",
+  "title": "Anagram Run Club",
+  "date": "2026-12-05",
+  "time": "Dec 5, 11:00 AM",
+  "loc": "Haus im Tal, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Anagram%20Run%20Club",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1CTrlxyo7-WG6HdWl32eZYGxRbMx2NEzcOucuUsYcwVzY-McSsamji2sHoAPrPCyMjXJhfBnMeNnjhIg"
+ },
+ {
+  "id": "se-1a1a41011b",
   "cat": "music",
-  "title": "MÜNCHEN - Asian Sensation Party - 05. DEZEMBER 2026",
+  "title": "Sweet Club Saturdays - Partying",
+  "date": "2026-12-05",
+  "time": "Dec 5, 11:00 PM",
+  "loc": "Sweet Club, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Sweet%20Club%20Saturdays%20-%20Partying",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTybJsN-EutT3PDv0GeAzb4SSWaisx1tNzp8Qy4HOtUBwgwQVF9NU_8TGqsQ6MTQkl90ewB3dZRfGLoYUE"
+ },
+ {
+  "id": "se-d30d5b6d88",
+  "cat": "popup",
+  "title": "Esta Loca Latina",
   "date": "2026-12-05",
   "time": "Dec 5, 11:00 PM",
   "loc": "Mint Club München, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=M%C3%9CNCHEN%20-%20Asian%20Sensation%20Party%20-%2005.%20DEZEMBER%202026",
+  "igUrl": "https://www.google.com/search?q=Esta%20Loca%20Latina",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ByR3OvuVX1APtk7k0_59SAjeVILZszd6S8EMVG2BHD6dr8sLdDJSL9e40BJTc82qQ5PRw5g9PySPhaA"
- },
- {
-  "id": "se-4e9106a3d1",
-  "cat": "popup",
-  "title": "Jingle & Flow | Sip & Share",
-  "date": "2026-12-05",
-  "time": "Dec 5, 4:00 PM",
-  "loc": "Reshape - Pilates Sculpt Yoga, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Jingle%20%26%20Flow%20%7C%20Sip%20%26%20Share",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjydR_FXDml-fVHauumihx0-FQ_RRfG4KjU4B3NpLcCicqvaN_U5wcRZP9NJJ7pHA8kdUDfUH6a9Yevv4"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQV9SFS1g0vlxCMg32HxlzwFiQ8zXaGX-rn4SB28jXapWZyISBrquGYVBb1-67LDv5_UpnADJSWDdHfank"
  },
  {
   "id": "se-a925fed368",
@@ -576,78 +312,6 @@
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcnXznBVUXe1FlldbzaUolbMMAwpfCtnIuSGL1yFyd-nTo490lW5eDR04mbaSpkzK523X4i7waZMlzrjk"
  },
  {
-  "id": "se-33b8b7aade",
-  "cat": "music",
-  "title": "Sweet Club Munich Saturdays - Samstag Feiern",
-  "date": "2026-12-05",
-  "time": "Dec 5, 11:00 PM",
-  "loc": "Sweet Club, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Sweet%20Club%20Munich%20Saturdays%20-%20Samstag%20Feiern",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTybJsN-EutT3PDv0GeAzb4SSWaisx1tNzp8Qy4HOtUBwgwQVF9NU_8TGqsQ6MTQkl90ewB3dZRfGLoYUE"
- },
- {
-  "id": "pk-802fe71a20",
-  "cat": "music",
-  "title": "Sweet Club Munich Saturdays - Samstag Feiern in München Maximiliansplatz",
-  "date": "2026-12-05",
-  "time": "Sa",
-  "loc": "Sweet Club",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/sweet-club-munich-saturdays-samstag-feiern-in-munchen-maximiliansplatz-tickets-1988470983239",
-  "desc": "Der Sweet Club München ist der größte Club der Stadt mit über 1.000 m², zwei Dancefloors, VIP-Lounges und einer legendären Unicorn Bar.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1016554713%2F261469835890%2F1%2Foriginal.20250425-090704?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=32ce2f52fde59cd47efd9fb29bc1d5e0"
- },
- {
-  "id": "pk-09c745a824",
-  "cat": "popup",
-  "title": "6 anni di Italiane a Monaco!!!",
-  "date": "2026-12-05",
-  "time": "Sa",
-  "loc": "Civico45 l Pasta - Pinsa - Cocktails",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/6-anni-di-italiane-a-monaco-tickets-2004757326129",
-  "desc": "Italiane a Monaco compie 6 anni!✨",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197953746%2F1990660860693%2F1%2Foriginal.20261113-230322?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a587ff6ae154ee4b0cc09ea964962781"
- },
- {
-  "id": "pk-0e7b3f90c0",
-  "cat": "music",
-  "title": "SA 05.12 • HIGHLIFE Bad Santa Edition • Filmcasino",
-  "date": "2026-12-05",
-  "time": "Sa",
-  "loc": "Filmcasino München",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/sa-0512-highlife-bad-santa-edition-filmcasino-tickets-2005563033020",
-  "desc": "HIGHLIFE – BAD SANTA EDITION! Münchens heißeste Nikolausnacht im Filmcasino. House, Afrohouse, Hip-Hop & RnB. Be naughty. Feel the HIGHLIFE!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198820325%2F2540273640331%2F1%2Foriginal.20261128-083504?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bb68031d9d849d7cba0e7219d1e46a70"
- },
- {
-  "id": "pk-9542335a05",
-  "cat": "music",
-  "title": "PIANOKIDS - für Kinder bis 6 J. - FAMILIENKONZERT im Schloss Nymphenburg!",
-  "date": "2026-12-05",
-  "time": "Sa",
-  "loc": "Johannissaal",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/pianokids-fur-kinder-bis-6-j-familienkonzert-im-schloss-nymphenburg-tickets-1993263924054",
-  "desc": "Musik live spüren und die Seele baumeln lassen – für Kinder und ihre Eltern zugleich",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188232342%2F291974768064%2F1%2Foriginal.20260705-143027?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.624&fp-y=0.382&s=9c689f04c2032381c61a03c3c528f42d"
- },
- {
-  "id": "pk-1c3ab1f149",
-  "cat": "popup",
-  "title": "MÜNCHEN - Asian Sensation Party - 05. DEZEMBER 2026 anzeigen",
-  "date": "2026-12-05",
-  "time": "Sa",
-  "loc": "München",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/munchen-asian-sensation-party-05-dezember-2026-tickets-2003938964387?aff=ebdssbcategorybrowse",
-  "desc": "Über eventbrite.de gefunden.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196632639%2F2054586278043%2F1%2Foriginal.20261026-204632?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=754b9da0701fb2f0b02c90a92052fdee"
- },
- {
   "id": "pk-152a75be4e",
   "cat": "music",
   "title": "💃 Coffee Rave: Fitness Party",
@@ -658,6 +322,30 @@
   "igUrl": "https://luma.com/929w7dyc",
   "desc": "Über luma.com gefunden.",
   "img": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-11.png"
+ },
+ {
+  "id": "pk-894ac6e3c4",
+  "cat": "popup",
+  "title": "Coffee Walk München",
+  "date": "2026-12-05",
+  "time": "Sa 10:30",
+  "loc": "Preysingstraße 18, München",
+  "ig": "",
+  "igUrl": "https://luma.com/mmnd8d91",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/uploads/0n/94b22f32-0941-4a31-be6c-3d8aeddd49f2.png"
+ },
+ {
+  "id": "pk-91a4f210e6",
+  "cat": "popup",
+  "title": "LongRun CHRISTMAS EDITION: Coucou Foodmarket × Results May Vary: Croissants et Crémants 🥐🍾",
+  "date": "2026-12-05",
+  "time": "Sa 11:00",
+  "loc": "Viktualienmarkt, Abt. VI, Pavillon Nr. 1, München",
+  "ig": "",
+  "igUrl": "https://luma.com/s7a0zt9y",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/uploads/4t/dd4c8f09-1e01-4f6c-bf28-f8b818a6fd28.png"
  },
  {
   "id": "pk-8eba2c5eb1",
@@ -708,42 +396,6 @@
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJkBQkyVtHP3izofQxT3ZlP0rFR4yvU6BaKfgZPD90QkXNHytc7e6M6rfwrPjp1HUvWlF4UOiqnF1YR8"
  },
  {
-  "id": "se-7b6bfc8a21",
-  "cat": "music",
-  "title": "Minecraft Nikolaus Party: Coding, Kinderpunsch & Lebkuchen",
-  "date": "2026-12-06",
-  "time": "Dec 6, 10:00 AM",
-  "loc": "KI Lab für Kids, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Minecraft%20Nikolaus%20Party%3A%20Coding%2C%20Kinderpunsch%20%26%20Lebkuchen",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKpE5SUuDKQw3C61ZnfYLwcP9ATjBgaZ_ofeVdSHURysarRP2RMuoJCSG3YpyqUk4PFKKOgnPoVZiiG4w"
- },
- {
-  "id": "pk-e3debf139c",
-  "cat": "music",
-  "title": "Soundtrack einer Yugend Stand-up-Musical von und mit Danko Rabrenović",
-  "date": "2026-12-06",
-  "time": "So",
-  "loc": "Seidlvilla, Kulturzentrum",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/soundtrack-einer-yugend-stand-up-musical-von-und-mit-danko-rabrenovic-tickets-2003957403539",
-  "desc": "Soundtrack einer Yugend mit Danko Rabrenovic. Musik und Geschichten aus dem ehemaligen Jugoslawien. 06.12., Seidlvilla München. 20Uhr Start.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196663555%2F253995701637%2F1%2Foriginal.20261027-082446?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c89eebb4072a3f36eb82ec9cee16ccd9"
- },
- {
-  "id": "pk-0023b4218f",
-  "cat": "popup",
-  "title": "Advent, Advent, mein Nervensystem brennt❣️",
-  "date": "2026-12-06",
-  "time": "So",
-  "loc": "Langhaarmädchen Salon",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/advent-advent-mein-nervensystem-brennt-tickets-2004655161552",
-  "desc": "Entspannter durch die Weihnachtszeit. Wie du zwischen Weihnachtsstress, Erwartungen und alten Mustern wieder bei dir ankommst.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197682511%2F2015540346473%2F1%2Foriginal.20261110-143509?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.598&fp-y=0.45&s=176a3f5907ff0065140df777dd8ba48f"
- },
- {
   "id": "pk-1a7131a27d",
   "cat": "music",
   "title": "R2R Club + Relay",
@@ -780,28 +432,28 @@
   "img": "https://s1.ticketm.net/dam/a/48b/ab1cc5dd-4e04-4c7a-b0be-09fdde6b748b_SOURCE"
  },
  {
-  "id": "se-3f41ac48b1",
+  "id": "se-df608dbe9b",
   "cat": "biz",
-  "title": "Munich Co-Founder Matching / Find your Co-Founder",
+  "title": "Co-Founder Matching / Find your Co-Founder",
   "date": "2026-12-07",
   "time": "Dec 7, 5:45 PM",
   "loc": "WERK1 - Tech-Startup Incubator, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Munich%20Co-Founder%20Matching%20/%20Find%20your%20Co-Founder",
+  "igUrl": "https://www.google.com/search?q=Co-Founder%20Matching%20/%20Find%20your%20Co-Founder",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvAKn7FnuspKFB-HRCEGxfZ-Qa9oS4S38LPIAf-dg4BRghfqgQpVyWVg5h7TilDLxNurlnDGucTtzxeP0"
  },
  {
-  "id": "pk-2dfaf54ce6",
-  "cat": "popup",
-  "title": "Moon Mics: A Moonday Comedy show",
+  "id": "se-2d9c1d7e93",
+  "cat": "run",
+  "title": "Run and Chill – Swim Hangout",
   "date": "2026-12-07",
-  "time": "Mo",
-  "loc": "The Moon Bar",
+  "time": "Dec 7, 7:30 PM",
+  "loc": "Olympic Swimming Pool, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/moon-mics-a-moonday-comedy-show-tickets-1995158062473",
-  "desc": "Get ready to laugh under the moonlight at Moon Mics: A Comedy Show - a weekly free comedy show every Monday, or as we call it Moonday!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1031944723%2F2222652815793%2F1%2Foriginal.20250515-192454?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2eaed11306c15cc0a263101b7f7ee31"
+  "igUrl": "https://www.google.com/search?q=Run%20and%20Chill%20%E2%80%93%20Swim%20Hangout",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQenlSuex46-P5VE3ViYWvZcuzaNo3N7q7deBchwDktrlyVrZxR0ECZ-U0_wip4fLqNMzfdhbmgu_JRMNA"
  },
  {
   "id": "pk-f011c179bb",
@@ -852,40 +504,16 @@
   "img": "https://s1.ticketm.net/dam/a/41e/a64ba47b-0f72-4484-ad89-f225aa34341e_SOURCE"
  },
  {
-  "id": "se-57de6d6ffa",
+  "id": "se-bd38ec1dce",
   "cat": "biz",
-  "title": "BVMID Unternehmer:DIALOG München",
+  "title": "BVMID Unternehmer:DIALOG",
   "date": "2026-12-08",
   "time": "Dec 8, 6:30 PM",
   "loc": "Munich Marriott Hotel City West, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=BVMID%20Unternehmer%3ADIALOG%20M%C3%BCnchen",
+  "igUrl": "https://www.google.com/search?q=BVMID%20Unternehmer%3ADIALOG",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHh3IogZAVgEeo6CbVBbkwltl87uxzMHul_cPbstlHXNxHH7BNkst0qDS48lvY5M_WnNFPxrzeOb6pY9M"
- },
- {
-  "id": "pk-d819a7278e",
-  "cat": "music",
-  "title": "Frauenabend live in München",
-  "date": "2026-12-08",
-  "time": "Di",
-  "loc": "Brienner Str. 39",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/frauenabend-live-in-munchen-tickets-1999786023830",
-  "desc": "Frauenabend live in München- Netzwerkabend  mit  Impulsvortrag und geführten Netzwerkrunden für Businessfrauen",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197439269%2F766799604233%2F1%2Foriginal.20261106-163910?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3f7a19b2761b9213b2647144956d45c0"
- },
- {
-  "id": "se-0739171028",
-  "cat": "biz",
-  "title": "Politics and Business Networking | Elevating Your Potential",
-  "date": "2026-12-09",
-  "time": "Dec 9, 6:00 PM",
-  "loc": "The Keg Bar, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5UNFozOwccg_8M3329j_Wd_2MCNKdsygE2uFpNgBRpS4Bl5XaTjFzx3Y5IoJGAL_10yYoC1jsZhNYwyM"
  },
  {
   "id": "se-f367f65515",
@@ -897,7 +525,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Engineering%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b0f43e4de20ee6b92d5672c/images/52sxhEnvdfeoQZlLKeDIKYmuJdzmZRxes3JIY1caibc.jpg"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2NIHRdZEBTtdBfsxIryQlZeXA5Z0AeY8ktIVXt0JnC6-HJ62CABAKcLcvSTtRObut5UA-2OW9XhzkA3I"
+ },
+ {
+  "id": "se-0739171028",
+  "cat": "biz",
+  "title": "Politics and Business Networking | Elevating Your Potential",
+  "date": "2026-12-09",
+  "time": "Dec 9, 6:00 PM",
+  "loc": "The Keg Bar, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://serpapi.com/searches/6b10df285e878b2b77018844/images/nC9K3IQsQl7pNFcettItJpeJ7D_Vf71QjTe8xg2JRvc.jpg"
  },
  {
   "id": "se-1bd420cc1b",
@@ -909,7 +549,43 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Law%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b0f43e4de20ee6b92d5672c/images/SBa9SD2A5zqopjpGW7eXo1vL_-J_IKtu7_qpm6JOjbo.jpg"
+  "img": "https://serpapi.com/searches/6b10df285e878b2b77018844/images/jTJg2yW4FiXnzbWVWd_YkfgtHZ65NKbfNmZ04HdMQQQ.jpg"
+ },
+ {
+  "id": "se-3e7ae79ddf",
+  "cat": "popup",
+  "title": "Dialogcafé",
+  "date": "2026-12-09",
+  "time": "Dec 9, 6:30 PM",
+  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Dialogcaf%C3%A9",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz-o2aBTqIahECTnCbJEfiIT_PVNUVQUtgpPnd6kfDgbFto5gC5h9Ym5WUXH3Yq0wDekB1mibGdGstpP0"
+ },
+ {
+  "id": "se-ab7b25fdfe",
+  "cat": "yoga",
+  "title": "FLUX Community Yoga",
+  "date": "2026-12-09",
+  "time": "Dec 9, 6:30 PM",
+  "loc": "FLUX, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=FLUX%20Community%20Yoga",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSGLAqSu2CGmYqrzN6wx_z6KDZ8cNZ0hT8MrZIwK1b5Arfyotf5RkFXHOwyCAXaRZwS92YKsKirWih_5I"
+ },
+ {
+  "id": "pk-37bf853776",
+  "cat": "popup",
+  "title": "How I run a company of two with Claude",
+  "date": "2026-12-09",
+  "time": "Mi 16:00",
+  "loc": "Am Tucherpark, München-Schwabing-Freimann",
+  "ig": "",
+  "igUrl": "https://luma.com/claude-xyn4",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/api-uploads/fo/7c90ef2a-561c-4f3a-ab59-11cefe3a20f5.png"
  },
  {
   "id": "se-86c9cccb9c",
@@ -936,18 +612,6 @@
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYWmf98L_q-NUIwTnExODX1z48ER_4uaZuKzxVvLdrCnyS_kl1RZp90Shyo37fkRzaGEwmofHgxldUh10"
  },
  {
-  "id": "se-aeffbb179a",
-  "cat": "popup",
-  "title": "JURAcon",
-  "date": "2026-12-10",
-  "time": "Dec 10",
-  "loc": "Kleine Olympiahalle München, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=JURAcon",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRw5Yj1_87PEAKHFqHoQrQVQ3o579y-mBnreYXJqSwI3E0hh4zW6VEAZz5GddAtEdAvFao6J6OY7C4k3c"
- },
- {
   "id": "pk-b844e5d3dc",
   "cat": "popup",
   "title": "ANÍCE. x 17:59 present: THE CHARITY PUNSCH STANDL 2026",
@@ -972,16 +636,16 @@
   "img": "https://images.lumacdn.com/uploads/wu/b6fd513d-fc65-42be-b09c-43dd852108e0.jpg"
  },
  {
-  "id": "se-5c098ad837",
-  "cat": "popup",
-  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
+  "id": "se-8209f29188",
+  "cat": "music",
+  "title": "Latin Christmas Party",
   "date": "2026-12-11",
-  "time": "Dec 11, 9:00 PM",
-  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
+  "time": "Dec 11, 7:00 PM",
+  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
+  "igUrl": "https://www.google.com/search?q=Latin%20Christmas%20Party",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7XKFnABlUqPXsHn50uphdJWR3LioGxMhTo_ndBBVtzwGEnpFIEHeOd8uBKFL7ZxKEiSCaMuR6PBnAh9s"
  },
  {
   "id": "tm-Z698xZC2Z1krp1ka8",
@@ -1032,18 +696,6 @@
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRouEqvZYk_wKjJW5efpnbdmYhchUXMacKgS7oWRsl2-H_SIt9AFy7wdS6rvOOnMug0O25M70AKi1ox7rI"
  },
  {
-  "id": "se-3023d4e389",
-  "cat": "yoga",
-  "title": "Ladies Workshop: Yoga, Cacao, Creative Expression and Real Connection",
-  "date": "2026-12-12",
-  "time": "Dec 12, 6:00 PM",
-  "loc": "Nirantara Yoga Café, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Ladies%20Workshop%3A%20Yoga%2C%20Cacao%2C%20Creative%20Expression%20and%20Real%20Connection",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4cFUNAYzs9wcNDnnKt617cE-OV10VQR9h7t1asp6OjaaUmdvLwge6hL33KcpN1CVF1nKyW6ewrpjU2zM"
- },
- {
   "id": "pk-c2acd426eb",
   "cat": "popup",
   "title": "Using Our Mind to Change Our Brain",
@@ -1080,6 +732,18 @@
   "img": "https://images.lumacdn.com/uploads/5e/b11add48-6e0d-45c6-a8c6-6a6f0cde3d01.jpg"
  },
  {
+  "id": "pk-58cf637804",
+  "cat": "popup",
+  "title": "Bin Ich Okay? Sind Wir Okay?",
+  "date": "2026-12-13",
+  "time": "So 18:30",
+  "loc": "Hans-Preißinger-Straße 8, München",
+  "ig": "",
+  "igUrl": "https://luma.com/fx7aoihr",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/uploads/74/395e2537-eb06-4d4e-8800-5d7f46df4055.png"
+ },
+ {
   "id": "tm-Z698xZC2Z1k34og3K",
   "cat": "music",
   "title": "Haaland936 - SAN TOUR | Premium Package",
@@ -1104,78 +768,6 @@
   "img": "https://s1.ticketm.net/dam/a/7cb/9fd619b3-d463-48e0-879a-7a4664fb87cb_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "pk-5304b2146f",
-  "cat": "popup",
-  "title": "Fourth UPC User Forum",
-  "date": "2026-12-16",
-  "time": "Mi",
-  "loc": "Deutsches Patent- und Markenamt",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/fourth-upc-user-forum-tickets-2003928644520",
-  "desc": "Join us in person for the Fourth UPC User Forum! We bring together UPC judges and practitioners to exchange experiences and connect!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196613952%2F1625087344663%2F1%2Foriginal.20261026-172615?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=caf84cc3dcd8f69faaf7b1b312153324"
- },
- {
-  "id": "pk-2ef369d02e",
-  "cat": "popup",
-  "title": "bratty  • w/ charli xcx & other brat coded artists • münchen",
-  "date": "2026-12-19",
-  "time": "Sa",
-  "loc": "Milla Club",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-munchen-tickets-1976653916073",
-  "desc": "the party night with songs from charli xcx and other brat coded artists",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197913946%2F3000885310945%2F1%2Foriginal.20261113-123943?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.017&fp-y=0.549&s=0bfb09c2ce1b6525ced5f591d68a924f"
- },
- {
-  "id": "pk-cdc254558d",
-  "cat": "music",
-  "title": "Good Hours Munich – Speed Friending & Afterparty | 15 Free Tickets",
-  "date": "2026-12-19",
-  "time": "Sa",
-  "loc": "794 Studio",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.com/e/good-hours-munich-speed-friending-afterparty-15-free-tickets-tickets-2005463301721",
-  "desc": "15 neue Leute kennenlernen, ein Welcome-Drink und die Good Hours Afterparty inklusive. Check-in ab 16:45 Uhr. 30 Plätze, davon 15 gratis.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198778470%2F3021622263566%2F1%2Foriginal.20261127-103635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5285fe9a6aab289bc55786310bcc5c81"
- },
- {
-  "id": "pk-37f885ff05",
-  "cat": "music",
-  "title": "\"Fürchtet Euch nicht\" (Montag)",
-  "date": "2026-12-21",
-  "time": "Mo",
-  "loc": "Herz Jesu",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/furchtet-euch-nicht-montag-tickets-2003761280931",
-  "desc": "Weihnachtskonzert der Freunde und Förderer der Münchner Philharmoniker",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198778047%2F144750851473%2F1%2Foriginal.20261127-102242?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.22&s=7a74b8b0ee85b41fd7c8a763292568e2"
- },
- {
-  "id": "pk-b67e6d55bd",
-  "cat": "music",
-  "title": "\"Fürchtet Euch nicht\" (Dienstag)",
-  "date": "2026-12-22",
-  "time": "Di",
-  "loc": "Herz Jesu",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/furchtet-euch-nicht-dienstag-tickets-2003759108433",
-  "desc": "Weihnachtskonzert der Freunde und Förderer der Münchner Philharmoniker",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198778111%2F144750851473%2F1%2Foriginal.20261127-102414?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.51&fp-y=0.205&s=e9d1dd76b33d18bac47c26100fe0b234"
- },
- {
-  "id": "pk-ce8436afc8",
-  "cat": "music",
-  "title": "HIP HOP AM MAXIMILIANSPLATZ • FR. 25.12.26 • PACHA MUNICH",
-  "date": "2026-12-25",
-  "time": "Fr",
-  "loc": "Pacha",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/hip-hop-am-maximiliansplatz-fr-251226-pacha-munich-tickets-2002383961331",
-  "desc": "Das große Hip Hop SPECIAL EVENT im PACHA MUNICH am 1. Weihnachtsfeiertag . JETZT TICKETS SICHERN",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198905400%2F1051638315133%2F1%2Foriginal.20261130-112635?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7899a1e4a1eec3198fde3319b49b7b19"
- },
- {
   "id": "tm-Z698xZC2Z16vFwqyFs",
   "cat": "music",
   "title": "NIMO: Home Sweet Home Arena Tour 2026",
@@ -1188,148 +780,16 @@
   "img": "https://s1.ticketm.net/dam/a/15a/198676be-bed2-4a71-a985-a87a1234815a_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "pk-6b49200640",
-  "cat": "music",
-  "title": "Silvestergala im Löwenbräukeller - THE GRAND NEW YEAR'S EVE",
-  "date": "2026-12-31",
-  "time": "Do",
-  "loc": "Löwenbräukeller - Das Original",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/silvestergala-im-lowenbraukeller-the-grand-new-years-eve-tickets-2003170933185",
-  "desc": "Erlebt Bayerns größte Silvestergala 2026/27 im Löwenbräukeller mit festlichem Buffet, Live-Band, DJ und einer unvergesslichen Partynacht!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195397663%2F173180874245%2F1%2Foriginal.20261008-193737?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=de0cf2f4148edd5d98bc077e56cff68d"
- },
- {
-  "id": "pk-6f628fe39c",
-  "cat": "music",
-  "title": "New Years Eve at AAHHH Penthouse",
-  "date": "2026-12-31",
-  "time": "Do",
-  "loc": "AAHHH",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/new-years-eve-at-aahhh-penthouse-tickets-2003856460616",
-  "desc": "Feiert in der exklusivsten Location Münchens ins Jahr 2027 - Hoch über den Dächern der Stadt!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196504850%2F173180874245%2F1%2Foriginal.20261024-160546?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c8072951b9116d934c27f0314b700591"
- },
- {
-  "id": "pk-6a381c6213",
-  "cat": "popup",
-  "title": "Dance With Somebody! • Indie, 80s, Pop • Silvester 26/27 • Strom München",
-  "date": "2026-12-31",
-  "time": "Do",
-  "loc": "Strom",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/dance-with-somebody-indie-80s-pop-silvester-2627-strom-munchen-tickets-1999483533072",
-  "desc": "INDE vs. 80s vs. POP - Hits!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192455083%2F539487482247%2F1%2Foriginal.20260902-094734?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=332927f3d2f3ce171308b32bade77912"
- },
- {
-  "id": "pk-80baff02ca",
-  "cat": "popup",
-  "title": "Silvester 089 Bar",
-  "date": "2026-12-31",
-  "time": "Do",
-  "loc": "089 Bar",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.com/e/silvester-089-bar-tickets-2003959684361",
-  "desc": "Das Jahr ist doch tatsächlich schon fast wieder vorbei! Und wie heißt es so schön? In München daheim, in der Welt zuhause.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196670827%2F1847642813533%2F1%2Foriginal.20261027-104839?crop=focalpoint&fit=crop&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=268a08686ddf3a8e08b492e338283b38"
- },
- {
-  "id": "pk-3b63f34d1d",
-  "cat": "music",
-  "title": "SÜDDEUTSCHLANDS EDELSTE & GRÖSSTE TÜRKISCHE SILVESTERPARTY MÜNCHEN",
-  "date": "2026-12-31",
-  "time": "Do",
-  "loc": "Kesselhaus",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/suddeutschlands-edelste-grosste-turkische-silvesterparty-munchen-tickets-1992796580216",
-  "desc": "2026 / 2027 KESSELHAUS MÜNCHEN",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198991748%2F2422984986951%2F1%2Foriginal.20261201-152158?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C5120%2C2560&s=29fc9e410dec941fbf8a781bb8919cde"
- },
- {
-  "id": "pk-8ec3d76018",
-  "cat": "music",
-  "title": "Silvesterfestival am Englischen Garten - Beginn 23 Uhr",
-  "date": "2026-12-31",
-  "time": "Do",
-  "loc": "Café Reitschule & Moro Mou (All Areas)",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/silvesterfestival-am-englischen-garten-beginn-23-uhr-tickets-2004284006417",
-  "desc": "Silvesterfestival am Englischen Garten Cafe Reitschule & Moro Mou",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197166675%2F3008720449663%2F1%2Foriginal.20261103-125806?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=67d2151c982596f27f5a6bef49c6d3d0"
- },
- {
-  "id": "pk-efbac003ea",
-  "cat": "gastro",
-  "title": "Silvester in der Altstadt Festival & Gala-Dinner 2026/27 | Winterquartier",
-  "date": "2026-12-31",
-  "time": "Do",
-  "loc": "Winterquartier",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/silvester-in-der-altstadt-festival-gala-dinner-202627-winterquartier-tickets-2004678098156",
-  "desc": "Winterquartier presents Silvester Gala Dinner & Open Air · Indoor Festival in der Münchner Altstadt",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197713707%2F419103111481%2F1%2Foriginal.20261110-201822?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e70f0d83f7e41f05c029b9f442c9ba54"
- },
- {
-  "id": "pk-213cfb6900",
-  "cat": "music",
-  "title": "Terrably Funny! English Comedy Night @Terra",
-  "date": "2027-01-03",
-  "time": "So",
-  "loc": "Terra",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/terrably-funny-english-comedy-night-terra-tickets-1989764760963",
-  "desc": "An English Comedy Open-Mic every Sunday featuring Munich's funniest, wittiest and baddest comedians",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187277158%2F2308292224493%2F1%2Foriginal.20260619-155752?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.483&s=eb91c35d7198bc5ce25a881c7f6eafcb"
- },
- {
-  "id": "pk-d6f7706a9c",
-  "cat": "gastro",
-  "title": "Faschingsauftakt der Kirnarra",
-  "date": "2027-01-05",
-  "time": "Di",
-  "loc": "Feststadl Aschheim",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/faschingsauftakt-der-kirnarra-tickets-2003908083020",
-  "desc": "Inthronisation der Kinder- und Erwachsenenprinzenpaare für die Faschingssaison 2027. Premiere des Showprogramms und klassischer Gardetänze.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F635260949%2F1760144835283%2F1%2Foriginal.20231104-233357?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=49d69884c49d6ec2bde68e88c4c7a760"
- },
- {
-  "id": "se-6d19221068",
+  "id": "se-acb4dba21e",
   "cat": "biz",
-  "title": "BVMID Unternehmer:DIALOG München | Netzwerken. Austausch. Neue Kontakte.",
+  "title": "BVMID Unternehmer:DIALOG | Netzwerken. Austausch. Neue Kontakte.",
   "date": "2027-01-12",
   "time": "Jan 12, 6:30 PM",
   "loc": "Munich Marriott Hotel City West, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=BVMID%20Unternehmer%3ADIALOG%20M%C3%BCnchen%20%7C%20Netzwerken.%20Austausch.%20Neue%20Kontakte.",
+  "igUrl": "https://www.google.com/search?q=BVMID%20Unternehmer%3ADIALOG%20%7C%20Netzwerken.%20Austausch.%20Neue%20Kontakte.",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw6JBc_cPvHEv1IpXq8O5yllgJxJdLVdPPtANoXff9K58FlGNp0lY9tzSAcRMFn0A33ZBg3JaBpoX3GxM"
- },
- {
-  "id": "pk-480359de7e",
-  "cat": "gastro",
-  "title": "EATALY VINO FESTIVAL - Essen, Wein & Musik",
-  "date": "2027-01-14",
-  "time": "Do",
-  "loc": "Eataly München",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/eataly-vino-festival-essen-wein-musik-tickets-2004377850106",
-  "desc": "Genieße zahlreiche Weine, köstliches italienisches Essen und Musik in der Eataly Enoteca.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188544598%2F1350960294163%2F1%2Foriginal.20260709-153251?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fe8f4788c3b0697430bf9df547d987b3"
- },
- {
-  "id": "pk-9839ad5959",
-  "cat": "gastro",
-  "title": "WEIN BINGO | Munich Wine Rebels",
-  "date": "2027-01-14",
-  "time": "Do",
-  "loc": "Nino's Pizza Atelier",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.co.uk/e/wein-bingo-munich-wine-rebels-tickets-2003372019640",
-  "desc": "It's Wein & Bingo Time! Wir spielen Bingo, lösen Quizfragen und genießen besten Wein!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195712234%2F313706794784%2F1%2Foriginal.20261013-180435?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fb9341b0e3158d9f0bfb0a3333d1d9e8"
  },
  {
   "id": "tm-Z698xZC2Z16v4JueZS",
@@ -1342,30 +802,6 @@
   "igUrl": "https://www.ticketmaster.de/event/levin-liam-pech-tour-2027-tickets/1566342033?language=en-us",
   "desc": "Music · Hip-Hop/Rap in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/8d6/7f34a68f-04f6-4f13-bdaf-b43c84cb18d6_TABLET_LANDSCAPE_LARGE_16_9.jpg"
- },
- {
-  "id": "pk-1539d8b365",
-  "cat": "popup",
-  "title": "UX × AI: Building the Next Operating Model for Business and Industry",
-  "date": "2027-01-21",
-  "time": "Do",
-  "loc": "Siemens Technology Center Garching",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/ux-ai-building-the-next-operating-model-for-business-and-industry-tickets-2004705131012",
-  "desc": "A curated peer-learning event for leaders, experts, and senior practitioners driving products, workflows, and transformation initiatives.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198231817%2F2056703253863%2F1%2Foriginal.20261118-110406?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.04&fp-y=0.437&s=7d7e2a1b54a58b61d74879b594a4b913"
- },
- {
-  "id": "pk-30bad669d8",
-  "cat": "popup",
-  "title": "Fachkongress",
-  "date": "2027-01-22",
-  "time": "Fr",
-  "loc": "IU Internationale Hochschule – Campus München",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/fachkongress-tickets-1998894089029",
-  "desc": "Systemische Strukturaufstellungen in Theorie und Praxis",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196274834%2F3009827575673%2F1%2Foriginal.20261021-132851?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=de0cb6db6b0ef7d090a2fb4e726c842b"
  },
  {
   "id": "tm-Z698xZC2Z16vAF8Z_v",
@@ -1392,14 +828,14 @@
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSAmQkILivX2wRWmiLfduJUrI13nCYpVjBSAs-lCyB6j6XqMIInJ1XWYyJXei5n2_hkga6sZ1WvN4Vlic"
  },
  {
-  "id": "se-4595779bd4",
+  "id": "se-3738a930a5",
   "cat": "biz",
-  "title": "Münchner Tech-Slam: Speed-Dating mit Münchner Technologie-Unternehmen",
+  "title": "Tech-Slam: Speed-Dating mit Technologie-Unternehmen",
   "date": "2027-01-26",
   "time": "Jan 26, 6:00 PM",
   "loc": "Munich Urban Colab, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=M%C3%BCnchner%20Tech-Slam%3A%20Speed-Dating%20mit%20M%C3%BCnchner%20Technologie-Unternehmen",
+  "igUrl": "https://www.google.com/search?q=Tech-Slam%3A%20Speed-Dating%20mit%20Technologie-Unternehmen",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMoqHlLHC9Ts_In8u0NYu0BgftQZMoPJ_k7EYi96Vx9roJHqUmXSlzYJt8jqoQWA_SKdQkORoaBpuUc6M"
  },
@@ -1426,18 +862,6 @@
   "igUrl": "https://www.google.com/search?q=Business%20mit%20Weitblick%20-%20Frauenabend%20meets%20Xpert%20Connect",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiW_byFC0v5Kl-V9VkHZ_y2Zc80UhHW800Vhc9E6l5IH7Qbit0cmn1PlekeSjRu1PcKpmlUUGKsWvjM7c"
- },
- {
-  "id": "pk-d0d45872d6",
-  "cat": "music",
-  "title": "THE WINTERFEST 2027 – Hip Hop, R&B & Afrohouse | Ampere München",
-  "date": "2027-01-30",
-  "time": "Sa",
-  "loc": "Ampere",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/the-winterfest-2027-hip-hop-rb-afrohouse-ampere-munchen-tickets-2004530772501",
-  "desc": "THE WINTERFEST 2027 im Ampere (Muffatwerk Muc) : Hip Hop, R&B, Afrohouse, Amapiano & Edits mit Dino Might, Sonix, Preecie, Sidekickz & Mello",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197510069%2F660092003353%2F1%2Foriginal.20261107-222844?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=492d25891f6d4dfb8eae04d132257acb"
  },
  {
   "id": "tm-Z698xZC2Z16evJ7N0E",
@@ -1488,18 +912,6 @@
   "img": "https://s1.ticketm.net/dam/a/fdd/06786171-bc08-4254-b729-64ad6e406fdd_SOURCE"
  },
  {
-  "id": "pk-a691bf863d",
-  "cat": "popup",
-  "title": "Traditionelle Medizinerball, nicht nur für Mediziner ( da nur Motto)",
-  "date": "2027-02-05",
-  "time": "Fr",
-  "loc": "Hotel Bayerischer Hof",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/traditionelle-medizinerball-nicht-nur-fur-mediziner-da-nur-motto-tickets-2004211219710",
-  "desc": "Der Ball mit über 100 Mitwirkende einizigartige Shows und tanzen, flanieren und gesehen werden",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F899843513%2F227491417329%2F1%2Foriginal.20241115-155003?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C58%2C960%2C480&s=1d4b3a115523f84a71d961fc059e679c"
- },
- {
   "id": "tm-Z698xZC2Z16v7z7yeZ",
   "cat": "music",
   "title": "Yungpalo - THE NEON TOUR",
@@ -1534,18 +946,6 @@
   "igUrl": "https://www.ticketmaster.de/event/og-lu-alle-chayas-alle-bitches-tour-2027-tickets/881841089?language=en-us",
   "desc": "Music · Hip-Hop/Rap in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/1a1/2305696e-33df-4028-9813-29f719e831a1_TABLET_LANDSCAPE_LARGE_16_9.jpg"
- },
- {
-  "id": "pk-a129243a19",
-  "cat": "music",
-  "title": "Westside Gunn Live in Munich",
-  "date": "2027-02-10",
-  "time": "Mi",
-  "loc": "Backstage Kulturzentrum",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.com/e/westside-gunn-live-in-munich-tickets-2003435828494",
-  "desc": "Westside Gunn is set to perform live in Munich feat. Smoke DZA, Brother Tom Sos, Feed The Family & DJ Relly Rell on february 10th 2027.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195856565%2F234361575136%2F1%2Foriginal.20261015-112339?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8c01cbb0d318a45302874b61b982f420"
  },
  {
   "id": "tm-Z698xZC2Z16eeZAo8o",
@@ -1594,6 +994,18 @@
   "igUrl": "https://www.ticketmaster.de/event/amble-europe-2027-tickets/691728299?language=en-us",
   "desc": "Music · Folk in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/3b2/786a8fbe-6234-42d7-9a6e-e4a07690a3b2_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+ },
+ {
+  "id": "se-a5cba9180a",
+  "cat": "popup",
+  "title": "Supreme Women & Men",
+  "date": "2027-02-13",
+  "time": "Feb 13",
+  "loc": "MTC world of fashion GmbH, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Supreme%20Women%20%26%20Men",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMOUfWGxXBD3buD3jbP9Ihr7IYLOWRaG-gfgQjikDefqAdTUJYIbn4svL1TVsCETRf3kQsO-z8BeU0RsI"
  },
  {
   "id": "tm-Z698xZC2Z16v7bfAjx",
@@ -1666,42 +1078,6 @@
   "igUrl": "https://www.ticketmaster.de/event/knox-midwest-best-tour-tickets/39938113?language=en-us",
   "desc": "Music · Rock in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/3b8/68508f11-f20d-4ac5-8053-4fa37f6563b8_SOURCE"
- },
- {
-  "id": "pk-936af7e890",
-  "cat": "music",
-  "title": "Ü60 PARTY– LEGENDEN UNTER SICH - Sa, 20.2. von 19-23 Uhr Filmcasino",
-  "date": "2027-02-20",
-  "time": "Sa",
-  "loc": "Filmcasino",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/u60-party-legenden-unter-sich-sa-202-von-19-23-uhr-filmcasino-tickets-2003943169966",
-  "desc": "München bekommt ein Event für die Generation, die Ausgehen noch richtig gelernt hat: Die Ü60 PARTY – Legenden unter sich.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196641178%2F327467203069%2F1%2Foriginal.20261026-224921?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dfa48ad2586aeedcc900ea3382c478b3"
- },
- {
-  "id": "pk-1915fd8513",
-  "cat": "popup",
-  "title": "FabLabKids: Robotik-Schnupperkurs Programmieren (5 - 8 Jahre)",
-  "date": "2027-02-20",
-  "time": "Sa",
-  "loc": "FabLab München e.V.",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/fablabkids-robotik-schnupperkurs-programmieren-5-8-jahre-tickets-2005359579485",
-  "desc": "Gewinne einen Überblick über die Roboter und das Programmieren im FabLab (Alter 5 bis 8 Jahre)",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198750020%2F120138891355%2F1%2Foriginal.20261126-163540?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=849a8dfbc0f8eecac77189ddf0462e57"
- },
- {
-  "id": "se-c2b7ba56ff",
-  "cat": "popup",
-  "title": "Community Dance",
-  "date": "2027-02-21",
-  "time": "Feb 21, 11:00 AM",
-  "loc": "Halle E, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Community%20Dance",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRLcA5YNqWDzOKAhW5vOk_vUvboD2WNld5aG-ZGf49HqpO46t87gsAGZ64EdOfOqQtyLKpfZzyqMYED_Y"
  },
  {
   "id": "tm-Z698xZC2Z16v0zA740",
@@ -1800,18 +1176,6 @@
   "img": "https://s1.ticketm.net/dam/a/648/bee96ceb-7d32-4b5d-bb15-6a8615501648_SOURCE"
  },
  {
-  "id": "pk-1d12ca3ec3",
-  "cat": "popup",
-  "title": "Enviolo Retail Training München | Season 2026-2027",
-  "date": "2027-03-09",
-  "time": "Di",
-  "loc": "Panasonic Automotive & Industrial Systems Europe GmbH",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.nl/e/enviolo-retail-training-munchen-season-2026-2027-tickets-1997677653638",
-  "desc": "Enviolo Retail Training München | Season 2026-2027",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190798653%2F3009825530456%2F1%2Foriginal.20260811-140119?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=74d4e642082d435867d4b4ed42d53fa6"
- },
- {
   "id": "tm-Z698xZC2Z1kJk_xPs",
   "cat": "music",
   "title": "oskar med k",
@@ -1836,28 +1200,16 @@
   "img": "https://s1.ticketm.net/dam/a/2aa/d423f73e-e6fb-440e-b8ee-40b25b80c2aa_SOURCE"
  },
  {
-  "id": "se-14bc6e9b4f",
+  "id": "se-262d494b70",
   "cat": "biz",
-  "title": "SHINE Female Business Summit",
+  "title": "SHINE Women’s Business Summit 2027",
   "date": "2027-03-12",
   "time": "Mar 12, 10:00 AM",
   "loc": "Kleine Olympiahalle München, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=SHINE%20Female%20Business%20Summit",
+  "igUrl": "https://www.google.com/search?q=SHINE%20Women%E2%80%99s%20Business%20Summit%202027",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdF24z96U-IuQ2UBtgg8uAvQY1rGeQmUiLs8fltSvRyx61Yd_iWJRghRSVx60A76t29d6TCmEr9hnu3m4"
- },
- {
-  "id": "pk-605b6a8004",
-  "cat": "popup",
-  "title": "Familienzeit-Workshop: Coole Collagen",
-  "date": "2027-03-12",
-  "time": "Fr",
-  "loc": "MIXT Kinderkunsthaus gGmbH",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/familienzeit-workshop-coole-collagen-tickets-2004280424704",
-  "desc": "Familienzeit-Workshop: Coole Collagen | Für 3- bis 6-Jährige mit erwachsener Begleitung",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F194650089%2F200674814992%2F1%2Foriginal.20211201-160357?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C800%2C400&s=ca0c70d9ed26f9668a8252ad81551988"
  },
  {
   "id": "tm-Z698xZC2Z1ka-ZPa_",
@@ -1884,14 +1236,14 @@
   "img": "https://s1.ticketm.net/dam/a/f5e/b7997394-7a30-4ae8-84ef-53a961644f5e_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "se-872c051779",
-  "cat": "popup",
-  "title": "The Enterprise AI Summit",
+  "id": "se-b668eee06c",
+  "cat": "biz",
+  "title": "Business Intelligence Minds 2027",
   "date": "2027-03-15",
   "time": "Mar 15",
   "loc": "Holiday Inn Munich - City Centre, an IHG Hotel, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=The%20Enterprise%20AI%20Summit",
+  "igUrl": "https://www.google.com/search?q=Business%20Intelligence%20Minds%202027",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS02NaawisG8noR_-78oFUd8hyVOEhMMVVrYcYWobStH6e1CGrTXfwkPnxJ0Xghc8daVPMN6dqGHyG024c"
  },
@@ -2160,28 +1512,28 @@
   "img": "https://s1.ticketm.net/dam/a/880/85553065-0c5c-41f3-9e33-03bff75c2880_SOURCE"
  },
  {
-  "id": "se-281b4660fa",
+  "id": "tm-Z698xZC2Z1kPoG_qM",
+  "cat": "music",
+  "title": "DO NOTHING - Friend World Eurotour",
+  "date": "2027-04-21",
+  "time": "Mi 20:00",
+  "loc": "Munich",
+  "ig": "",
+  "igUrl": "https://www.ticketmaster.de/event/do-nothing-friend-world-eurotour-tickets/951319777?language=en-us",
+  "desc": "Music · Rock in . Tickets & Infos über Ticketmaster.",
+  "img": "https://s1.ticketm.net/dam/a/714/f7eb2dd6-5959-4c55-8276-6e26af72e714_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+ },
+ {
+  "id": "se-0536c500cf",
   "cat": "popup",
-  "title": "Munich Tech Job Fair Spring 2027",
+  "title": "Tech Job Fair",
   "date": "2027-04-22",
   "time": "Apr 22, 6:00 PM",
   "loc": "Sirius Konferenzzentrum, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Munich%20Tech%20Job%20Fair%20Spring%202027",
+  "igUrl": "https://www.google.com/search?q=Tech%20Job%20Fair",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0eBDRsfo2Ck0U1Zl0OoUB1y0VmY3WiP8tKQ07rzP_CKj2Zx22AyBkdTJxW_6slgrqkLcoMh9wfzUTrzg"
- },
- {
-  "id": "pk-0c8ae8bfa1",
-  "cat": "music",
-  "title": "Munich Job Fair",
-  "date": "2027-04-22",
-  "time": "Do",
-  "loc": "meetinn Conference Center Munich Neuaubing",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.co.uk/e/munich-job-fair-tickets-1988984302591",
-  "desc": "Munich Job Fair Spring 2027 — Careers Across All Industries. Meet employers across technology, sales, marketing, HR, finance.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F992999733%2F186680860246%2F1%2Foriginal.20241226-093233?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=1103%2C0%2C5130%2C2565&s=e5d88dbca7bb268e138ce24405f882a5"
  },
  {
   "id": "tm-Z698xZC2Z1ku-q-38",
@@ -2232,18 +1584,6 @@
   "img": "https://s1.ticketm.net/dam/a/d56/9c44f9f0-a060-494d-94c9-f0de64256d56_SOURCE"
  },
  {
-  "id": "se-88b6a47996",
-  "cat": "popup",
-  "title": "Night of Electronics",
-  "date": "2027-05-13",
-  "time": "May 13",
-  "loc": "German Hunting and Fishing Museum, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Night%20of%20Electronics",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq73ZLfZarBeOtooHprQzy2LMY28UFLWdBMcDrdZaPG_LmsFmpP9VA8S-55Nk30trKCOQFWg5oxjAl7vQ"
- },
- {
   "id": "tm-Z698xZC2Z16vaeobJ7",
   "cat": "music",
   "title": "Charlotte Cardin - Midnight, mon amour Tour",
@@ -2266,18 +1606,6 @@
   "igUrl": "https://www.ticketmaster.de/event/greta-van-fleet-into-the-beginning-tickets/1124094012?language=en-us",
   "desc": "Music · Rock in Olympiahalle. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/d39/045f547d-bf0c-45fb-8b53-0723109d4d39_SOURCE"
- },
- {
-  "id": "pk-8b4cf36e1a",
-  "cat": "popup",
-  "title": "Megamarsch 100/24 München 2027",
-  "date": "2027-05-15",
-  "time": "Sa",
-  "loc": "Eichthalstraße",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/megamarsch-10024-munchen-2027-tickets-1989978590533",
-  "desc": "Sei dabei!",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194006480%2F2993409100258%2F1%2Foriginal.20260921-134410?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2f68b582688e1adfed1940cb2433316"
  },
  {
   "id": "tm-Z698xZC2Z16v8eJZr7",
@@ -2436,14 +1764,14 @@
   "img": "https://s1.ticketm.net/dam/a/442/3e0f9858-c178-4af9-906b-8e04f3ff0442_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "se-2b8ebd0c1f",
+  "id": "se-80021557ef",
   "cat": "biz",
-  "title": "HAPPY STARTUP™ – Connecting Startups, Investors & Universities",
+  "title": "Happy Startup – Connecting Startups, Investors & Universities",
   "date": "2027-06-18",
   "time": "Jun 18, 9:00 AM",
   "loc": "The Westin Grand Munich, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=HAPPY%20STARTUP%E2%84%A2%20%E2%80%93%20Connecting%20Startups%2C%20Investors%20%26%20Universities",
+  "igUrl": "https://www.google.com/search?q=Happy%20Startup%20%E2%80%93%20Connecting%20Startups%2C%20Investors%20%26%20Universities",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM3wYkbmobEXJv77IMCCWcKs0UgBCWZr-PUdqevRHmSxe5_4-tHiE_whGQjRw1S2RtArQg8VDmYwjzyvg"
  },
@@ -2520,18 +1848,6 @@
   "img": "https://s1.ticketm.net/dam/a/19e/875424a1-1ace-4e57-a098-cc1baa60f19e_SOURCE"
  },
  {
-  "id": "pk-2033ae4540",
-  "cat": "music",
-  "title": "RAVE AM SEE 2027",
-  "date": "2027-07-03",
-  "time": "Sa",
-  "loc": "Andys Seehäusl",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.de/e/rave-am-see-2027-tickets-1993264407500",
-  "desc": "DER EINZIGE RAVE AM SEE IN MÜNCHEN",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188233438%2F2368647695933%2F1%2Foriginal.20260705-150628?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=32f55c7b4470858ffcf4ffd348ea5442"
- },
- {
   "id": "tm-Z698xZC2Z1kaZayGz",
   "cat": "run",
   "title": "Stray Kids World Tour [RUN IT MUNICH]",
@@ -2566,18 +1882,6 @@
   "igUrl": "https://www.universe.com/events/nadja-benaissa-orangeblau-tour-tickets-JN390T?ref=ticketmaster",
   "desc": "Music · Pop in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/ba1/d4b9fe3b-a7ff-4f64-b42e-a5353d4e0ba1_SOURCE"
- },
- {
-  "id": "pk-ab49447ed2",
-  "cat": "popup",
-  "title": "*TERMIN VERSCHOBEN* L1NKN P4RK  @ FEIERWERK, MÜNCHEN 10.09.2027",
-  "date": "2027-09-10",
-  "time": "Fr",
-  "loc": "Feierwerk",
-  "ig": "",
-  "igUrl": "https://www.eventbrite.co.uk/e/termin-verschoben-l1nkn-p4rk-feierwerk-munchen-10092027-tickets-1983967110033",
-  "desc": "L1NKN P4RK kehren gemeinsam mit ihren Freunden Wirefall nach München zurück, um euch einen großartigen Abend voller Nu Metal und Moshpits.",
-  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178357842%2F315139782973%2F1%2Foriginal.20260224-223800?w=450&auto=format%2Ccompress&q=75&sharp=10&s=d690f27f10632dd669f64949207680a8"
  },
  {
   "id": "tm-Z698xZC2Z1k0F_aaz",
@@ -2642,12 +1946,12 @@
  {
   "id": "tm-Z698xZC2Z1kaI3v-9",
   "cat": "popup",
-  "title": "Marco Gianni - Das Fest",
+  "title": "Marco Gianni - Ein Fest",
   "date": "2027-11-15",
   "time": "Mo 20:00",
   "loc": "Alte Kongresshalle, Munich",
   "ig": "",
-  "igUrl": "https://www.ticketmaster.de/event/marco-gianni-das-fest-tickets/268481857?language=en-us",
+  "igUrl": "https://www.ticketmaster.de/event/marco-gianni-ein-fest-tickets/268481857?language=en-us",
   "desc": "Arts & Theatre · Comedy in Alte Kongresshalle. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/22f/9ae4a7e0-8029-473a-98e7-16105ec9c22f_SOURCE"
  },
