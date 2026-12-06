@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-05T12:47:33.123Z",
+  "generatedAt": "2026-12-06T12:45:37.946Z",
   "curated": 106,
   "osm": 800,
-  "total": 859
+  "total": 860
  },
  "places": [
   {
@@ -10351,6 +10351,32 @@
    "osm": true
   },
   {
+   "id": "osm-n764072885",
+   "type": "restaurant",
+   "name": "ALEX",
+   "neighborhood": "München",
+   "cuisine": [
+    "international"
+   ],
+   "price": 2,
+   "occasion": [
+    "casual",
+    "date",
+    "family"
+   ],
+   "mood": [
+    "cozy",
+    "lively"
+   ],
+   "exclusivity": 1,
+   "features": [
+    "terrace"
+   ],
+   "pitch": "Aus OpenStreetMap. international · Rotkreuzplatz · geöffnet: Mo-Th 08:00-01:00, Fr-Sa 08:00-02:00, Su 09:00-01:00",
+   "bookingUrl": "https://www.dein-alex.de/muenchen-rotkreuzplatz",
+   "osm": true
+  },
+  {
    "id": "osm-n765319921",
    "type": "restaurant",
    "name": "Bollywood",
@@ -16466,8 +16492,8 @@
    "features": [
     "terrace"
    ],
-   "pitch": "Aus OpenStreetMap. italian · Werner-Schlierf-Straße · geöffnet: Mo 17:00-22:00; Tu-Su 11:30-22:00",
-   "bookingUrl": "https://pinturicchio.de/",
+   "pitch": "Aus OpenStreetMap. italian · Werner-Schlierf-Straße · geöffnet: Mo-Tu 17:00-22:00; Tu-Fr 11:30–14:30,17:00–22:00;Sa-Su 12:00",
+   "bookingUrl": "https://civico25.de/",
    "osm": true
   },
   {
