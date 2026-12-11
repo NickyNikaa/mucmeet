@@ -1,113 +1,5 @@
 [
  {
-  "id": "se-c0eb3254d0",
-  "cat": "popup",
-  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
-  "date": "2026-12-10",
-  "time": "Dec 10, 9:00 PM",
-  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
- },
- {
-  "id": "pk-b844e5d3dc",
-  "cat": "popup",
-  "title": "ANÍCE. x 17:59 present: THE CHARITY PUNSCH STANDL 2026",
-  "date": "2026-12-10",
-  "time": "Do 17:00",
-  "loc": "Theresienstraße 13, München",
-  "ig": "",
-  "igUrl": "https://luma.com/hc4uo69v",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/cv/400617f7-83dd-46ad-a97d-b041a61768e9.jpg"
- },
- {
-  "id": "pk-e4184b4984",
-  "cat": "popup",
-  "title": "momo geht spazieren – Winterabend im Englischen Garten",
-  "date": "2026-12-10",
-  "time": "Do 18:30",
-  "loc": "Veterinärstr, Im Englischen Garten 14, München",
-  "ig": "",
-  "igUrl": "https://luma.com/mm3rfgcg",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/wu/b6fd513d-fc65-42be-b09c-43dd852108e0.jpg"
- },
- {
-  "id": "pk-7e301e81bd",
-  "cat": "gastro",
-  "title": "🍒 Yoga & Glühwein Party",
-  "date": "2026-12-10",
-  "time": "Do 18:30",
-  "loc": "Occamstraße 24, München",
-  "ig": "",
-  "igUrl": "https://luma.com/uzbs6my4",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/8h/2b1ad315-e859-4b23-bad2-d7c47431533f.png"
- },
- {
-  "id": "se-35411d1996",
-  "cat": "popup",
-  "title": "DONT BLINK",
-  "date": "2026-12-11",
-  "time": "Dec 11, 9:00 PM",
-  "loc": "lieberscholli - space for art, club and culture, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=DONT%20BLINK",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIT0bUToxnUkU6lVd4-Q26Y2SnrKE7fF-_WePEQ79MgdSm5hUfybsH2ABUPpSqZiSXompTYvKGTVky0Nc"
- },
- {
-  "id": "se-1e8e711629",
-  "cat": "gastro",
-  "title": "Cheese & Wine Pairing Class",
-  "date": "2026-12-11",
-  "time": "Dec 11, 7:00 PM",
-  "loc": "VINVIA - Weinseminare Muenchen, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Cheese%20%26%20Wine%20Pairing%20Class",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/TzMqGAsKE6FudbOiprJGhzQQd9VxxTzb08FYFwdoKmY.jpg"
- },
- {
-  "id": "se-a22bc9d267",
-  "cat": "gastro",
-  "title": "Wine Dating - Wine Tasting & Group Speed Dating Event (24 - 35 yrs)",
-  "date": "2026-12-11",
-  "time": "Dec 11, 7:30 PM",
-  "loc": "Munich Wine Rebels, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20Dating%20-%20Wine%20Tasting%20%26%20Group%20Speed%20Dating%20Event%20%2824%20-%2035%20yrs%29",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/ASq37VvDfNKGP8_b87_jqZarf1CBuGpTGtvgWk56NVA.jpg"
- },
- {
-  "id": "se-a5608f44ab",
-  "cat": "walk",
-  "title": "Wine & Food Walking Tour Dreimühlenviertel | Munich Wine Rebels",
-  "date": "2026-12-11",
-  "time": "Dec 11, 6:30 PM",
-  "loc": "Roecklbrunnen, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Dreim%C3%BChlenviertel%20%7C%20Munich%20Wine%20Rebels",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/IEmV3qpEqWQO93zSSNFp_t1DV-tZ2Vb5TmAmoBd3hv8.jpg"
- },
- {
-  "id": "se-9acbc6137f",
-  "cat": "gastro",
-  "title": "Gin-Tasting @RELAX",
-  "date": "2026-12-11",
-  "time": "Dec 11, 7:00 PM",
-  "loc": "Mercure Hotel Muenchen City Center, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Gin-Tasting%20%40RELAX",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlhkOosSCoNjX482aEyb6x8Fqa8rZ6G7-YMXvoI29lR6FKnkYGf6CZoH_3jrL1DviPMMwZBUKTviEmTwo"
- },
- {
   "id": "tm-Z698xZC2Z1krp1ka8",
   "cat": "music",
   "title": "Rea Garvey’s Christmas Calling",
@@ -192,16 +84,16 @@
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoJKVzRhRXJXmCHJNe1c-rTw9MAIj31dYCHCDTBG36vo8bduUlPjXjaoOcdZtcqBGBisMZ_SQw4vXPtH0"
  },
  {
-  "id": "se-92cda50c3a",
+  "id": "se-0000429448",
   "cat": "popup",
-  "title": "Friending Around: Meet Locals & Expats",
+  "title": "Friending Around Munich: Meet Locals & Expats",
   "date": "2026-12-12",
   "time": "Dec 12, 7:00 PM",
   "loc": "KOOS Hotel & Apartments, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Friending%20Around%3A%20Meet%20Locals%20%26%20Expats",
+  "igUrl": "https://www.google.com/search?q=Friending%20Around%20Munich%3A%20Meet%20Locals%20%26%20Expats",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af70b8b61d6518aca9778/images/KgkxsMtfSfqvhvWE2vXBxYDhMyKOAFhdS4qlvu5J8gM.jpg"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTN5kKRPLUBon507QBbZL5neRHJR3yUxdx0t0uRZuBwX8AmWBddb4kP34bicnBh8Bvt0PuKvfomBM1dTrQ"
  },
  {
   "id": "se-6d76b6fddc",
@@ -216,16 +108,16 @@
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc7GHtq5Zh90tEbF002rMiMrxFBMOe7du118PJYHxNm6ZQCy4wHMZbNAQ0SlBNHZHGtubndiDVx0ZqZtk"
  },
  {
-  "id": "se-a26a34f5d8",
-  "cat": "biz",
-  "title": "notwork stage — stories of failure and networking",
+  "id": "se-a37f15b3cb",
+  "cat": "popup",
+  "title": "GEST",
   "date": "2026-12-12",
-  "time": "Dec 12, 5:00 PM",
-  "loc": "Kulturhaus Milbertshofen, Munich, Germany",
+  "time": "Dec 12, 11:00 PM",
+  "loc": "Rote Sonne, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=notwork%20stage%20%E2%80%94%20stories%20of%20failure%20and%20networking",
+  "igUrl": "https://www.google.com/search?q=GEST",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlnGFqk4zkHa9osyOy7Bgmar1Je2uQhnqmkb0LE_vnUSuExLjz7UVfS7sEfGT2ryUGM-wKe5d0SZylHJg"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxP_rPruufVH4VMkKGTrLs_a51Yb7w-IIgeAGglu5OKMvAFScdFiSYmN3Qi5vN9MahGTb1dGXKlz2BGlo"
  },
  {
   "id": "se-43eaaf5f38",
@@ -237,19 +129,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20Casino%3A%20Zocken%2C%20Schl%C3%BCrfen%2C%20Siegen%21",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/7d-ksBLHC-PNufZtMbcz0tkNMxvQMSBq_QIPz-vFGJ8.jpg"
- },
- {
-  "id": "se-e7e6665f27",
-  "cat": "walk",
-  "title": "Wine & Food Walking Tour SCHWABING! | Munich Wine Rebels",
-  "date": "2026-12-12",
-  "time": "Dec 12, 6:30 PM",
-  "loc": "Munich Wine Rebels, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20SCHWABING%21%20%7C%20Munich%20Wine%20Rebels",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/mSO7W9x0SNmFAx1rfC93D09ERN0zbZ-SPfcaGJqjZBU.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/65vD4ckdPBOTPM_My3_3lAyAEjqj7jNYxAL0ussrkWM.jpg"
  },
  {
   "id": "se-9a225b1562",
@@ -261,7 +141,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Your%20Finest%20Second%20Cheapest%20Wine%20Please",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/D7i6jb3VZyAI9kHfWlKnUkt12o7LfcUp-Yz7buVrg84.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/wLbMJ0eB67aBsuChFzexyMBg6lbtqgN23qHYm299nRA.jpg"
+ },
+ {
+  "id": "se-e7e6665f27",
+  "cat": "walk",
+  "title": "Wine & Food Walking Tour SCHWABING! | Munich Wine Rebels",
+  "date": "2026-12-12",
+  "time": "Dec 12, 6:30 PM",
+  "loc": "Munich Wine Rebels, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20SCHWABING%21%20%7C%20Munich%20Wine%20Rebels",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/eIrhewKC-VKo0L_9GH3nSvAeELC786YSiK6JVGJdIo0.jpg"
  },
  {
   "id": "se-692ca1e6c7",
@@ -273,7 +165,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/gQvbwwyhGL0ZLUT32Bv1LqFUC1gvaE0E7ehZF8XZ5Hk.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/8adoK1-HPdLZ_WTiZb9nZdixNsPmnJCvyGZcFXI5wQo.jpg"
  },
  {
   "id": "se-f119d2604c",
@@ -285,7 +177,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Champagner%20Tasting",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/7d-ksBLHC-PNufZtMbcz0toYmTjTczD7Whgh3btClSo.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/wLbMJ0eB67aBsuChFzexyLEYJtzlH4yDs1UCFc-rZPE.jpg"
  },
  {
   "id": "pk-c2acd426eb",
@@ -310,6 +202,18 @@
   "igUrl": "https://luma.com/1z7qb12k",
   "desc": "Über luma.com gefunden.",
   "img": "https://images.lumacdn.com/uploads/xn/263fb085-3700-40c4-b55c-4c18027504f9.jpg"
+ },
+ {
+  "id": "pk-cb8b90ecfd",
+  "cat": "music",
+  "title": "DOGSMAS MEETUP | BUDDIES & CO. X MUNICH DOGMOMS CLUB",
+  "date": "2026-12-12",
+  "time": "Sa 12:30",
+  "loc": "Martiusstraße 5, München",
+  "ig": "",
+  "igUrl": "https://luma.com/0g95f9cc",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/uploads/9m/cb46aa9f-2500-4590-914e-1d2f00ca7aab.jpg"
  },
  {
   "id": "pk-c40e4e27bc",
@@ -384,18 +288,6 @@
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-XLcxgXQeq8sdBSvPEepug7c0Op_vNVOmpDfaZacmMYRH8TSdPqimCNiBK-bJKM1P6G4slbBgFjlmJJU"
  },
  {
-  "id": "se-2dd7fcc8f2",
-  "cat": "popup",
-  "title": "Salon Cubano",
-  "date": "2026-12-13",
-  "time": "Dec 13, 5:00 PM",
-  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Salon%20Cubano",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRI58jBZ-0j8NIHNzIUdI5AI7nUpGkgvdcFKU2QzOqLqAPj3i9llGjW0ufYc8UzqYn105rg90dsHKT2Gw"
- },
- {
   "id": "pk-e066b0b0e6",
   "cat": "popup",
   "title": "CRY SESSION - Acrylic Painting Workshop",
@@ -418,30 +310,6 @@
   "igUrl": "https://luma.com/fx7aoihr",
   "desc": "Über luma.com gefunden.",
   "img": "https://images.lumacdn.com/uploads/74/395e2537-eb06-4d4e-8800-5d7f46df4055.png"
- },
- {
-  "id": "se-bec998875f",
-  "cat": "popup",
-  "title": "Do Work You Love Breakfast",
-  "date": "2026-12-14",
-  "time": "Dec 14, 7:30 AM",
-  "loc": "Velvet Space, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Do%20Work%20You%20Love%20Breakfast",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkYY8CCJGEMPbJdyOIaK9RSW4Zn9LxjwjJxd128c5DhtbXD9NIAC53dNnV_8RaCLux0AMvJm838b0BIAg"
- },
- {
-  "id": "se-842b642b7e",
-  "cat": "music",
-  "title": "Dreamers Dance Club",
-  "date": "2026-12-14",
-  "time": "Dec 14, 9:00 AM",
-  "loc": "Kulturzentrum LUISE, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Dreamers%20Dance%20Club",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM_t1Awj5cRs1fAR2VGw9GI1GXTZQNrh6uS0O6Pv5jHxhD9VSV7EbfE_ixkM7cqVOWE_NGlZmJ7g9Oi9U"
  },
  {
   "id": "se-ee85bbb98f",
@@ -478,6 +346,18 @@
   "igUrl": "https://www.ticketmaster.de/event/haaland936-san-tour-%7C-premium-package-tickets/495475493?language=en-us",
   "desc": "Music · Hip-Hop/Rap in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/e12/89bdcacc-2237-4412-9b62-721f64594e12_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+ },
+ {
+  "id": "se-6349ce16a2",
+  "cat": "popup",
+  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
+  "date": "2026-12-15",
+  "time": "Dec 15, 9:00 PM",
+  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
  },
  {
   "id": "pk-27b9197874",
@@ -528,16 +408,16 @@
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEw94DQAPTlnMSzX16pREVgObJlUFv1aiiXB1fsGDk_kjKSG5BxVN73ACT9c23yqOtWlDSiy_1-2YL4vg"
  },
  {
-  "id": "se-927eb5c73a",
+  "id": "se-85c62d96aa",
   "cat": "popup",
-  "title": "The Pioneer Late Night Briefing",
+  "title": "Longevity Christmas Meetup",
   "date": "2026-12-16",
-  "time": "Dec 16, 7:00 PM",
-  "loc": "Alte Kongresshalle, Munich, Germany",
+  "time": "Dec 16, 6:00 PM",
+  "loc": "Munich Residence, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=The%20Pioneer%20Late%20Night%20Briefing",
+  "igUrl": "https://www.google.com/search?q=Longevity%20Christmas%20Meetup",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf1vNfEJ_Bj8wljpJcUOFm-fC6kBpSJg1EsdYV1ZE5btkG13oHFuYHK0-kleV-3O_yue2SN2mUButkyew"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxCAl4JxfyEEI9pehxtzVYOIIw1987zSaIcotc3b5HJ8_01xp43heVtBOzJB9ZHhZrPzbmyHQM-0h9o6g"
  },
  {
   "id": "se-dffa8b38d1",
@@ -556,24 +436,36 @@
   "cat": "popup",
   "title": "Dialogcafé",
   "date": "2026-12-16",
-  "time": "Dec 16, 6:00 PM",
-  "loc": "Kulturzentrum LUISE, Munich, Germany",
+  "time": "Dec 16, 6:30 PM",
+  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Dialogcaf%C3%A9",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuN28A4qVMGPxqv7Bse5VrMoePcBZwzARixnxkAAGtr5ZgdQ3xHfygJguVMitHxFHNIRPGPjDEFSnN8Kc"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz-o2aBTqIahECTnCbJEfiIT_PVNUVQUtgpPnd6kfDgbFto5gC5h9Ym5WUXH3Yq0wDekB1mibGdGstpP0"
  },
  {
-  "id": "se-445540e2ba",
+  "id": "se-6f7d3640f2",
   "cat": "popup",
-  "title": "Afterwork",
+  "title": "Ist München fit für den Klimawandel",
+  "date": "2026-12-16",
+  "time": "Dec 16, 6:00 PM",
+  "loc": "Munich Volkshochshule - Einstein 28, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Ist%20M%C3%BCnchen%20fit%20f%C3%BCr%20den%20Klimawandel",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0Y6mTymMW_BDhX8RLpWUEQz0PD2zlodNY38xGUaU48TFnHI5uXhCNhpZSt65NtUbjBbEYatgVuSYN668"
+ },
+ {
+  "id": "se-911d9fa398",
+  "cat": "popup",
+  "title": "Afterwork in der Josefa",
   "date": "2026-12-16",
   "time": "Dec 16, 4:00 PM",
   "loc": "Josefa Bar & Coffee, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Afterwork",
+  "igUrl": "https://www.google.com/search?q=Afterwork%20in%20der%20Josefa",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/7d-ksBLHC-PNufZtMbcz0mD1L1at03XzjcxbHG3mU00.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/_ytn8SCg1YTDWNtbut9Cq0o6GdcKrH19dkZHvF4L9CA.jpg"
  },
  {
   "id": "se-6a8ba2d70b",
@@ -598,6 +490,18 @@
   "igUrl": "https://www.google.com/search?q=After-Work%20Socializing%20%7C%20Meet%20New%20People%2C%20Make%20New%20Connections",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJJS3VMWlXt8NoPnDEqHwNVdv3tTxwQpLnZSUcpnQtvzUkKYz_WXImX4ApOk5k8MESUa0LvuqC0KlrJ0Y"
+ },
+ {
+  "id": "se-3202a0baf5",
+  "cat": "music",
+  "title": "Travelers and Locals Meetup",
+  "date": "2026-12-17",
+  "time": "Dec 17, 7:00 PM",
+  "loc": "Café le hygge, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Travelers%20and%20Locals%20Meetup",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDjDr5sb8QuYVHnlhkxq2T6EZdHmakxRL5lZR8GHfZAJmU3CqYjRGUdTYzW3lvyL8JnE_TeTF10hztLOw"
  },
  {
   "id": "se-d0bf6d3454",
@@ -633,7 +537,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Antipasti%20%26%20Wein",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/j1e578hO_6FIvrt3Me6CLJ6PmtpQ9N_Foup7s-vp6SI.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/qEWPMij35M_QayWPPEi5mi2r26aMuMo1Vt7THD62tY4.jpg"
  },
  {
   "id": "pk-83e204dee1",
@@ -660,28 +564,16 @@
   "img": "https://images.lumacdn.com/api-uploads/l7/a21f6bc3-91a7-4e05-8a5c-efd7a504bae5.png"
  },
  {
-  "id": "se-711a85325c",
-  "cat": "gastro",
-  "title": "Wine & Cheese – The Perfect Duo Tasting",
+  "id": "se-6834bd83ff",
+  "cat": "popup",
+  "title": "Sprache & Spaß",
   "date": "2026-12-18",
   "time": "Dec 18, 7:00 PM",
-  "loc": "Munich Wine Rebels, Munich, Germany",
+  "loc": "Mandalay Whisky Bar, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Cheese%20%E2%80%93%20The%20Perfect%20Duo%20Tasting",
+  "igUrl": "https://www.google.com/search?q=Sprache%20%26%20Spa%C3%9F",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfPRVaB-LPQ0ur5dwF2txPihHecsbYp79oMfQbh4_88do0dY8d0Cjmx7PAG9FsybAwT33aDrZ13EoEMjU"
- },
- {
-  "id": "se-398453f5b2",
-  "cat": "walk",
-  "title": "Wine & Food Walking Tour Neuhausen | Munich Wine Rebels",
-  "date": "2026-12-18",
-  "time": "Dec 18, 6:30 PM",
-  "loc": "Munich Wine Rebels, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Neuhausen%20%7C%20Munich%20Wine%20Rebels",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0jtSomDa5sWHZ2jIR9wsGp0v0AQ8X31W144rtZJ2JslM-tH6v_O0siCXtXonTyRkcz_t7KBoJwTEvohs"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEMLCufbXEB28RwChf4t7xP4_60GhLFJn_a_gQLC-X_EWtwcBzxcnHoblMiSD-Z8zqevUDug8smWzbRvE"
  },
  {
   "id": "se-90dd2a37fc",
@@ -693,7 +585,31 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Cheese%20%E2%80%93%20Das%20perfekte%20Duo%20im%20Tasting",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa6Id2f9cjTA3ZTdEprS30-jHBsnZnnHHhJXEQBwM4pmjhXXaYiYRHEeGZb6gdynW_z78aGOR2mvbzKfc"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/rDhpXbbInnRDGHLb3ptZa3bqN2j96yLGtSaqLNMmG-Q.jpg"
+ },
+ {
+  "id": "se-6206828d1e",
+  "cat": "walk",
+  "title": "Wine & Food Walking Tour Neuhausen",
+  "date": "2026-12-18",
+  "time": "Dec 18, 6:30 PM",
+  "loc": "Munich Wine Rebels, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Neuhausen",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/dKJr3dj4edzVISycnvNNqE2Bf64HSI2A91KwMJAk1dk.jpg"
+ },
+ {
+  "id": "pk-4534069474",
+  "cat": "popup",
+  "title": "TRIFF DICH! zum Keramik bemalen & basteln 🎨🎄",
+  "date": "2026-12-18",
+  "time": "Fr 20:00",
+  "loc": "München, Germany",
+  "ig": "",
+  "igUrl": "https://luma.com/geschenke",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/uploads/zs/2aebcf26-8caa-4aa9-b120-f3e8cfa1b1a4.png"
  },
  {
   "id": "tm-LvZ18Qc6o0QVG-87fWuWd",
@@ -708,28 +624,28 @@
   "img": "https://s1.ticketm.net/dam/a/1c8/ada39252-ea20-454f-ada6-fccfd2acc1c8_SOURCE"
  },
  {
-  "id": "se-3572e4f9b7",
-  "cat": "popup",
-  "title": "Social Circle: Drinks & Games",
-  "date": "2026-12-19",
-  "time": "Dec 19, 5:00 PM",
-  "loc": "gehölz, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Social%20Circle%3A%20Drinks%20%26%20Games",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1BqC8cs9UmaprE7WEMIeGLAzzstQOcBeFE4KHP-Z79xhTLQqAKD3z5RX1FZLfD4cYBwreAnWh5-chqdQ"
- },
- {
-  "id": "se-7d047948b8",
+  "id": "se-a496886b75",
   "cat": "walk",
-  "title": "Wine & Food Walking Tour",
+  "title": "Wine & Food Walking Tour Glockenbach",
   "date": "2026-12-19",
   "time": "Dec 19, 6:30 PM",
   "loc": "Munich Wine Rebels, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour",
+  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Glockenbach",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/49WFAmCvKvRSN7JMgtJIjUoKX8k480qrR_Wb-136EhU.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/OgHZWRkabCkkNODIqfMS87TmL6Q28xeo7o5kY6Qw61s.jpg"
+ },
+ {
+  "id": "pk-1c0039348e",
+  "cat": "music",
+  "title": "COFFEE WALK VOL.2 | FILOU X MUNICH DOGMOMS CLUB",
+  "date": "2026-12-19",
+  "time": "Sa 12:30",
+  "loc": "Augustenstraße 95, München",
+  "ig": "",
+  "igUrl": "https://luma.com/l07r5r2p",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/uploads/0q/796f4a65-6067-48a5-9046-00e6fbe901e5.jpg"
  },
  {
   "id": "se-ea26a576ce",
@@ -756,30 +672,6 @@
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3QmybPmGn_9wWD4Fn6wIxZlQfHP4KKCn_ONTL89zpjpw1Y74xiV0R1VPmOtg4Qtj9-8G-N8SSPKSH2ak"
  },
  {
-  "id": "se-3dd0109c4a",
-  "cat": "popup",
-  "title": "Open House",
-  "date": "2026-12-23",
-  "time": "Dec 23, 6:00 PM",
-  "loc": "Bellevue di Monaco, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Open%20House",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1N9rHgZNum6cNtAvTQPRm2yu0riNLwv6msNaJelqpfo1wUAZrrDYmekjyjRozCBuydxeN_V482IHXg2Y"
- },
- {
-  "id": "se-ac054aed9d",
-  "cat": "music",
-  "title": "Travelers and Locals Meetup",
-  "date": "2026-12-24",
-  "time": "Dec 24, 7:00 PM",
-  "loc": "Café le hygge, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Travelers%20and%20Locals%20Meetup",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDjDr5sb8QuYVHnlhkxq2T6EZdHmakxRL5lZR8GHfZAJmU3CqYjRGUdTYzW3lvyL8JnE_TeTF10hztLOw"
- },
- {
   "id": "tm-Z698xZC2Z16vFwqyFs",
   "cat": "music",
   "title": "NIMO: Home Sweet Home Arena Tour 2026",
@@ -804,6 +696,30 @@
   "img": "https://images.lumacdn.com/uploads/m2/2d64e7f8-e58b-4d07-8192-43b1dd14b5a3.png"
  },
  {
+  "id": "se-1c76678107",
+  "cat": "gastro",
+  "title": "Wine Basics",
+  "date": "2027-01-08",
+  "time": "Jan 8, 7:00 PM",
+  "loc": "Munich Wine Rebels, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Wine%20Basics",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8UGrJTIJ0fO_8wE_UqjRv-5vdC5qyacvY_YOoEoX00sQWxjlwU7UePeu0hqCuS6yPaEBnadAGnLoxCSI"
+ },
+ {
+  "id": "se-4ea68a1bc2",
+  "cat": "gastro",
+  "title": "Wine Games - Tasting Room",
+  "date": "2027-01-09",
+  "time": "Jan 9, 7:00 PM",
+  "loc": "Munich Wine Rebels, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Wine%20Games%20-%20Tasting%20Room",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnACngo6C2PCNwmsVSskVFqe-b-lessw7wRQLWXutzWUbzx5rSRdj-eWN3tDg3Nflj9CppiDRIsbXspv4"
+ },
+ {
   "id": "pk-df80315835",
   "cat": "yoga",
   "title": "SKETCH & YOGA",
@@ -816,14 +732,14 @@
   "img": "https://images.lumacdn.com/uploads/a2/bba8dab7-7f05-44f4-ac5d-d445546fec37.png"
  },
  {
-  "id": "se-f5f428c163",
-  "cat": "popup",
-  "title": "Entrepreneur Meetup",
+  "id": "se-d88d1695db",
+  "cat": "biz",
+  "title": "Entrepreneur Meetup _ Unternehmertreffen",
   "date": "2027-01-12",
   "time": "Jan 12, 7:00 PM",
   "loc": "SUPER* Neo Brasserie & Bar, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Entrepreneur%20Meetup",
+  "igUrl": "https://www.google.com/search?q=Entrepreneur%20Meetup%20_%20Unternehmertreffen",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEigj60K8k4sUCQfHksvvfHQsRN0EIkM9fpisuZLg4NPG8Pq1q6vpBpGfOmq1V1XGSnlXmZuF_C4pdHgI"
  },
@@ -837,7 +753,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Eataly%20Vino%20Festival%20-%20Food%2C%20Wine%20%26%20Music",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/7d-ksBLHC-PNufZtMbcz0o59bxMnAsvqSPxaFweG7_M.png"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/wLbMJ0eB67aBsuChFzexyMvRlcC513O9AHpAEVXgN9o.png"
+ },
+ {
+  "id": "se-c5849ea523",
+  "cat": "gastro",
+  "title": "Wine Dating - Wine Tasting & Gruppen-Speed Dating Event (35- 49 J.)",
+  "date": "2027-01-15",
+  "time": "Jan 15, 7:30 PM",
+  "loc": "Munich Wine Rebels, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Wine%20Dating%20-%20Wine%20Tasting%20%26%20Gruppen-Speed%20Dating%20Event%20%2835-%2049%20J.%29",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/wLbMJ0eB67aBsuChFzexyJi5YnGqxo2cWHXgGi3jry8.jpg"
  },
  {
   "id": "tm-Z698xZC2Z16v4JueZS",
@@ -873,19 +801,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Engineering%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af70579ac9aa483d5f92a/images/u9hqvZe3_6cwKOerV8P_rbPf0TbaLu1Suz7YGN_6U-E.jpg"
- },
- {
-  "id": "se-db7837b34c",
-  "cat": "gastro",
-  "title": "Wine Tasting \"South African New Year Special\"",
-  "date": "2027-01-21",
-  "time": "Jan 21, 7:00 PM",
-  "loc": "Galerie SOUL OF AFRIKA, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20Tasting%20%22South%20African%20New%20Year%20Special%22",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/I0Nvswl3-X8UgBETe14H6FyRJqvJQJgWif5Dd_Yu2i0.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1367e83394ecaad842/images/5X9GX4JEr2CkDusMlBz7Tv4LA4_E3-mGWOMuGLt5CiM.jpg"
  },
  {
   "id": "se-4c25380b33",
@@ -912,6 +828,18 @@
   "img": "https://s1.ticketm.net/dam/a/987/d708119f-6026-422c-b7cd-240b00c8f987_SOURCE"
  },
  {
+  "id": "se-40f42d3a18",
+  "cat": "popup",
+  "title": "Do Work You Love Breakfast",
+  "date": "2027-01-25",
+  "time": "Jan 25, 7:30 AM",
+  "loc": "Bar Centrale, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Do%20Work%20You%20Love%20Breakfast",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSAmQkILivX2wRWmiLfduJUrI13nCYpVjBSAs-lCyB6j6XqMIInJ1XWYyJXei5n2_hkga6sZ1WvN4Vlic"
+ },
+ {
   "id": "se-4595779bd4",
   "cat": "biz",
   "title": "Münchner Tech-Slam: Speed-Dating mit Münchner Technologie-Unternehmen",
@@ -921,7 +849,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=M%C3%BCnchner%20Tech-Slam%3A%20Speed-Dating%20mit%20M%C3%BCnchner%20Technologie-Unternehmen",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq9nhM3U0X2xkBFGeSwhIuSBQ_PgZioHwGjTsvLFcvt99TYILUboya2ygRMveS_sRx02ZLs8aZh2EUyIg"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8YfbmnnHAaF8pnsgE5t1DzK6r43xpWNdA_GzOLgm0-qMOrb7-N5Rd_j4RJe9BfRpMp_JSW0Sb4D0wV0U"
  },
  {
   "id": "se-ac92ca6431",
@@ -933,7 +861,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Saucenlust%20und%20Saucenzauber",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQToBaIfILiobKElZqWI6uURG5-VFsb5lnZhJ1IYqx3Fn59SGMEjEl9rAw8OEY9B5GfKzrgRqxAq_k1-vY"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/wLbMJ0eB67aBsuChFzexyIYHO3xCEXwlR4bk6m9diXM.jpg"
  },
  {
   "id": "tm-Z698xZC2Z16vfkaxuV",
@@ -948,16 +876,28 @@
   "img": "https://s1.ticketm.net/dam/a/dd5/188d996a-b39d-4a01-a659-eb587e1afdd5_SOURCE"
  },
  {
-  "id": "se-316a44f189",
-  "cat": "biz",
-  "title": "Business mit Weitblick - Frauenabend meets Xpert Connect",
-  "date": "2027-01-29",
-  "time": "Jan 29, 2:00 PM",
-  "loc": "O2 Towers Munich, Munich, Germany",
+  "id": "se-44541d49ac",
+  "cat": "popup",
+  "title": "Aperitivo all'Eataliana: Learn & Enjoy Together",
+  "date": "2027-01-28",
+  "time": "Jan 28, 6:00 PM",
+  "loc": "Eataly Munich, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Business%20mit%20Weitblick%20-%20Frauenabend%20meets%20Xpert%20Connect",
+  "igUrl": "https://www.google.com/search?q=Aperitivo%20all%27Eataliana%3A%20Learn%20%26%20Enjoy%20Together",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2DnlWaW-DM1tREWdo5dzBu6YNdi4tDoH5LzSUFJx0w7zSoRJ_uPNQeNO1mtqf5-zAEtGFK8B6dlm6fN4"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkiTvXykhZhcAU43SkrDaOkvAB9F2e60la8VeMJEhAwTEZv5hsmp2b5IUKAZNBFTSepWOweYcukI1oQQI"
+ },
+ {
+  "id": "se-bb5b778c94",
+  "cat": "popup",
+  "title": "L'Aperitivo POP - Cocktail & Panini Night",
+  "date": "2027-01-28",
+  "time": "Jan 28, 6:00 PM",
+  "loc": "Eataly Munich, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=L%27Aperitivo%20POP%20-%20Cocktail%20%26%20Panini%20Night",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc9Iggzq9RvYpa2eNJwgckoVirPW4hHM7NfuI5QRRCF-12kfa4yWebuiEuQsMBVY6boM6-cgpk4zYw1nI"
  },
  {
   "id": "se-a434a1155f",
@@ -969,7 +909,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=South%20Africa%20Grand%20Tour",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmtg42AEKsnOd2RcjikUwMsm_TksCABZUSwxYkjzixXqP5Z6JS4TjbfaqEFV8eHbWUB8Lalw3J3zCwfrg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/wLbMJ0eB67aBsuChFzexyCIBWy3FrS62ccy5EYUu4Q8.jpg"
  },
  {
   "id": "pk-79a43751c6",
@@ -1032,6 +972,18 @@
   "img": "https://s1.ticketm.net/dam/a/fdd/06786171-bc08-4254-b729-64ad6e406fdd_SOURCE"
  },
  {
+  "id": "se-0120191c4c",
+  "cat": "walk",
+  "title": "Wine & Food Walking Tour Dreimühlenviertel | Munich Wine Rebels",
+  "date": "2027-02-05",
+  "time": "Feb 5, 6:30 PM",
+  "loc": "Roecklbrunnen, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Dreim%C3%BChlenviertel%20%7C%20Munich%20Wine%20Rebels",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQxHS4ZN0av4JHBX0xOco8YlmV454qmuq3ZNXW0R-5d8Jb1hTfkeowWN0YjQvXKDBmaUbOm-hDmmedKRw"
+ },
+ {
   "id": "tm-Z698xZC2Z16v7z7yeZ",
   "cat": "music",
   "title": "Yungpalo - THE NEON TOUR",
@@ -1089,7 +1041,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Lunchtime%20with%20Siemens%20for%20Startups",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrTtNUOxhyjtFIUSrAix0YhXR9Kl3o_9YmwoRdigrmM5WQFYWO6LnN5z4B2RcFNVu2e34rhoao2BJYfQk"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuQulICqkwiUhdOk2DXOPUzkh1UPShez-6dv36KaRoL2snMj34Qwb8yPYnLdvRQrxK70Vq1xESTn-iyyI"
  },
  {
   "id": "tm-Z698xZC2Z1kvoGzqw",
@@ -1200,16 +1152,28 @@
   "img": "https://s1.ticketm.net/dam/a/3b8/68508f11-f20d-4ac5-8053-4fa37f6563b8_SOURCE"
  },
  {
-  "id": "se-c5e51a5dfb",
+  "id": "se-45ab5211b9",
   "cat": "gastro",
-  "title": "Wine Casino: Gamble, Sip, Win!",
-  "date": "2027-02-19",
-  "time": "Feb 19, 7:00 PM",
+  "title": "Wine & Cheese",
+  "date": "2027-02-20",
+  "time": "Feb 20, 7:00 PM",
   "loc": "Munich Wine Rebels, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20Casino%3A%20Gamble%2C%20Sip%2C%20Win%21",
+  "igUrl": "https://www.google.com/search?q=Wine%20%26%20Cheese",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmnWZI4QyukrgqGI5iuL3kZfd9XH6xlprromoQCmiu1BlOiKudMyYCkdKMw3UUXQq7jCjVREb5zu1RMfY"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfPRVaB-LPQ0ur5dwF2txPihHecsbYp79oMfQbh4_88do0dY8d0Cjmx7PAG9FsybAwT33aDrZ13EoEMjU"
+ },
+ {
+  "id": "se-c2b7ba56ff",
+  "cat": "popup",
+  "title": "Community Dance",
+  "date": "2027-02-21",
+  "time": "Feb 21, 11:00 AM",
+  "loc": "Halle E, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Community%20Dance",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRLcA5YNqWDzOKAhW5vOk_vUvboD2WNld5aG-ZGf49HqpO46t87gsAGZ64EdOfOqQtyLKpfZzyqMYED_Y"
  },
  {
   "id": "tm-Z698xZC2Z16v0zA740",
@@ -1320,6 +1284,18 @@
   "img": "https://s1.ticketm.net/dam/a/648/bee96ceb-7d32-4b5d-bb15-6a8615501648_SOURCE"
  },
  {
+  "id": "se-6044691029",
+  "cat": "gastro",
+  "title": "Vinessio Weinmesse",
+  "date": "2027-03-06",
+  "time": "Mar 6",
+  "loc": "Zenith, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Vinessio%20Weinmesse",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDMmKbHH33natx_iecetQTevXtjuFQmAdgP9_vvb9cZchzVxxfDHyjn-RVJGYjJGqTH0uW184YkydZltc"
+ },
+ {
   "id": "tm-Z698xZC2Z16voE8vjN",
   "cat": "music",
   "title": "Elisa - Europe 2027",
@@ -1353,7 +1329,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine-Tasting%20Frankreich%20vs%20South%20Africa%20%E2%80%93%20Tradition%20trifft%20Innovation",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/7d-ksBLHC-PNufZtMbcz0kotu5xaDISQrQ_aV-gu2TM.jpg"
+  "img": "https://serpapi.com/searches/6b1c5a1e708a37099918ee86/images/wLbMJ0eB67aBsuChFzexyKu1geENavsr4iu24TJ-GCY.jpg"
  },
  {
   "id": "tm-Z698xZC2Z1k_ap30U",
@@ -1509,7 +1485,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=MunichTech%20EXPO%20Conference",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtGdP9Jc32x-XkPCAv3ZTfuGwyQBVsgN-RbGCfSxeKVYcHkjqQUYbxiFu3tJs7wr0q5jCtB2rwPJV_WZ4"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyo9yYKiVBSLlwggo0XClWt8Dup7M_tzS7wZEse6Rf3ZI5xIoaAM9es_Q94WDta9B0hfG8KD4G-oi0RTQ"
  },
  {
   "id": "tm-Z698xZC2Z1kqopoP0",
@@ -1728,6 +1704,18 @@
   "img": "https://s1.ticketm.net/dam/a/714/f7eb2dd6-5959-4c55-8276-6e26af72e714_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
+  "id": "se-ee6de44f31",
+  "cat": "popup",
+  "title": "Munich Tech Job Fair Spring",
+  "date": "2027-04-22",
+  "time": "Apr 22, 6:00 PM",
+  "loc": "Sirius Konferenzzentrum, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Munich%20Tech%20Job%20Fair%20Spring",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0eBDRsfo2Ck0U1Zl0OoUB1y0VmY3WiP8tKQ07rzP_CKj2Zx22AyBkdTJxW_6slgrqkLcoMh9wfzUTrzg"
+ },
+ {
   "id": "tm-Z698xZC2Z1ku-q-38",
   "cat": "popup",
   "title": "NIGHT of the JUMPs - Freestyle MX World Championship 2027",
@@ -1738,6 +1726,18 @@
   "igUrl": "https://www.ticketmaster.de/event/night-of-the-jumps-freestyle-mx-world-championship-2027-tickets/361761490?language=en-us",
   "desc": "Sports · Motorsports/Racing in Olympiahalle. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/5b5/ff41f8c3-acc2-42de-934d-8fa31223d5b5_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+ },
+ {
+  "id": "se-fba5580551",
+  "cat": "popup",
+  "title": "BioVaria",
+  "date": "2027-05-03",
+  "time": "May 3",
+  "loc": "Sofitel Munich Bayerpost, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=BioVaria",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD37lDw-dF0PJaGgnmzwgeno27-GC8BEdkDHBQySrHF84av03mzu8hFTQWIiZ7iPG1-SS3J4uvhG0VZho"
  },
  {
   "id": "tm-LvZ18QEGztWyAYQrOuvQn",
@@ -1800,18 +1800,6 @@
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq73ZLfZarBeOtooHprQzy2LMY28UFLWdBMcDrdZaPG_LmsFmpP9VA8S-55Nk30trKCOQFWg5oxjAl7vQ"
  },
  {
-  "id": "se-be0de655c1",
-  "cat": "music",
-  "title": "Forward Festival",
-  "date": "2027-05-13",
-  "time": "May 13, 1:00 PM",
-  "loc": "Alte Kongresshalle, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Forward%20Festival",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYbXqAKiFXcSPjXunNUhcoeWwolS7wIQ8PQNuVzkooXGWKkqPQtlY6ZM2bk6JqE0X2Zyjo3fyzrKy6LPU"
- },
- {
   "id": "tm-Z698xZC2Z16vaeobJ7",
   "cat": "music",
   "title": "Charlotte Cardin - Midnight, mon amour Tour",
@@ -1857,7 +1845,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Hustle%20Entrepreneur%20Networking%20Event",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af70579ac9aa483d5f92a/images/Uv_w43ZVVzlbpeISPi2-0u26A3CAYu7C71fWsbP9c1o.png"
+  "img": "https://serpapi.com/searches/6b1c5a1367e83394ecaad842/images/DmlNESBcmIrsh8WVc6tdymu2biAWNtdQ58yCoArQalA.png"
  },
  {
   "id": "tm-LvZ18Qs1haIJmONey_3mT",
@@ -2064,18 +2052,6 @@
   "img": "https://s1.ticketm.net/dam/a/615/c9d1f714-57de-4e29-9d62-cb403420d615_SOURCE"
  },
  {
-  "id": "se-d4b9576bd8",
-  "cat": "popup",
-  "title": "Art, Pizza & Amore | Italian Night",
-  "date": "2027-06-25",
-  "time": "Jun 25, 7:30 PM",
-  "loc": "CoArt Academy & Events (ehem. Schwanthaler Kunstschule), Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Art%2C%20Pizza%20%26%20Amore%20%7C%20Italian%20Night",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1af710a208025a9dc6b04f/images/7d-ksBLHC-PNufZtMbcz0gcDGp3bMXCod9Pn8QWQwS0.jpg"
- },
- {
   "id": "tm-Z698xZC2Z16voJp8GV",
   "cat": "music",
   "title": "Simply Red - Summer Funk '27",
@@ -2132,7 +2108,7 @@
   "loc": "Allianz Arena, Munich",
   "ig": "",
   "igUrl": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/90738260?language=en-us",
-  "desc": "Music · Pop in Allianz Arena. Tickets & Infos über Ticketmaster.",
+  "desc": "Music · R&B in Allianz Arena. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/386/bdd143e5-4726-49af-9523-7927682c9386_SOURCE"
  },
  {
@@ -2206,6 +2182,18 @@
   "igUrl": "https://www.ticketmaster.de/event/dudes-live-tour-27-tickets/1428962795?language=en-us",
   "desc": "Arts & Theatre · Comedy in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/9c3/4fd7c48d-b44c-472c-bd3c-f0a2fd70a9c3_SOURCE"
+ },
+ {
+  "id": "tm-Z698xZC2Z1krk_Ub3",
+  "cat": "music",
+  "title": "TOM TWERS - Mein Herz Kriegst Du Nicht - Tour 2027",
+  "date": "2027-10-05",
+  "time": "Di 20:00",
+  "loc": "Munich",
+  "ig": "",
+  "igUrl": "https://www.ticketmaster.de/event/tom-twers-mein-herz-kriegst-du-nicht-tour-2027-tickets/786676612?language=en-us",
+  "desc": "Music · Rock in . Tickets & Infos über Ticketmaster.",
+  "img": "https://s1.ticketm.net/dam/a/ef9/21fee83e-603d-48b1-a622-1d255b0dbef9_SOURCE"
  },
  {
   "id": "tm-LvZ18QccGPZBrj_q8dKsh",
