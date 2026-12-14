@@ -1,17 +1,5 @@
 [
  {
-  "id": "pk-58cf637804",
-  "cat": "popup",
-  "title": "Bin Ich Okay? Sind Wir Okay?",
-  "date": "2026-12-13",
-  "time": "So 18:30",
-  "loc": "Hans-Preißinger-Straße 8, München",
-  "ig": "",
-  "igUrl": "https://luma.com/fx7aoihr",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/74/395e2537-eb06-4d4e-8800-5d7f46df4055.png"
- },
- {
   "id": "pk-369edf9e40",
   "cat": "popup",
   "title": "Ambient Reading Session · vol. 2 · Montag",
@@ -36,40 +24,16 @@
   "img": "https://s1.ticketm.net/dam/a/e12/89bdcacc-2237-4412-9b62-721f64594e12_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "se-27a37c2c1b",
+  "id": "se-7755ffef7e",
   "cat": "biz",
-  "title": "Entrepreneur Lunch | New Business Contacts in a Small Group",
+  "title": "Unternehmer-Lunch | Neue Geschäftskontakte in kleiner Runde",
   "date": "2026-12-15",
   "time": "Dec 15, 11:45 AM",
   "loc": "Ristorante ROMANS, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Entrepreneur%20Lunch%20%7C%20New%20Business%20Contacts%20in%20a%20Small%20Group",
+  "igUrl": "https://www.google.com/search?q=Unternehmer-Lunch%20%7C%20Neue%20Gesch%C3%A4ftskontakte%20in%20kleiner%20Runde",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbeePvack_FaRCfhFhBLIvzuXEsACfkVm5lF6D_Cm0DPp9fYfbBavd27r093qLWthErAfozc_yL9GAdig"
- },
- {
-  "id": "se-92f1dabb28",
-  "cat": "popup",
-  "title": "The Plot Twist | Mut Edition",
-  "date": "2026-12-15",
-  "time": "Dec 15, 6:30 PM",
-  "loc": "794 JIDAI, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=The%20Plot%20Twist%20%7C%20Mut%20Edition",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRumpiEOudDSJl9yFEUuLlmVQ17rgEK3h4YXmojHerm6dQq_EVN8-9SyrYYwmSghupP_7qJy8RUXR5yXOI"
- },
- {
-  "id": "se-6349ce16a2",
-  "cat": "popup",
-  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
-  "date": "2026-12-15",
-  "time": "Dec 15, 9:00 PM",
-  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_aCqMFUGXzhnwg91O403cVoD8eaA8BT0MkPoD2qB-r2L7Eo3fDtJu_LbX8IJTpnX-Napa5QatSBfagW0"
  },
  {
   "id": "se-cc219ecf71",
@@ -84,16 +48,16 @@
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTmhDMeQHg62Y_Kah893XGL7Gzbexo_ZzdYaXPfUTDheH6WCJvxMwdToCpdoh2jrb51SjTGTr3qzNck7c"
  },
  {
-  "id": "se-02b461a3c1",
+  "id": "se-92f1dabb28",
   "cat": "popup",
-  "title": "Stricknachmittag - Zeit für Wolle, Kreativität und schöne Begegnungen",
+  "title": "The Plot Twist | Mut Edition",
   "date": "2026-12-15",
-  "time": "Dec 15, 3:00 PM",
-  "loc": "Stadtteilkultur 2411 e.V., Munich, Germany",
+  "time": "Dec 15, 6:30 PM",
+  "loc": "794 JIDAI, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Stricknachmittag%20-%20Zeit%20f%C3%BCr%20Wolle%2C%20Kreativit%C3%A4t%20und%20sch%C3%B6ne%20Begegnungen",
+  "igUrl": "https://www.google.com/search?q=The%20Plot%20Twist%20%7C%20Mut%20Edition",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCkHAz9OLbGG3GneXJqQ8fSwC0duXv6DxjYUQT2JvHflprsCGSdJjYlei7p7c6c-ulvVqzpwuU9MMd8c"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRumpiEOudDSJl9yFEUuLlmVQ17rgEK3h4YXmojHerm6dQq_EVN8-9SyrYYwmSghupP_7qJy8RUXR5yXOI"
  },
  {
   "id": "pk-27b9197874",
@@ -172,12 +136,12 @@
   "cat": "popup",
   "title": "Dialogcafé",
   "date": "2026-12-16",
-  "time": "Dec 16, 6:00 PM",
-  "loc": "Kulturzentrum LUISE, Munich, Germany",
+  "time": "Dec 16, 6:30 PM",
+  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Dialogcaf%C3%A9",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8pv2Jv98WGrHxA-9hWVC76iBkb6aEHbi7szVHRDxVpdo6iEmGiUpjE9CQLA_GMl0FMNWf5XiKAMHwkT8"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbfeR2koJYDzisMSxWZyrWI1-61sa4-cLuCiRdecxjy_-GOlvZpQCZYJN3tmjYlcsWwj1gDlArLovsuJw"
  },
  {
   "id": "pk-51e26394a8",
@@ -216,6 +180,18 @@
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReWLA0ZN_ZDHGHXyl9GVjkNxDPftlbh8rl9PgzV7Zvima8KTF8ECereY81-Py30KTMxKYaWzm3diGeOVI"
  },
  {
+  "id": "se-3202a0baf5",
+  "cat": "music",
+  "title": "Travelers and Locals Meetup",
+  "date": "2026-12-17",
+  "time": "Dec 17, 7:00 PM",
+  "loc": "Café le hygge, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Travelers%20and%20Locals%20Meetup",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDjDr5sb8QuYVHnlhkxq2T6EZdHmakxRL5lZR8GHfZAJmU3CqYjRGUdTYzW3lvyL8JnE_TeTF10hztLOw"
+ },
+ {
   "id": "se-d0bf6d3454",
   "cat": "biz",
   "title": "Social Networking",
@@ -226,6 +202,18 @@
   "igUrl": "https://www.google.com/search?q=Social%20Networking",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC55pOXlPzRpMIq6F0FpbYde0d_9WUU11m3PXAYAITHTM9I8RfYD7uBSFxwWr7PfZG43iFhv4axG_8dnI"
+ },
+ {
+  "id": "se-f2fdc4df8d",
+  "cat": "popup",
+  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
+  "date": "2026-12-17",
+  "time": "Dec 17, 9:00 PM",
+  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
  },
  {
   "id": "pk-83e204dee1",
@@ -264,6 +252,30 @@
   "img": "https://images.lumacdn.com/api-uploads/l7/a21f6bc3-91a7-4e05-8a5c-efd7a504bae5.png"
  },
  {
+  "id": "se-4698767d76",
+  "cat": "popup",
+  "title": "Weihnachtsfeier mit Buffet",
+  "date": "2026-12-18",
+  "time": "Dec 18, 7:30 PM",
+  "loc": "ClubIn Internationaler Treff, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Weihnachtsfeier%20mit%20Buffet",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0z7WuRNUHd3YiP-07hc30KEEAR5lytVkXz2ED44Lv1PYMfQEyrKzXVtqhWHM0IBOhIqqrMurQBaN1q-E"
+ },
+ {
+  "id": "se-5d9492515d",
+  "cat": "music",
+  "title": "Social Night Out - Bars & Club",
+  "date": "2026-12-18",
+  "time": "Dec 18, 8:45 PM",
+  "loc": "Brunnenbuberl, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Social%20Night%20Out%20-%20Bars%20%26%20Club",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IS4GY1XGGWIockmVOe6NHlQvd_NEOjsZEu2x80v1gHRP0yfioUvqv-9nFetSA7DqEYjrqFVcM26QWSk"
+ },
+ {
   "id": "se-e2c9854fe7",
   "cat": "popup",
   "title": "Gruppentherapie",
@@ -274,6 +286,18 @@
   "igUrl": "https://www.google.com/search?q=Gruppentherapie",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyH8KvdGGrIJL4u9d8rxfYUmyBzOz1wWOj8xiYiWu6Hiz52DA5H3oDjtgW9UNq8RncwTM9bLFsuzXbWKM"
+ },
+ {
+  "id": "pk-ed13a9c509",
+  "cat": "music",
+  "title": "🍷 Glühwein Fitness Party: Soft Clubbing",
+  "date": "2026-12-18",
+  "time": "Fr 18:30",
+  "loc": "Occamstraße 24, München",
+  "ig": "",
+  "igUrl": "https://luma.com/x7vjmpuv",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-26.png"
  },
  {
   "id": "pk-4534069474",
@@ -300,18 +324,6 @@
   "img": "https://s1.ticketm.net/dam/a/1c8/ada39252-ea20-454f-ada6-fccfd2acc1c8_SOURCE"
  },
  {
-  "id": "se-c307479cf0",
-  "cat": "popup",
-  "title": "Speed Friending Night: Meet Locals & Expats",
-  "date": "2026-12-19",
-  "time": "Dec 19, 7:00 PM",
-  "loc": "KOOS Hotel & Apartments, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Speed%20Friending%20Night%3A%20Meet%20Locals%20%26%20Expats",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ464p6_srtQH_93PngoMebICSzcDwTqAESneaLpUT-HSX3xHgUO0yuatMl1B6Bmei7Gx5FhROoD6L2cAY"
- },
- {
   "id": "se-58d5d48219",
   "cat": "popup",
   "title": "Community Dance",
@@ -322,6 +334,30 @@
   "igUrl": "https://www.google.com/search?q=Community%20Dance",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6sCbj2YaPbUVt5vtOBgpgT9TqTgoJqH7JymFQYMFYpKoug3MIMAQeUfoXhloDaWGzG0v5UiP7r7Xnquo"
+ },
+ {
+  "id": "se-6a05d8392d",
+  "cat": "date",
+  "title": "Achtsames Dating – 35–45 Jahre",
+  "date": "2026-12-19",
+  "time": "Dec 19, 2:00 PM",
+  "loc": "YOGASHALA - Iyengar Yoga München, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Achtsames%20Dating%20%E2%80%93%2035%E2%80%9345%20Jahre",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE43BlREjOiDeUkA6JPXgZ6rYHf3D_3BWHa-d49uZ4hoocJLAJtYkrkfx7KfkziYlYYTDQGMYPStrfOQI"
+ },
+ {
+  "id": "pk-c7ec987a21",
+  "cat": "music",
+  "title": "💃 Xmas Run & Rave",
+  "date": "2026-12-19",
+  "time": "Sa 11:00",
+  "loc": "Occamstraße 24, München-Schwabing-Freimann",
+  "ig": "",
+  "igUrl": "https://luma.com/1ndogj0f",
+  "desc": "Über luma.com gefunden.",
+  "img": "https://images.lumacdn.com/uploads/1e/54fac1f1-db92-44bb-9292-e9d3e5eacc79.png"
  },
  {
   "id": "pk-1c0039348e",
@@ -348,64 +384,28 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNNYPXNKFL6FTy8wknstAHZ58lXoVyg01FqTv1VMvqAHbpkLI20u80JCCo5_Myjm8J0kgnA2gxGKpFVxw"
  },
  {
-  "id": "se-772c43b058",
-  "cat": "yoga",
-  "title": "Social dynamic Yoga & coffee - flow & make friends",
-  "date": "2026-12-20",
-  "time": "Dec 20, 10:10 AM",
-  "loc": "The Collective Flow, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Social%20dynamic%20Yoga%20%26%20coffee%20-%20flow%20%26%20make%20friends",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHPP6J-NIjui7QS2jYnW7azWSXU0EUYVPADM5oEujDE_mAQvDZrobyYMWbT9b9riDHs3eYF6TaFbH2Lpg"
- },
- {
-  "id": "se-c730ca1a61",
+  "id": "se-499d7f8cec",
   "cat": "popup",
-  "title": "Salon Cubano",
-  "date": "2026-12-20",
-  "time": "Dec 20, 5:00 PM",
-  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
+  "title": "Speed Friending Night: Meet Locals & Expats",
+  "date": "2026-12-26",
+  "time": "Dec 26, 7:00 PM",
+  "loc": "KOOS Hotel & Apartments, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Salon%20Cubano",
+  "igUrl": "https://www.google.com/search?q=Speed%20Friending%20Night%3A%20Meet%20Locals%20%26%20Expats",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRI58jBZ-0j8NIHNzIUdI5AI7nUpGkgvdcFKU2QzOqLqAPj3i9llGjW0ufYc8UzqYn105rg90dsHKT2Gw"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ464p6_srtQH_93PngoMebICSzcDwTqAESneaLpUT-HSX3xHgUO0yuatMl1B6Bmei7Gx5FhROoD6L2cAY"
  },
  {
-  "id": "se-c0e5d35ac5",
-  "cat": "music",
-  "title": "Language Club international",
-  "date": "2026-12-23",
-  "time": "Dec 23, 7:00 PM",
-  "loc": "Scholars Lounge Irish Pub, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Language%20Club%20international",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3QmybPmGn_9wWD4Fn6wIxZlQfHP4KKCn_ONTL89zpjpw1Y74xiV0R1VPmOtg4Qtj9-8G-N8SSPKSH2ak"
- },
- {
-  "id": "se-3dd0109c4a",
+  "id": "se-e953d04fab",
   "cat": "popup",
   "title": "Open House",
-  "date": "2026-12-23",
-  "time": "Dec 23, 6:00 PM",
+  "date": "2026-12-30",
+  "time": "Dec 30, 6:00 PM",
   "loc": "Bellevue di Monaco, Munich, Germany",
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Open%20House",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1N9rHgZNum6cNtAvTQPRm2yu0riNLwv6msNaJelqpfo1wUAZrrDYmekjyjRozCBuydxeN_V482IHXg2Y"
- },
- {
-  "id": "se-ac054aed9d",
-  "cat": "music",
-  "title": "Travelers and Locals Meetup",
-  "date": "2026-12-24",
-  "time": "Dec 24, 7:00 PM",
-  "loc": "Café le hygge, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Travelers%20and%20Locals%20Meetup",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDjDr5sb8QuYVHnlhkxq2T6EZdHmakxRL5lZR8GHfZAJmU3CqYjRGUdTYzW3lvyL8JnE_TeTF10hztLOw"
  },
  {
   "id": "tm-Z698xZC2Z16vFwqyFs",
@@ -456,18 +456,6 @@
   "img": "https://images.lumacdn.com/uploads/a2/bba8dab7-7f05-44f4-ac5d-d445546fec37.png"
  },
  {
-  "id": "se-0a78cda90e",
-  "cat": "biz",
-  "title": "Female Business Lunch",
-  "date": "2027-01-14",
-  "time": "Jan 14, 12:30 PM",
-  "loc": "Jiro Restaurant, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Female%20Business%20Lunch",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRePTbi_Y8JCiSsddRI6x0QqCFoExzwqdjx9p28YcEQ3pi-lxvRCDC0hxypfHcF3Ws3olfWwVa_qJ92xzE"
- },
- {
   "id": "se-269386f9e1",
   "cat": "popup",
   "title": "Final Performance \"Community Dance\" Project Week",
@@ -504,18 +492,6 @@
   "img": "https://s1.ticketm.net/dam/a/8d6/7f34a68f-04f6-4f13-bdaf-b43c84cb18d6_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "se-f221c8643b",
-  "cat": "biz",
-  "title": "Politics and Business Networking | Elevating Your Potential",
-  "date": "2027-01-20",
-  "time": "Jan 20, 6:00 PM",
-  "loc": "The Keg Bar, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjtUbfznCc1E61iozpQNntCiW0vVdclsSmxzGraJpJOsVONH-E_mYPt6stKgSQK6XPaDmQtshVpf4ysTA"
- },
- {
   "id": "se-fb2ab9f4da",
   "cat": "biz",
   "title": "Engineering and Business Networking | Elevating Your Potential",
@@ -525,7 +501,31 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Engineering%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b1ee5d3607e1d869a04b5d1/images/FB8eSkFr6sDDqppV-h5fyrT4zqgRl7uJl2WCHKk1thI.jpg"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2NIHRdZEBTtdBfsxIryQlZeXA5Z0AeY8ktIVXt0JnC6-HJ62CABAKcLcvSTtRObut5UA-2OW9XhzkA3I"
+ },
+ {
+  "id": "se-f221c8643b",
+  "cat": "biz",
+  "title": "Politics and Business Networking | Elevating Your Potential",
+  "date": "2027-01-20",
+  "time": "Jan 20, 6:00 PM",
+  "loc": "The Keg Bar, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://serpapi.com/searches/6b204d5c8bed6d254122f04a/images/NflBUdInC2mAX0KEi9AXzK82F64cF5C3zsbCtxytscM.jpg"
+ },
+ {
+  "id": "se-bc28e09c32",
+  "cat": "popup",
+  "title": "Supreme Kids",
+  "date": "2027-01-22",
+  "time": "Jan 22",
+  "loc": "MTC world of fashion GmbH, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Supreme%20Kids",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR6eLSCnsRpsJGhWWQDngmh3aY8qtTFRz12y0eMJoWF-6MmieSu7UgFpyKnYNkiPlHfQNqMxwpA4MjyyI"
  },
  {
   "id": "tm-Z698xZC2Z16vAF8Z_v",
@@ -552,26 +552,26 @@
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrKHNA2WRIUv1Xk8eCCZoCEWXWUKLrBtt-q7Ww-goxGhSiuNMXuSHkUcmzt0a5xbBLW8ZVpFJjQ4peMSg"
  },
  {
-  "id": "se-b5943a7d97",
+  "id": "se-5e00a123aa",
   "cat": "popup",
-  "title": "Kick-off Delegation SXSW",
+  "title": "Kick-off Munich Delegation SXSW 27",
   "date": "2027-01-25",
   "time": "Jan 25, 6:30 PM",
   "loc": "Munich Urban Colab, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Kick-off%20Delegation%20SXSW",
+  "igUrl": "https://www.google.com/search?q=Kick-off%20Munich%20Delegation%20SXSW%2027",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfGH3Ea_u_h1f3ngu9QwdJZhhCr9Bad3GKvHdWeLmTrRAb6kt0tcgQ-99qYGSoizxTIZlfvUA9xlRuK6w"
  },
  {
-  "id": "se-ffce980873",
+  "id": "se-4595779bd4",
   "cat": "biz",
-  "title": "Münchner Tech-Slam: Speed-Dating mit Technologie-Unternehmen",
+  "title": "Münchner Tech-Slam: Speed-Dating mit Münchner Technologie-Unternehmen",
   "date": "2027-01-26",
   "time": "Jan 26, 6:00 PM",
   "loc": "Munich Urban Colab, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=M%C3%BCnchner%20Tech-Slam%3A%20Speed-Dating%20mit%20Technologie-Unternehmen",
+  "igUrl": "https://www.google.com/search?q=M%C3%BCnchner%20Tech-Slam%3A%20Speed-Dating%20mit%20M%C3%BCnchner%20Technologie-Unternehmen",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq9nhM3U0X2xkBFGeSwhIuSBQ_PgZioHwGjTsvLFcvt99TYILUboya2ygRMveS_sRx02ZLs8aZh2EUyIg"
  },
@@ -588,16 +588,16 @@
   "img": "https://s1.ticketm.net/dam/a/dd5/188d996a-b39d-4a01-a659-eb587e1afdd5_SOURCE"
  },
  {
-  "id": "se-316a44f189",
-  "cat": "biz",
-  "title": "Business mit Weitblick - Frauenabend meets Xpert Connect",
-  "date": "2027-01-29",
-  "time": "Jan 29, 2:00 PM",
-  "loc": "o2 Shop München, Georg-Brauchle-Ring 50, Munich, Germany",
+  "id": "se-050e881b14",
+  "cat": "popup",
+  "title": "Munique Dança Forró",
+  "date": "2027-01-28",
+  "time": "Jan 28, 7:00 PM",
+  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Business%20mit%20Weitblick%20-%20Frauenabend%20meets%20Xpert%20Connect",
+  "igUrl": "https://www.google.com/search?q=Munique%20Dan%C3%A7a%20Forr%C3%B3",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaNf0zl7RioUUT9lO2bEvWUAsCNDunMKQaU_JJJfhc73TrnJ3_bx9KPNTK_ZXpRD1cw7gOglSpqXpd5rQ"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVw08WbGMVpu57OGjlMAXBbIMiR4jG2FuboaVGxyaicLKfeE5b3GQuG0ftM-ouDLRyX6zKuo5uahVQr8M"
  },
  {
   "id": "pk-79a43751c6",
@@ -732,6 +732,18 @@
   "img": "https://s1.ticketm.net/dam/a/3c8/08768096-0b61-40d3-8ff4-89974a43d3c8_SOURCE"
  },
  {
+  "id": "se-c89d791999",
+  "cat": "popup",
+  "title": "Munich Security Conference",
+  "date": "2027-02-12",
+  "time": "Feb 12",
+  "loc": "Hotel Bayerischer Hof, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Munich%20Security%20Conference",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGPeS0DtDQrDDFNqV8VZg7UTpAMgQhTOveYMyHTboakDr8WL59A58OOjohLjzub9j-IL4WEj1Xhw6e4SY"
+ },
+ {
   "id": "tm-Z698xZC2Z1kQojI1_",
   "cat": "music",
   "title": "Amble - Europe 2027",
@@ -828,14 +840,14 @@
   "img": "https://s1.ticketm.net/dam/a/3b8/68508f11-f20d-4ac5-8053-4fa37f6563b8_SOURCE"
  },
  {
-  "id": "se-94aa7e4ab1",
+  "id": "se-5f260b0557",
   "cat": "popup",
-  "title": "Jobmesse",
+  "title": "Jobmesse Munich",
   "date": "2027-02-20",
   "time": "Feb 20",
   "loc": "Motorworld Munich, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Jobmesse",
+  "igUrl": "https://www.google.com/search?q=Jobmesse%20Munich",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROnFr5LxkwTCvoYRwLSFr3PAOHKlpnsq3IVzHhGWlYI8wUspbrbiIaBhP03qUIPg10Xc48YX_SPfWGARE"
  },
@@ -912,18 +924,6 @@
   "img": "https://s1.ticketm.net/dam/a/785/bfb40035-e524-42df-a3c7-754b79145785_SOURCE"
  },
  {
-  "id": "tm-Z698xZC2Z1kQb-77O",
-  "cat": "music",
-  "title": "Boondawg - 10 LAP TOUR",
-  "date": "2027-03-05",
-  "time": "Fr 20:00",
-  "loc": "Munich",
-  "ig": "",
-  "igUrl": "https://www.ticketmaster.de/event/boondawg-10-lap-tour-tickets/698844120?language=en-us",
-  "desc": "Music · Hip-Hop/Rap in . Tickets & Infos über Ticketmaster.",
-  "img": "https://s1.ticketm.net/dam/a/804/70a4ad4f-1792-4fc0-bf9d-65255126a804_SOURCE"
- },
- {
   "id": "tm-Z698xZC2Z1kJpovqg",
   "cat": "music",
   "title": "Emeli Sandé - Celebrating 15 Years Of “Our Version Of Events”",
@@ -946,6 +946,18 @@
   "igUrl": "https://www.ticketmaster.de/event/monster-jam-tickets/302915562?language=en-us",
   "desc": "Arts & Theatre · Spectacular in Olympiahalle. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/648/bee96ceb-7d32-4b5d-bb15-6a8615501648_SOURCE"
+ },
+ {
+  "id": "se-4ecb91e9e8",
+  "cat": "music",
+  "title": "Sheciety Create Festival",
+  "date": "2027-03-06",
+  "time": "Mar 6, 9:30 AM",
+  "loc": "Sofitel Munich Bayerpost, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Sheciety%20Create%20Festival",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3bdvARS-HCYOgbFlAT8dFmsuGunz4R7Tjxzoh1QvJaunjiWf5MkdEFOLvMuvgEJ5djanKhQA5L0Die28"
  },
  {
   "id": "tm-Z698xZC2Z16voE8vjN",
@@ -1332,6 +1344,18 @@
   "img": "https://s1.ticketm.net/dam/a/714/f7eb2dd6-5959-4c55-8276-6e26af72e714_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
+  "id": "se-4ab74df512",
+  "cat": "popup",
+  "title": "Job Fair",
+  "date": "2027-04-22",
+  "time": "Apr 22, 6:00 PM",
+  "loc": "Sirius Konferenzzentrum, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Job%20Fair",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0eBDRsfo2Ck0U1Zl0OoUB1y0VmY3WiP8tKQ07rzP_CKj2Zx22AyBkdTJxW_6slgrqkLcoMh9wfzUTrzg"
+ },
+ {
   "id": "tm-Z698xZC2Z1ku-q-38",
   "cat": "popup",
   "title": "NIGHT of the JUMPs - Freestyle MX World Championship 2027",
@@ -1353,7 +1377,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=BioVaria%20Munich",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD37lDw-dF0PJaGgnmzwgeno27-GC8BEdkDHBQySrHF84av03mzu8hFTQWIiZ7iPG1-SS3J4uvhG0VZho"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlY7RcAiYxzULICvZYl2tqgBXxY5d_moI7_WttJdN6-DdBYnCIEXCh5ivN5xnECrDtgXqVXS7YT2gO_sk"
+ },
+ {
+  "id": "tm-Z698xZC2Z16vkKeFv3",
+  "cat": "music",
+  "title": "Liam St. John - Unearth Tour: Abroad",
+  "date": "2027-05-04",
+  "time": "Di 19:00",
+  "loc": "Munich",
+  "ig": "",
+  "igUrl": "https://www.ticketmaster.de/event/liam-st-john-unearth-tour-abroad-tickets/1193088052?language=en-us",
+  "desc": "Music · Folk in . Tickets & Infos über Ticketmaster.",
+  "img": "https://s1.ticketm.net/dam/a/ea5/3e81e002-eac3-4530-a732-01794efceea5_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
   "id": "tm-LvZ18QEGztWyAYQrOuvQn",
@@ -1404,16 +1440,16 @@
   "img": "https://s1.ticketm.net/dam/a/d56/9c44f9f0-a060-494d-94c9-f0de64256d56_SOURCE"
  },
  {
-  "id": "se-88b6a47996",
-  "cat": "popup",
-  "title": "Night of Electronics",
+  "id": "se-be0de655c1",
+  "cat": "music",
+  "title": "Forward Festival",
   "date": "2027-05-13",
-  "time": "May 13",
-  "loc": "German Hunting and Fishing Museum, Munich, Germany",
+  "time": "May 13, 1:00 PM",
+  "loc": "Alte Kongresshalle, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Night%20of%20Electronics",
+  "igUrl": "https://www.google.com/search?q=Forward%20Festival",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq73ZLfZarBeOtooHprQzy2LMY28UFLWdBMcDrdZaPG_LmsFmpP9VA8S-55Nk30trKCOQFWg5oxjAl7vQ"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_WHWkA1wNbPDBoD2bRkID2LjteiPQYKNu_sMIEmw_OCOjYDx_tvfGLqL0_9K7nBXhLJbTcb5B6gv3srk"
  },
  {
   "id": "tm-Z698xZC2Z16vaeobJ7",
@@ -1461,7 +1497,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Hustle%20Entrepreneur%20Networking%20Event",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq3K2BsyQNtn-FMtETe_b9580pD6udYQQtq6ZDJIOq4C7tXOwyLz4T4V1iMeehfbrbxsB8-vP9S6QaOw4"
+  "img": "https://serpapi.com/searches/6b204d5c8bed6d254122f04a/images/KgAIQffNFA8diaZ4lXFOmvr6QHd0y6f4TNjYOety81s.png"
  },
  {
   "id": "tm-LvZ18Qs1haIJmONey_3mT",
@@ -1474,6 +1510,18 @@
   "igUrl": "https://www.universe.com/events/alina-friederichs-fett-lesetour-2027-tickets-1T5GSY?ref=ticketmaster",
   "desc": "Arts & Theatre · Comedy in Am Bergson Kunstkraftwerk. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/9d9/b2152d84-e6b7-41a0-b981-fccf2b1a59d9_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+ },
+ {
+  "id": "tm-Z698xZC2Z1kQb-77O",
+  "cat": "music",
+  "title": "Boondawg - 10 LAP TOUR",
+  "date": "2027-05-22",
+  "time": "Sa 20:00",
+  "loc": "Munich",
+  "ig": "",
+  "igUrl": "https://www.ticketmaster.de/event/boondawg-10-lap-tour-tickets/698844120?language=en-us",
+  "desc": "Music · Hip-Hop/Rap in . Tickets & Infos über Ticketmaster.",
+  "img": "https://s1.ticketm.net/dam/a/804/70a4ad4f-1792-4fc0-bf9d-65255126a804_SOURCE"
  },
  {
   "id": "tm-Z698xZC2Z16vfZvK0v",
@@ -1834,6 +1882,18 @@
   "igUrl": "https://www.ticketmaster.de/event/brit-floyd-animals-50-tickets/1167285849?language=en-us",
   "desc": "Music · Rock in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/724/ca326110-8c1c-4e19-87ce-9ff555f20724_SOURCE"
+ },
+ {
+  "id": "se-1cbeff732a",
+  "cat": "biz",
+  "title": "ITCS – Tech-Konferenz, Karrieremesse & Festival",
+  "date": "2027-10-22",
+  "time": "Oct 22",
+  "loc": "MOC – Event Center Messe Munich, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=ITCS%20%E2%80%93%20Tech-Konferenz%2C%20Karrieremesse%20%26%20Festival",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlXO33ghRShdro73o5cC1miAxOM4mnnTkyH-2pGwgBLN8ReMDg5cASWwwBoDxbrN0ZYtJFsa8lH_qRDUM"
  },
  {
   "id": "tm-Z698xZC2Z1kqKPgPE",
