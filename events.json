@@ -57,19 +57,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=RS%3ACommunityNight",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSluP6VyeVzr4amJGjH5dfR4Tvya4-dkaziqA2E4ibP0buxAKNMVSlLzFAx2zeNhF5HRXRPSJNo8L28WRI"
- },
- {
-  "id": "se-f0b6764522",
-  "cat": "popup",
-  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
-  "date": "2026-12-25",
-  "time": "Dec 25, 9:00 PM",
-  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPWThB59Ia6ha3kKEszUADMr0zBK49kDTrqwSzPGCf1T3iLFPUSDL4ieyoxUt0iwupB1tekykYwfHbdjQ"
  },
  {
   "id": "se-9834ba6890",
@@ -93,7 +81,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Alle%20Jahre%20wieder%3A%20Weihnachtsbrunch",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ4z8X5HyqDl4VAW-F1OuWCEg.jpg"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/TygnWp5yLScB7uEHHIT8_7TCMSKyj3zufa1anIGrDHY.jpg"
  },
  {
   "id": "se-41ff3c622d",
@@ -120,6 +108,18 @@
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ464p6_srtQH_93PngoMebICSzcDwTqAESneaLpUT-HSX3xHgUO0yuatMl1B6Bmei7Gx5FhROoD6L2cAY"
  },
  {
+  "id": "se-10c3870f4c",
+  "cat": "gastro",
+  "title": "Dizzy Brunch x Bottomless Bubbles",
+  "date": "2026-12-26",
+  "time": "Dec 26, 11:00 AM",
+  "loc": "Dizzy Daisy \"DAILY FRENCH KISSED Bar\", Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Dizzy%20Brunch%20x%20Bottomless%20Bubbles",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrOGRjxYoMYdjviyuCYtLHNLRJJZAg34G1-jjzogxDF-w_27O3ucQEpjOEI2dM3hc5RCpSVOImMTI49uw"
+ },
+ {
   "id": "se-ea6daed403",
   "cat": "popup",
   "title": "teatro – the art of show & cuisine | menu by Käfer",
@@ -130,6 +130,18 @@
   "igUrl": "https://www.google.com/search?q=teatro%20%E2%80%93%20the%20art%20of%20show%20%26%20cuisine%20%7C%20menu%20by%20K%C3%A4fer",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUCuo6FFWlbQB1Ots5hebYMPrNN6YuaPWXU--KMyWchQQLOUawGDTwuGuj3XAXs5VAFC9ty2D6At3l0Rk"
+ },
+ {
+  "id": "se-44bd7fd0fe",
+  "cat": "popup",
+  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
+  "date": "2026-12-29",
+  "time": "Dec 29, 9:00 PM",
+  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
  },
  {
   "id": "se-666c057902",
@@ -165,7 +177,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Sizzling%20New%20Year%27s%20Eve%20Menu",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/I0ntR0zs_zBs02ktL3OxxlbACNcKhkUOWd3bveMMw6o.jpg"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/rinzSV1TzgxM74KC3xeQVL4a3VRfX6Q-0crF55XplFM.jpg"
  },
  {
   "id": "se-c95f541d5c",
@@ -180,18 +192,6 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYvA0DxFv7NLCo_1Gt0yjUEBEUdDPmn_N5cqinPvNJ1QiW2EwDa11bxmtcFX0NBi7og4nVOzqj63j2L1w"
  },
  {
-  "id": "se-5c00a3fe62",
-  "cat": "biz",
-  "title": "International Conference on Leadership, Business Management and AI Applications",
-  "date": "2027-01-04",
-  "time": "Jan 4, 10:00 AM",
-  "loc": "Eden Hotel Wolff, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=International%20Conference%20on%20Leadership%2C%20Business%20Management%20and%20AI%20Applications",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLPS_lQzD0_tzVZy5xZcHAUzYKhDkD53-wmLIHSMnx7tJd1vTMVGzVUmkcnvsyfaGnMorC5UDdJ1NPkXk"
- },
- {
   "id": "se-bc3a034f2e",
   "cat": "biz",
   "title": "Open Business Stage - New Year Edition",
@@ -204,30 +204,6 @@
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReWLA0ZN_ZDHGHXyl9GVjkNxDPftlbh8rl9PgzV7Zvima8KTF8ECereY81-Py30KTMxKYaWzm3diGeOVI"
  },
  {
-  "id": "pk-474f45eca2",
-  "cat": "popup",
-  "title": "Ship & Sip! (#6: January)",
-  "date": "2027-01-07",
-  "time": "Do 18:30",
-  "loc": "München, Germany",
-  "ig": "",
-  "igUrl": "https://luma.com/mekcugpx",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/21/daeefaf6-62eb-40b6-a216-1ee66afbacda.png"
- },
- {
-  "id": "pk-d60babd176",
-  "cat": "popup",
-  "title": "Film: All Quiet at Sunrise (OmeU) 世界日出时 @LMU ukino",
-  "date": "2027-01-07",
-  "time": "Do 20:30",
-  "loc": "München, Germany",
-  "ig": "",
-  "igUrl": "https://luma.com/12u1t9y3",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/m2/2d64e7f8-e58b-4d07-8192-43b1dd14b5a3.png"
- },
- {
   "id": "se-8fb2b268b5",
   "cat": "walk",
   "title": "Wine & Food Walking Tour | Munich Wine Rebels",
@@ -237,43 +213,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/a69VCZKElXwpNx1W-AH_Pcr5hm_rEJQMb112MKMYS7M.jpg"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/XmAkhZIQqMaxbvaBLgfKav3txm9oYFI2mc_CJjbcKuc.jpg"
  },
  {
-  "id": "pk-b7ee1aca2a",
-  "cat": "popup",
-  "title": "Freeletics Quitter's Day Workout",
-  "date": "2027-01-08",
-  "time": "Fr 18:30",
-  "loc": "Gewerbegebiet Neumarkter Straße, Berg-am-Laim-Straße 111, München",
-  "ig": "",
-  "igUrl": "https://luma.com/xepgoitn",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/mk/9e90f5b5-c870-4109-9f7d-1e6086f7de0c.jpg"
- },
- {
-  "id": "se-4ea68a1bc2",
+  "id": "se-25250bdd5f",
   "cat": "gastro",
-  "title": "Wine Games - Tasting Room",
+  "title": "WINE GAMES - Tasting Room",
   "date": "2027-01-09",
   "time": "Jan 9, 7:00 PM",
   "loc": "Munich Wine Rebels, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Wine%20Games%20-%20Tasting%20Room",
+  "igUrl": "https://www.google.com/search?q=WINE%20GAMES%20-%20Tasting%20Room",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/Sr4GVpDMdnyZ3ap6oS42E_UuUm5dg0thxhKi-q44Nt4.jpg"
- },
- {
-  "id": "se-14df8a9cb9",
-  "cat": "gastro",
-  "title": "Dizzy Brunch x Bottomless Bubbles",
-  "date": "2027-01-09",
-  "time": "Jan 9, 11:00 AM",
-  "loc": "Dizzy Daisy \"DAILY FRENCH KISSED Bar\", Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Dizzy%20Brunch%20x%20Bottomless%20Bubbles",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrOGRjxYoMYdjviyuCYtLHNLRJJZAg34G1-jjzogxDF-w_27O3ucQEpjOEI2dM3hc5RCpSVOImMTI49uw"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnACngo6C2PCNwmsVSskVFqe-b-lessw7wRQLWXutzWUbzx5rSRdj-eWN3tDg3Nflj9CppiDRIsbXspv4"
  },
  {
   "id": "se-724511cad6",
@@ -286,18 +238,6 @@
   "igUrl": "https://www.google.com/search?q=Creative%20Meetup%20-%20The%20Creative%20Table",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIBsn_KrXwXqCKtXzxS6FHW_jjYG85RGgJlFlqhMlNfAxHStImJvv-GY1fq8owHhAcs5iSLL8GCpSddA"
- },
- {
-  "id": "pk-df80315835",
-  "cat": "yoga",
-  "title": "SKETCH & YOGA",
-  "date": "2027-01-10",
-  "time": "So 10:00",
-  "loc": "Baaderstraße 56A, München",
-  "ig": "",
-  "igUrl": "https://luma.com/w1dn624m",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/a2/bba8dab7-7f05-44f4-ac5d-d445546fec37.png"
  },
  {
   "id": "se-f5f428c163",
@@ -345,7 +285,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Eataly%20Vino%20Festival%20-%20Essen%2C%20Wein%20%26%20Musik",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/5FcfOK_zRI0Th6JSByVcRt_pLdwooqQ510pw4PWgJj4.png"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/SBugnnTBAv7HJ564mjR0r_MBYuMmzc_rkKdn4M49Q0o.png"
  },
  {
   "id": "se-31440f2b84",
@@ -357,19 +297,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20Dating%20-%20Wine%20Tasting%20%26%20Gruppen-Speed%20Dating%20Event%21%20%2835-49%20J.%29",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/JujxHsocVZ5nzZvKeH1dNNhS_DgDGYwA623snuOUpg4.jpg"
- },
- {
-  "id": "pk-4cd236974f",
-  "cat": "popup",
-  "title": "Film: Borrowed Time (OmeU) 人海同游 @LMU",
-  "date": "2027-01-15",
-  "time": "Fr 19:00",
-  "loc": "Hauptgebäude, Geschwister-Scholl-Platz 1, München",
-  "ig": "",
-  "igUrl": "https://luma.com/1im2tv44",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/r6/77434e0d-937e-4a53-ac62-24b1dabcd132.png"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/a7ChMge7BKhmhc4suke7HNbm3n76yayKo8W3hnrFPwY.jpg"
  },
  {
   "id": "se-d52e2e1435",
@@ -381,7 +309,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20Casino%3A%20Gamble%2C%20Sip%2C%20Win%21",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ47MrAk2J1hz-sKjE9FYVLew.jpg"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/87qh0jFnkEDS63zaxGfpeT22hJuGJ0zJSVL0qoHYJOQ.jpg"
  },
  {
   "id": "se-e353c3b357",
@@ -393,7 +321,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Neuhausen%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ47bFAM1zV1ShlEo0Cs4QqPo.jpg"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZbImlLnGrLV5RCiJNSt8YPx00JU-BEn-H4W9wuy5rhV2J75L_c806ca5FgnZbgqsTBfJn_o3coQj9dm8"
  },
  {
   "id": "se-303ee85302",
@@ -441,7 +369,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56cd1aef70280bc63776/images/GvmEE1d9L3PFv8XDNfXq9PXYvsu0XK4LHpQYkbf5vPA.jpg"
+  "img": "https://serpapi.com/searches/6b2baa3cbd62cdebda60dbea/images/xFkZFs8jFaA80RjE0dpzJW3P11u6TbGypFJe_EXvl8s.jpg"
  },
  {
   "id": "se-39b53030db",
@@ -453,7 +381,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Law%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56cd1aef70280bc63776/images/KJrmEKAyzRZDKHp3_Vmhu9muFlQQy2H-Cbfx81BSJFw.jpg"
+  "img": "https://serpapi.com/searches/6b2baa3cbd62cdebda60dbea/images/vGkxGJcih6GDVyBgn3qWKng2K5IBdz_9200ND4kVHsA.jpg"
  },
  {
   "id": "se-8f22a43fc8",
@@ -477,19 +405,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Weinprobe%3A%20Wine%20%26%20Art%20Tasting%20%22South%20African%20New%20Year%20Special%22",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/7Klgn7T_Ec7p1dMO4bGcqfM_5ykJxidjTvQxjPZLYrI.jpg"
- },
- {
-  "id": "pk-e463e135f2",
-  "cat": "popup",
-  "title": "MPD Design Fair",
-  "date": "2027-01-21",
-  "time": "Do 18:00",
-  "loc": "Marsstraße 20, München-Maxvorstadt",
-  "ig": "",
-  "igUrl": "https://luma.com/ivdqz4q5",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/5a/77cb5b98-d410-4300-b0e7-3e1e4335b0d4.png"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/zqbeM8wa6SevERrRwOwDxO9eRWb_BnCKc2uo0ugyKPw.jpg"
  },
  {
   "id": "tm-Z698xZC2Z16vAF8Z_v",
@@ -504,14 +420,14 @@
   "img": "https://s1.ticketm.net/dam/a/987/d708119f-6026-422c-b7cd-240b00c8f987_SOURCE"
  },
  {
-  "id": "se-5587fd5636",
+  "id": "se-d63a0143ea",
   "cat": "popup",
-  "title": "Community Dance",
+  "title": "Community Dance at Gasteig HP8",
   "date": "2027-01-23",
   "time": "Jan 23, 11:00 AM",
-  "loc": "Halle E, Munich, Germany",
+  "loc": "Gasteig HP8, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=Community%20Dance",
+  "igUrl": "https://www.google.com/search?q=Community%20Dance%20at%20Gasteig%20HP8",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRLcA5YNqWDzOKAhW5vOk_vUvboD2WNld5aG-ZGf49HqpO46t87gsAGZ64EdOfOqQtyLKpfZzyqMYED_Y"
  },
@@ -537,19 +453,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=WINE%20BASICS%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/eSifvIlaSqa4-L5sII-SpjHIyZ9l95CkthiXbHVuuY8.jpg"
- },
- {
-  "id": "pk-c381e5d1fd",
-  "cat": "popup",
-  "title": "This Way Munich Eisstockschießen",
-  "date": "2027-01-24",
-  "time": "So 16:15",
-  "loc": "Lagerhausstraße 15, München-Sendling",
-  "ig": "",
-  "igUrl": "https://luma.com/kcjp0one",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/ap/c5158d35-6d9c-46ac-bb1b-de673f0d3c7a.png"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/tS1JxeUKYtOmiuq1hz5pMCyUBQ8lmyL2zHMy7x9K41c.jpg"
  },
  {
   "id": "se-4595779bd4",
@@ -573,7 +477,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Saucenlust%20und%20Saucenzauber",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ492XnddjcmZ-ycpCLHEsUds.jpg"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQToBaIfILiobKElZqWI6uURG5-VFsb5lnZhJ1IYqx3Fn59SGMEjEl9rAw8OEY9B5GfKzrgRqxAq_k1-vY"
  },
  {
   "id": "tm-Z698xZC2Z16vfkaxuV",
@@ -597,7 +501,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Antipasti%20%26%20Wein",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ40aUMJJ_lyq8i_4_vaI-ZCg.jpg"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7Y_CWiBNUVPZUb4-yln-DqG4k7ooi849S9Tw-7Jl0VucGtbwM_JAN_fGOESyZAJ6-sqUk2tU-8s65Pms"
  },
  {
   "id": "se-e65be2feca",
@@ -609,19 +513,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Aperitivo%20all%E2%80%99Eataliana%3A%20Lernen%20%26%20Gemeinsam%20Genie%C3%9Fen",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ46deonBRuwOvq1_gXrbvGvU.jpg"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkiTvXykhZhcAU43SkrDaOkvAB9F2e60la8VeMJEhAwTEZv5hsmp2b5IUKAZNBFTSepWOweYcukI1oQQI"
  },
  {
-  "id": "pk-0e0ed9073b",
+  "id": "se-bb5b778c94",
   "cat": "popup",
-  "title": "TUM.ai E-Lab Final Pitch",
+  "title": "L'Aperitivo POP - Cocktail & Panini Night",
   "date": "2027-01-28",
-  "time": "Do 17:30",
-  "loc": "Rainer-Werner-Fassbinder-Platz 1, München",
+  "time": "Jan 28, 6:00 PM",
+  "loc": "Eataly Munich, Munich, Germany",
   "ig": "",
-  "igUrl": "https://luma.com/jdw17gyg",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/4w/cbb6dbb3-d4e9-4626-a726-71565fe3d386.png"
+  "igUrl": "https://www.google.com/search?q=L%27Aperitivo%20POP%20-%20Cocktail%20%26%20Panini%20Night",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc9Iggzq9RvYpa2eNJwgckoVirPW4hHM7NfuI5QRRCF-12kfa4yWebuiEuQsMBVY6boM6-cgpk4zYw1nI"
  },
  {
   "id": "se-4ddfa8736f",
@@ -633,7 +537,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Lehel",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ49rjmZ5gnefEyNAQluw8WhQ.jpg"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuRZ6mI3un6oaTw5IGg2Y15oWpaJ-4eHV5RgxFPGztpzU2FEWmwL7fb8e7egUiwiqkJkspYlly4paNrYc"
  },
  {
   "id": "se-b39df331b8",
@@ -646,18 +550,6 @@
   "igUrl": "https://www.google.com/search?q=Hullis%20-%20Comedy.%20Dinner.%20Show",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMuioOmggglaA3er5Y8hW0alh4Z-68pIQkm2bU08RBJiwql8feP9S22UUNMrTNpQy3kDixWvl3PorGbg"
- },
- {
-  "id": "pk-79a43751c6",
-  "cat": "popup",
-  "title": "Film: Linka Linka (OmeU) 一个夜晚与三个夏天 @Werkstattkino",
-  "date": "2027-01-31",
-  "time": "So 15:00",
-  "loc": "Rückgebäude, Fraunhoferstraße 9, München",
-  "ig": "",
-  "igUrl": "https://luma.com/fe163pgx",
-  "desc": "Über luma.com gefunden.",
-  "img": "https://images.lumacdn.com/uploads/zg/66f335a0-59a8-4089-a87b-240c8351127c.png"
  },
  {
   "id": "tm-Z698xZC2Z16evJ7N0E",
@@ -729,7 +621,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Dreim%C3%BChlenviertel%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/OuZk9IhKap4I6OaBemJZ42fhFCn2Kd10ZTeoYLk3sJI.jpg"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQxHS4ZN0av4JHBX0xOco8YlmV454qmuq3ZNXW0R-5d8Jb1hTfkeowWN0YjQvXKDBmaUbOm-hDmmedKRw"
  },
  {
   "id": "tm-Z698xZC2Z16v7z7yeZ",
@@ -912,6 +804,18 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROnFr5LxkwTCvoYRwLSFr3PAOHKlpnsq3IVzHhGWlYI8wUspbrbiIaBhP03qUIPg10Xc48YX_SPfWGARE"
  },
  {
+  "id": "se-c2b7ba56ff",
+  "cat": "popup",
+  "title": "Community Dance",
+  "date": "2027-02-21",
+  "time": "Feb 21, 11:00 AM",
+  "loc": "Gasteig HP8, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Community%20Dance",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnM74yqzlxeETwky1RpPm4hzIORzkdre3NkfblVaKnrrQitek2J5Xm0Pudkok28G0-rnZlJ0q6qSGOn-4"
+ },
+ {
   "id": "tm-Z698xZC2Z16v0zA740",
   "cat": "music",
   "title": "Jacob Banks",
@@ -970,6 +874,18 @@
   "igUrl": "https://www.ticketmaster.de/event/wizthemc-around-the-sun-tour-tickets/1833331501?language=en-us",
   "desc": "Music · Rock in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/c56/73108d81-6326-48dd-b276-5ff00e842c56_SOURCE"
+ },
+ {
+  "id": "se-2910144f29",
+  "cat": "popup",
+  "title": "New Space Summit",
+  "date": "2027-03-01",
+  "time": "Mar 1",
+  "loc": "Science Congress Center Munich, Garching, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=New%20Space%20Summit",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA30cMkS0DJGZbLI8j3eIMW8IZ9E4hYygCutwziIJzSrjKWilM74F398g9MOJvS-XDOXjt6PCt884r7Lc"
  },
  {
   "id": "tm-Z698xZC2Z16vJppdv4",
@@ -1437,7 +1353,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Tech%20Job%20Fair%20Spring%20%28Tech%20Job%20Messe%29",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWQK2Nn4NIyaVUlunIqnOXZ9VRtc3ngnH3064oNZx_9VdGd7jl7OZuQymTyvfGUmQqWJwPsajswqgUez8"
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXj8yWUs6vwx3PukFQgJfBLDNyOOc_jBzRTECfytTkaOvO1zEsU9vF7IzcVFgIe_s7Jt87Xv9WTYXc5vQ"
  },
  {
   "id": "tm-Z698xZC2Z1ku-q-38",
@@ -1450,18 +1366,6 @@
   "igUrl": "https://www.ticketmaster.de/event/night-of-the-jumps-freestyle-mx-world-championship-2027-tickets/361761490?language=en-us",
   "desc": "Sports · Motorsports/Racing in Olympiahalle. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/5b5/ff41f8c3-acc2-42de-934d-8fa31223d5b5_TABLET_LANDSCAPE_LARGE_16_9.jpg"
- },
- {
-  "id": "se-fba5580551",
-  "cat": "popup",
-  "title": "BioVaria",
-  "date": "2027-05-03",
-  "time": "May 3",
-  "loc": "Sofitel Munich Bayerpost, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=BioVaria",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO_ey2rHs-LMYfRe3wFxkY4wb0eVaS9DOEjcWRbMbnjIZajggTNNMjoXtynBE4XFmbFhFdPowktS8R9Ak"
  },
  {
   "id": "tm-Z698xZC2Z16vkKeFv3",
@@ -1809,7 +1713,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Art%2C%20Pizza%20%26%20Amore%20%E2%80%93%20Italian%20Night",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b2a56d96f082bf66f045544/images/HT_urG2BwBieszEZ0FzY7giigTxQPpF3plZugj6fFsw.jpg"
+  "img": "https://serpapi.com/searches/6b2baa603c714c549e5f68eb/images/AnlG8ndv8PzKMGlCJ4urqkCohTZnRfm-99sDuxHih3M.jpg"
  },
  {
   "id": "tm-Z698xZC2Z16voJp8GV",
