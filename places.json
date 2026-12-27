@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26T10:43:23.308Z",
+  "generatedAt": "2026-12-27T10:49:20.199Z",
   "curated": 106,
   "osm": 800,
   "total": 859
@@ -3623,7 +3623,7 @@
    "features": [
     "terrace"
    ],
-   "pitch": "Aus OpenStreetMap. italian · Weißenburger Platz · geöffnet: Tu-Fr 11:30-22:30; Sa 17:00-22:30; Mo,Su off",
+   "pitch": "Aus OpenStreetMap. italian · Weißenburger Platz · geöffnet: Tu-Fr 11:30-23:00; Sa 17:00-23:00",
    "bookingUrl": "https://www.piazzetta-muenchen.de/",
    "osm": true
   },
