@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-27T10:49:20.199Z",
+  "generatedAt": "2026-12-28T12:39:42.499Z",
   "curated": 106,
   "osm": 800,
   "total": 859
@@ -20047,6 +20047,37 @@
    "osm": true
   },
   {
+   "id": "osm-n13962998324",
+   "type": "restaurant",
+   "name": "Haderner Kleines Brauhaus - Bio-Restaurant und Biergarten",
+   "neighborhood": "München",
+   "cuisine": [
+    "bavarian",
+    "brunch"
+   ],
+   "price": 2,
+   "occasion": [
+    "casual",
+    "date",
+    "family",
+    "group",
+    "business"
+   ],
+   "mood": [
+    "cozy",
+    "lively",
+    "traditional",
+    "trendy"
+   ],
+   "exclusivity": 1,
+   "features": [
+    "terrace"
+   ],
+   "pitch": "Aus OpenStreetMap. bavarian breakfast cake coffee shop german local · Großhaderner Straße · geöffnet: Mo-Tu 10:00-18:00; We-Fr 10:00-22:00; Sa 10:00-16:00",
+   "bookingUrl": "https://www.haderner.de/",
+   "osm": true
+  },
+  {
    "id": "osm-n14049638301",
    "type": "restaurant",
    "name": "Annam",
@@ -24094,35 +24125,6 @@
    "features": [],
    "pitch": "Aus OpenStreetMap. burger · Heßstraße · geöffnet: Tu,We 11:00-14:30, Tu-Fr 17:00-21:30, Sa 16:00-22:00, Su 15:",
    "bookingUrl": "https://www.tastemyburger.com",
-   "osm": true
-  },
-  {
-   "id": "osm-n320746511",
-   "type": "restaurant",
-   "name": "Il Veliero",
-   "neighborhood": "Aschheim",
-   "cuisine": [
-    "italian"
-   ],
-   "price": 2,
-   "occasion": [
-    "casual",
-    "date",
-    "family",
-    "celebration"
-   ],
-   "mood": [
-    "cozy",
-    "lively",
-    "romantic",
-    "traditional"
-   ],
-   "exclusivity": 1,
-   "features": [
-    "terrace"
-   ],
-   "pitch": "Aus OpenStreetMap. italian · Erdinger Straße · geöffnet: Mo-Fr 11:00-14:30,18:00-23:00; Sa 18:00-23:00; Su 11:00-14:3",
-   "bookingUrl": "https://ilveliero.de/",
    "osm": true
   }
  ]
