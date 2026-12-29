@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-28T12:39:42.499Z",
+  "generatedAt": "2026-12-29T11:49:59.337Z",
   "curated": 106,
   "osm": 800,
   "total": 859
@@ -20019,6 +20019,33 @@
    "osm": true
   },
   {
+   "id": "osm-n13666287984",
+   "type": "restaurant",
+   "name": "Rasa Kopi Specialty Coffee",
+   "neighborhood": "München",
+   "cuisine": [
+    "brunch"
+   ],
+   "price": 1,
+   "occasion": [
+    "casual",
+    "date",
+    "family"
+   ],
+   "mood": [
+    "cozy",
+    "lively",
+    "trendy"
+   ],
+   "exclusivity": 1,
+   "features": [
+    "terrace"
+   ],
+   "pitch": "Aus OpenStreetMap. coffee shop · Theresienstraße · geöffnet: Mo-Fr 08:00-19:00; Sa-Su 09:30-20:00",
+   "bookingUrl": "https://rasakopi.coffee/",
+   "osm": true
+  },
+  {
    "id": "osm-n13928653040",
    "type": "restaurant",
    "name": "El Greco",
@@ -24101,30 +24128,6 @@
    ],
    "pitch": "Aus OpenStreetMap. turkish · Thalkirchner Straße · geöffnet: Mo-Fr 17:00-24:00, Sa 11:00-24:00, Su,PH 10:00-24:00",
    "bookingUrl": "https://www.myrarestaurant-muenchen.de/contact",
-   "osm": true
-  },
-  {
-   "id": "osm-n319258996",
-   "type": "restaurant",
-   "name": "Taste My Burger",
-   "neighborhood": "München",
-   "cuisine": [
-    "international"
-   ],
-   "price": 2,
-   "occasion": [
-    "casual",
-    "date",
-    "family"
-   ],
-   "mood": [
-    "cozy",
-    "lively"
-   ],
-   "exclusivity": 1,
-   "features": [],
-   "pitch": "Aus OpenStreetMap. burger · Heßstraße · geöffnet: Tu,We 11:00-14:30, Tu-Fr 17:00-21:30, Sa 16:00-22:00, Su 15:",
-   "bookingUrl": "https://www.tastemyburger.com",
    "osm": true
   }
  ]
