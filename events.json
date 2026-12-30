@@ -1,41 +1,5 @@
 [
  {
-  "id": "se-44bd7fd0fe",
-  "cat": "popup",
-  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
-  "date": "2026-12-29",
-  "time": "Dec 29, 9:00 PM",
-  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
- },
- {
-  "id": "se-666c057902",
-  "cat": "popup",
-  "title": "Deep Meditation Journey",
-  "date": "2026-12-29",
-  "time": "Dec 29, 8:15 PM",
-  "loc": "etisch., Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Deep%20Meditation%20Journey",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJyQdjPKB5dnE-iu4N3qT_JGrY2TON7_5_BrPuONW9h488KK7gcnZDx4ZGs-uiSdrTbe4B3MulQ1GpnaI"
- },
- {
-  "id": "se-e953d04fab",
-  "cat": "popup",
-  "title": "Open House",
-  "date": "2026-12-30",
-  "time": "Dec 30, 6:00 PM",
-  "loc": "Bellevue di Monaco, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Open%20House",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1N9rHgZNum6cNtAvTQPRm2yu0riNLwv6msNaJelqpfo1wUAZrrDYmekjyjRozCBuydxeN_V482IHXg2Y"
- },
- {
   "id": "se-f33b2b1ab6",
   "cat": "popup",
   "title": "Dialogcafé",
@@ -45,7 +9,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Dialogcaf%C3%A9",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRko7P55nmcfA3ZgrnLIIX5OrHzR85neuWhD8ybO1F65F0441OTg0-6eUSLKHvkrRLSHTrbJo2LO0uxFpE"
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgVaLTeVma2IEgYe2iDatq3Gw0HEEGDCTzvq9b7rvgmFJx4I_aazBrNBXFi4IAQxzsG27_oRFpbkVsoAE"
  },
  {
   "id": "se-b175c98cc2",
@@ -108,6 +72,18 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkB-p7vXuERdxNSR5mQU29qo8RP6hpJqTXlJ3t3oab9FshOzz1eMESH34LUULQj5Ne92OTfcMJJJxZRRU"
  },
  {
+  "id": "se-1bf10a78cb",
+  "cat": "popup",
+  "title": "Pub Crawl: Meet New People & Explore the Nightlife",
+  "date": "2027-01-05",
+  "time": "Jan 5, 9:00 PM",
+  "loc": "La Fiesta Muenchen Cantina y Bar Mexicano, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Pub%20Crawl%3A%20Meet%20New%20People%20%26%20Explore%20the%20Nightlife",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
+ },
+ {
   "id": "se-a66ec45e78",
   "cat": "popup",
   "title": "International Queer Meetup",
@@ -144,18 +120,6 @@
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIBsn_KrXwXqCKtXzxS6FHW_jjYG85RGgJlFlqhMlNfAxHStImJvv-GY1fq8owHhAcs5iSLL8GCpSddA"
  },
  {
-  "id": "se-f5f428c163",
-  "cat": "popup",
-  "title": "Entrepreneur Meetup",
-  "date": "2027-01-12",
-  "time": "Jan 12, 7:00 PM",
-  "loc": "SUPER* Neo Brasserie & Bar, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Entrepreneur%20Meetup",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2i8Un1fc39QIZzfwVlBIABES35AIzzl3NG2UP6FUmgCviaUf2MsESJuXxWlao4KCBzkudJnSJOl94YbQ"
- },
- {
   "id": "se-acb4dba21e",
   "cat": "biz",
   "title": "BVMID Unternehmer:DIALOG | Netzwerken. Austausch. Neue Kontakte.",
@@ -178,6 +142,30 @@
   "igUrl": "https://www.google.com/search?q=Female%20Business%20Lunch",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRePTbi_Y8JCiSsddRI6x0QqCFoExzwqdjx9p28YcEQ3pi-lxvRCDC0hxypfHcF3Ws3olfWwVa_qJ92xzE"
+ },
+ {
+  "id": "se-8048b8dc71",
+  "cat": "popup",
+  "title": "Social Night Out",
+  "date": "2027-01-14",
+  "time": "Jan 14, 8:45 PM",
+  "loc": "Brunnenbuberl, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Social%20Night%20Out",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSchwBxhWWmV809XZ61MrrlOyNGE1xezZurkHm2MUJU5aFjXcHpa5H3zkDYknd5D8LDTNa02nsfNsBiqEA"
+ },
+ {
+  "id": "se-430525c4ab",
+  "cat": "popup",
+  "title": "Speed Friending Night: Meet Locals & Expats",
+  "date": "2027-01-16",
+  "time": "Jan 16, 7:00 PM",
+  "loc": "KOOS Hotel & Apartments, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Speed%20Friending%20Night%3A%20Meet%20Locals%20%26%20Expats",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK8qQP5jWY5WqjuKXTygzyZ9ES4_OJoT6xJI8iGzlUIUuPYb_GVhVMMhLYCqOIUI28VF0XgQfRMAaIIVg"
  },
  {
   "id": "se-303ee85302",
@@ -225,7 +213,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b339e4066900e22fea15540/images/aOCaaaQUJxuc7IJPIlCxO4aihDnuwYuWqT3no_24zgw.jpg"
+  "img": "https://serpapi.com/searches/6b34ea30614eba9d4d5d55db/images/sDEwezDLlWIN_v_p1zcNPpv9Ll9PD3736-XEc7JTgh0.jpg"
  },
  {
   "id": "se-39b53030db",
@@ -237,7 +225,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Law%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b339e4066900e22fea15540/images/XL3tyyz9SzXl0TpITAbQOS_zQ-_2QNYN42UHfzbaQUQ.jpg"
+  "img": "https://serpapi.com/searches/6b34ea30614eba9d4d5d55db/images/9l6nvLLbgGT3phL2LgCzAhZOGIGxbs-0g_QwPu4FpLA.jpg"
  },
  {
   "id": "se-8f22a43fc8",
@@ -285,7 +273,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=M%C3%BCnchner%20Tech-Slam%3A%20Speed-Dating%20mit%20M%C3%BCnchner%20Technologie-Unternehmen",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq9nhM3U0X2xkBFGeSwhIuSBQ_PgZioHwGjTsvLFcvt99TYILUboya2ygRMveS_sRx02ZLs8aZh2EUyIg"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQK9ScSOUC1dO-ZBvkVPZOSKRJ8SXsn_PN6o2yYScgfBSZSjWlQWSwq6DX7x5LREcVj4h9ruWvD17rUPE"
  },
  {
   "id": "tm-Z698xZC2Z16vfkaxuV",
@@ -334,6 +322,18 @@
   "igUrl": "https://www.ticketmaster.de/event/comastatic-europe-uk-2027-tickets/1351327849?language=en-us",
   "desc": "Music · Rock in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/834/5d6839ff-09a2-438e-895a-befebb3a4834_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+ },
+ {
+  "id": "se-06a4b147ca",
+  "cat": "popup",
+  "title": "Dance & Mental Health Workshop",
+  "date": "2027-02-04",
+  "time": "Feb 4, 6:00 PM",
+  "loc": "University Library of the Technische Universität München, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Dance%20%26%20Mental%20Health%20Workshop",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBVUh_7kJsvCtj2ZFLb5K3057jRYx7J-urYwHHgPbBcVUsB_f0wDCzgR0hfdMb19q71bLC-aU0oKiuyHM"
  },
  {
   "id": "tm-Z698xZC2Z1kP4e4r4",
@@ -417,7 +417,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Lunchtime%20with%20Siemens%20for%20Startups",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3oJOvQhIOvEtjJqBSNvmqUvORY-Q7BZNtdX156wAP9hFeZRfI-LfugyBtFjDE6nDnRvw_tfBDdPMuteU"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdF_aq6KKe0_tsRyMa0797Mu1zHCrEHpOJtgeGVMI3XXyVvRZ9y3cMEcTww0DtEfkP69hFuvCecjV2FCo"
  },
  {
   "id": "tm-Z698xZC2Z1kvoGzqw",
@@ -537,7 +537,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Jobmesse",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUyFArGmDiw1HbOUA3E8x0FEqAw7IsJTCJtBM0BHxlEX6j3qWQtPLZ39XS25GM3pcOQ-7S8g3vhlUdMBw"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROnFr5LxkwTCvoYRwLSFr3PAOHKlpnsq3IVzHhGWlYI8wUspbrbiIaBhP03qUIPg10Xc48YX_SPfWGARE"
  },
  {
   "id": "se-c2b7ba56ff",
@@ -1056,18 +1056,6 @@
   "img": "https://s1.ticketm.net/dam/a/714/f7eb2dd6-5959-4c55-8276-6e26af72e714_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
-  "id": "se-0108fa3973",
-  "cat": "popup",
-  "title": "Tech Job Fair Spring (Tech Job Messe)",
-  "date": "2027-04-22",
-  "time": "Apr 22, 6:00 PM",
-  "loc": "Sirius Konferenzzentrum, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Tech%20Job%20Fair%20Spring%20%28Tech%20Job%20Messe%29",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXj8yWUs6vwx3PukFQgJfBLDNyOOc_jBzRTECfytTkaOvO1zEsU9vF7IzcVFgIe_s7Jt87Xv9WTYXc5vQ"
- },
- {
   "id": "tm-Z698xZC2Z1ku-q-38",
   "cat": "popup",
   "title": "NIGHT of the JUMPs - Freestyle MX World Championship 2027",
@@ -1149,7 +1137,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Forward%20Festival",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYZY8mfUlX8iVmkQ5pCAVhfza056PjYqQ9KD3xXcBBPJ7AjkTuAIamkpJKXiqq5xeR1Lwbn-qCxgIp1a8"
+  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8HFLedweuFGmXhnyCu0a10jQ2AxF3800_CSXeB_ozV3Fm5hgTJRVJopd5GU1ka7L1Iri3OtVsDIiYo-4"
  },
  {
   "id": "tm-Z698xZC2Z16vaeobJ7",
@@ -1197,7 +1185,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=HUSTLE%20Entrepreneur%20Networking%20Event",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq3K2BsyQNtn-FMtETe_b9580pD6udYQQtq6ZDJIOq4C7tXOwyLz4T4V1iMeehfbrbxsB8-vP9S6QaOw4"
+  "img": "https://serpapi.com/searches/6b34ea30614eba9d4d5d55db/images/zMrC8x9BdqqjvObrajiiatBDaXAcM1XfTe-NPLcmquo.png"
  },
  {
   "id": "tm-LvZ18Qs1haIJmONey_3mT",
@@ -1305,7 +1293,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Tanz%20den%20Gasteig",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQatslhUkt1d_Z188PcRxqpvBt4rceLTLlO51j_tycB9Vo1FHJxkPy_A89bJS_Ndzkwm-BJaXs-grkVG80"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRUM49vyPIH3EEXTZijkNf0N4-CtawrJGfgTI4YgHCrpoVRtqTR8RTxLRfDU8r_8YP9AXTAk5oyVXnmX8"
  },
  {
   "id": "tm-Z698xZC2Z16vpd83rZ",
