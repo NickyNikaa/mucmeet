@@ -1,17 +1,5 @@
 [
  {
-  "id": "se-f33b2b1ab6",
-  "cat": "popup",
-  "title": "Dialogcafé",
-  "date": "2026-12-30",
-  "time": "Dec 30, 6:30 PM",
-  "loc": "Kulturzentrum Giesinger Bahnhof, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Dialogcaf%C3%A9",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgVaLTeVma2IEgYe2iDatq3Gw0HEEGDCTzvq9b7rvgmFJx4I_aazBrNBXFi4IAQxzsG27_oRFpbkVsoAE"
- },
- {
   "id": "se-b175c98cc2",
   "cat": "popup",
   "title": "Every Thursday After-Work Socializing | Meet New People, Make New Connections",
@@ -22,18 +10,6 @@
   "igUrl": "https://www.google.com/search?q=Every%20Thursday%20After-Work%20Socializing%20%7C%20Meet%20New%20People%2C%20Make%20New%20Connections",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIXFvFxx5uVEMfH5AYXQyCIBTZN2mp7Oj6tN6n6-1hMMS3gOZpW1TMsltsWByrrWYsvjTytzgL03gRl_g"
- },
- {
-  "id": "se-c9d98a8cd5",
-  "cat": "music",
-  "title": "Travelers and Locals Meetup",
-  "date": "2026-12-31",
-  "time": "Dec 31, 7:00 PM",
-  "loc": "Café le hygge, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Travelers%20and%20Locals%20Meetup",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDjDr5sb8QuYVHnlhkxq2T6EZdHmakxRL5lZR8GHfZAJmU3CqYjRGUdTYzW3lvyL8JnE_TeTF10hztLOw"
  },
  {
   "id": "se-280aa8bad6",
@@ -84,6 +60,18 @@
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUYb71X0ugJ0Lw_ZfaQSKI934LyeJrkXV7STVVTqzvZmO8TLHbHlv6cTyKU4a7thY7_TKbOxR03pLa5QA"
  },
  {
+  "id": "se-4ccbf09868",
+  "cat": "popup",
+  "title": "Helene Winterfest",
+  "date": "2027-01-05",
+  "time": "Jan 5, 9:00 PM",
+  "loc": "Helene Disco, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Helene%20Winterfest",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBseVi8TaUJVuEGKNqqJ78aPSs-5SMvTkDOQMNF6_wEDAz3t0F9dKuHtxOVeGofxLjomE9B77khcHPjwo"
+ },
+ {
   "id": "se-a66ec45e78",
   "cat": "popup",
   "title": "International Queer Meetup",
@@ -108,6 +96,18 @@
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReWLA0ZN_ZDHGHXyl9GVjkNxDPftlbh8rl9PgzV7Zvima8KTF8ECereY81-Py30KTMxKYaWzm3diGeOVI"
  },
  {
+  "id": "se-5bf363af0e",
+  "cat": "popup",
+  "title": "Speed Friending Night: Meet Locals & Expats",
+  "date": "2027-01-09",
+  "time": "Jan 9, 7:00 PM",
+  "loc": "KOOS Hotel & Apartments, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Speed%20Friending%20Night%3A%20Meet%20Locals%20%26%20Expats",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ464p6_srtQH_93PngoMebICSzcDwTqAESneaLpUT-HSX3xHgUO0yuatMl1B6Bmei7Gx5FhROoD6L2cAY"
+ },
+ {
   "id": "se-724511cad6",
   "cat": "popup",
   "title": "Creative Meetup - The Creative Table",
@@ -118,6 +118,18 @@
   "igUrl": "https://www.google.com/search?q=Creative%20Meetup%20-%20The%20Creative%20Table",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBIBsn_KrXwXqCKtXzxS6FHW_jjYG85RGgJlFlqhMlNfAxHStImJvv-GY1fq8owHhAcs5iSLL8GCpSddA"
+ },
+ {
+  "id": "se-f5f428c163",
+  "cat": "popup",
+  "title": "Entrepreneur Meetup",
+  "date": "2027-01-12",
+  "time": "Jan 12, 7:00 PM",
+  "loc": "SUPER* Neo Brasserie & Bar, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Entrepreneur%20Meetup",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpyjESP6WJrvhWPs5EBa2xR-i3PHPE87n4BmaPN-g2AYD0ivQ6u0rYmfiuH-r8KYuZ8mDONG-tvnrryAg"
  },
  {
   "id": "se-acb4dba21e",
@@ -154,18 +166,6 @@
   "igUrl": "https://www.google.com/search?q=Social%20Night%20Out",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSchwBxhWWmV809XZ61MrrlOyNGE1xezZurkHm2MUJU5aFjXcHpa5H3zkDYknd5D8LDTNa02nsfNsBiqEA"
- },
- {
-  "id": "se-430525c4ab",
-  "cat": "popup",
-  "title": "Speed Friending Night: Meet Locals & Expats",
-  "date": "2027-01-16",
-  "time": "Jan 16, 7:00 PM",
-  "loc": "KOOS Hotel & Apartments, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Speed%20Friending%20Night%3A%20Meet%20Locals%20%26%20Expats",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK8qQP5jWY5WqjuKXTygzyZ9ES4_OJoT6xJI8iGzlUIUuPYb_GVhVMMhLYCqOIUI28VF0XgQfRMAaIIVg"
  },
  {
   "id": "se-303ee85302",
@@ -213,7 +213,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b34ea30614eba9d4d5d55db/images/sDEwezDLlWIN_v_p1zcNPpv9Ll9PD3736-XEc7JTgh0.jpg"
+  "img": "https://serpapi.com/searches/6b3640027d12333f01afb610/images/WyxolK_ggOZM5EM9zf7gh49B-TWIksmq1y4Z0d6iP84.jpg"
  },
  {
   "id": "se-39b53030db",
@@ -225,7 +225,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Law%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b34ea30614eba9d4d5d55db/images/9l6nvLLbgGT3phL2LgCzAhZOGIGxbs-0g_QwPu4FpLA.jpg"
+  "img": "https://serpapi.com/searches/6b3640027d12333f01afb610/images/fd88StZGI9P9tVdB61RP6ijY82XtDyyyMTHkWfx6JE8.jpg"
  },
  {
   "id": "se-8f22a43fc8",
@@ -264,6 +264,18 @@
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRLcA5YNqWDzOKAhW5vOk_vUvboD2WNld5aG-ZGf49HqpO46t87gsAGZ64EdOfOqQtyLKpfZzyqMYED_Y"
  },
  {
+  "id": "se-bb61684bff",
+  "cat": "popup",
+  "title": "Ladies Day Disco",
+  "date": "2027-01-23",
+  "time": "Jan 23, 2:00 PM",
+  "loc": "P1 Club, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Ladies%20Day%20Disco",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrKHNA2WRIUv1Xk8eCCZoCEWXWUKLrBtt-q7Ww-goxGhSiuNMXuSHkUcmzt0a5xbBLW8ZVpFJjQ4peMSg"
+ },
+ {
   "id": "se-4595779bd4",
   "cat": "biz",
   "title": "Münchner Tech-Slam: Speed-Dating mit Münchner Technologie-Unternehmen",
@@ -286,6 +298,18 @@
   "igUrl": "https://www.ticketmaster.de/event/cirque-du-soleil-ovo-tickets/1506262374?language=en-us",
   "desc": "Arts & Theatre · Spectacular in Olympiahalle. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/dd5/188d996a-b39d-4a01-a659-eb587e1afdd5_SOURCE"
+ },
+ {
+  "id": "se-c453737365",
+  "cat": "biz",
+  "title": "Female Business Meetup",
+  "date": "2027-01-27",
+  "time": "Jan 27, 7:00 PM",
+  "loc": "El Chapo Bar & Grill Neuhausen, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Female%20Business%20Meetup",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYWmf98L_q-NUIwTnExODX1z48ER_4uaZuKzxVvLdrCnyS_kl1RZp90Shyo37fkRzaGEwmofHgxldUh10"
  },
  {
   "id": "tm-Z698xZC2Z16evJ7N0E",
@@ -322,18 +346,6 @@
   "igUrl": "https://www.ticketmaster.de/event/comastatic-europe-uk-2027-tickets/1351327849?language=en-us",
   "desc": "Music · Rock in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/834/5d6839ff-09a2-438e-895a-befebb3a4834_TABLET_LANDSCAPE_LARGE_16_9.jpg"
- },
- {
-  "id": "se-06a4b147ca",
-  "cat": "popup",
-  "title": "Dance & Mental Health Workshop",
-  "date": "2027-02-04",
-  "time": "Feb 4, 6:00 PM",
-  "loc": "University Library of the Technische Universität München, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Dance%20%26%20Mental%20Health%20Workshop",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBVUh_7kJsvCtj2ZFLb5K3057jRYx7J-urYwHHgPbBcVUsB_f0wDCzgR0hfdMb19q71bLC-aU0oKiuyHM"
  },
  {
   "id": "tm-Z698xZC2Z1kP4e4r4",
@@ -549,7 +561,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Community%20Dance",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXoS49PMNzhR45YwJuXUf_SYOhq4pI16vKYW8QH0cmG2Xa6O4Gsx1i6vlfd2WoGhBe7QIeSENsvSW5X4c"
+  "img": "https://serpapi.com/searches/6b36400b77e19d3393baf8c6/images/kKdn3aY10xXQlPjik03A11r4WtxRpNgJ1Cvg4tBVYls.jpg"
  },
  {
   "id": "tm-Z698xZC2Z16v0zA740",
@@ -696,14 +708,14 @@
   "img": "https://s1.ticketm.net/dam/a/2aa/d423f73e-e6fb-440e-b8ee-40b25b80c2aa_SOURCE"
  },
  {
-  "id": "se-eb570161a4",
+  "id": "se-430e5d2624",
   "cat": "popup",
-  "title": "SHINE 2027",
+  "title": "Shine 2027",
   "date": "2027-03-12",
   "time": "Mar 12",
   "loc": "Kleine Olympiahalle München, Munich, Germany",
   "ig": "",
-  "igUrl": "https://www.google.com/search?q=SHINE%202027",
+  "igUrl": "https://www.google.com/search?q=Shine%202027",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ42yn030-qKmoi4RMVcI54pwKdq7FxlFB_WfmzJwXZrP0GOfzR2oD0QFfpbdwKhwqUHkujFPtWvWs0dNs"
  },
@@ -1185,7 +1197,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=HUSTLE%20Entrepreneur%20Networking%20Event",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b34ea30614eba9d4d5d55db/images/zMrC8x9BdqqjvObrajiiatBDaXAcM1XfTe-NPLcmquo.png"
+  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq3K2BsyQNtn-FMtETe_b9580pD6udYQQtq6ZDJIOq4C7tXOwyLz4T4V1iMeehfbrbxsB8-vP9S6QaOw4"
  },
  {
   "id": "tm-LvZ18Qs1haIJmONey_3mT",
@@ -1282,18 +1294,6 @@
   "igUrl": "https://www.ticketmaster.de/event/re6ce-tickets/1515183898?language=en-us",
   "desc": "Music · Alternative in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/b2c/1c10e6c0-fe1d-4477-892f-cd87be8b8b2c_SOURCE"
- },
- {
-  "id": "se-7406e89451",
-  "cat": "popup",
-  "title": "Tanz den Gasteig",
-  "date": "2027-05-29",
-  "time": "May 29, 8:00 PM",
-  "loc": "Gasteig HP8, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=Tanz%20den%20Gasteig",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRUM49vyPIH3EEXTZijkNf0N4-CtawrJGfgTI4YgHCrpoVRtqTR8RTxLRfDU8r_8YP9AXTAk5oyVXnmX8"
  },
  {
   "id": "tm-Z698xZC2Z16vpd83rZ",
