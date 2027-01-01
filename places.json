@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31T11:45:07.513Z",
+  "generatedAt": "2027-01-01T11:58:21.361Z",
   "curated": 106,
   "osm": 800,
   "total": 859
@@ -3260,34 +3260,6 @@
    ],
    "pitch": "Aus OpenStreetMap. international · Erich-Kästner-Straße · geöffnet: Tu-Fr 17:00-00:00; Sa-Su 09:00-00:00",
    "bookingUrl": "https://salta-bar.de/",
-   "osm": true
-  },
-  {
-   "id": "osm-n254277571",
-   "type": "restaurant",
-   "name": "Trachtenvogl",
-   "neighborhood": "München",
-   "cuisine": [
-    "brunch",
-    "european"
-   ],
-   "price": 1,
-   "occasion": [
-    "casual",
-    "date",
-    "family"
-   ],
-   "mood": [
-    "cozy",
-    "lively",
-    "trendy"
-   ],
-   "exclusivity": 1,
-   "features": [
-    "terrace"
-   ],
-   "pitch": "Aus OpenStreetMap. sandwich coffee shop regional german · Reichenbachstraße · geöffnet: Mo-Su 09:00-22:00",
-   "bookingUrl": "https://www.trachtenvogl.de/",
    "osm": true
   },
   {
@@ -24128,6 +24100,30 @@
    ],
    "pitch": "Aus OpenStreetMap. turkish · Thalkirchner Straße · geöffnet: Mo-Fr 17:00-24:00, Sa 11:00-24:00, Su,PH 10:00-24:00",
    "bookingUrl": "https://www.myrarestaurant-muenchen.de/contact",
+   "osm": true
+  },
+  {
+   "id": "osm-n319258996",
+   "type": "restaurant",
+   "name": "Taste My Burger",
+   "neighborhood": "München",
+   "cuisine": [
+    "international"
+   ],
+   "price": 2,
+   "occasion": [
+    "casual",
+    "date",
+    "family"
+   ],
+   "mood": [
+    "cozy",
+    "lively"
+   ],
+   "exclusivity": 1,
+   "features": [],
+   "pitch": "Aus OpenStreetMap. burger · Heßstraße · geöffnet: Tu,We 11:00-14:30, Tu-Fr 17:00-21:30, Sa 16:00-22:00, Su 15:",
+   "bookingUrl": "https://www.tastemyburger.com",
    "osm": true
   }
  ]
