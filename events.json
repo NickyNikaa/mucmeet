@@ -1,5 +1,17 @@
 [
  {
+  "id": "pk-66e40b1e67",
+  "cat": "music",
+  "title": "SA 02.01 • HIGHLIFE Saturdays • Filmcasino",
+  "date": "2027-01-02",
+  "time": "Sa",
+  "loc": "Filmcasino München",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/sa-0201-highlife-saturdays-filmcasino-tickets-2006719904253",
+  "desc": "HIGHLIFE Saturdays im Filmcasino. House, Afrohouse, Hip-Hop & RnB. \nBe naughty. Feel the HIGHLIFE!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199056612%2F2540273640331%2F1%2Foriginal.20261202-125521?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=175cb19663e5b3b9724be3c572723bb3"
+ },
+ {
   "id": "se-c95f541d5c",
   "cat": "walk",
   "title": "Phones OFF for a Walk in the Park",
@@ -24,18 +36,6 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkB-p7vXuERdxNSR5mQU29qo8RP6hpJqTXlJ3t3oab9FshOzz1eMESH34LUULQj5Ne92OTfcMJJJxZRRU"
  },
  {
-  "id": "se-c12f743a07",
-  "cat": "popup",
-  "title": "teatro – the art of show & cuisine | menu by Käfer",
-  "date": "2027-01-03",
-  "time": "Jan 3, 4:00 PM",
-  "loc": "teatro - menu by Käfer - the art of show & cuisine, Munich, Germany",
-  "ig": "",
-  "igUrl": "https://www.google.com/search?q=teatro%20%E2%80%93%20the%20art%20of%20show%20%26%20cuisine%20%7C%20menu%20by%20K%C3%A4fer",
-  "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUCuo6FFWlbQB1Ots5hebYMPrNN6YuaPWXU--KMyWchQQLOUawGDTwuGuj3XAXs5VAFC9ty2D6At3l0Rk"
- },
- {
   "id": "se-1bf10a78cb",
   "cat": "popup",
   "title": "Pub Crawl: Meet New People & Explore the Nightlife",
@@ -58,6 +58,54 @@
   "igUrl": "https://www.google.com/search?q=Helene%20Winterfest",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBseVi8TaUJVuEGKNqqJ78aPSs-5SMvTkDOQMNF6_wEDAz3t0F9dKuHtxOVeGofxLjomE9B77khcHPjwo"
+ },
+ {
+  "id": "pk-d6f7706a9c",
+  "cat": "gastro",
+  "title": "Faschingsauftakt der Kirnarra",
+  "date": "2027-01-05",
+  "time": "Di",
+  "loc": "Feststadl Aschheim",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/faschingsauftakt-der-kirnarra-tickets-2003908083020",
+  "desc": "Inthronisation der Kinder- und Erwachsenenprinzenpaare für die Faschingssaison 2027. Premiere des Showprogramms und klassischer Gardetänze.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F635260949%2F1760144835283%2F1%2Foriginal.20231104-233357?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=49d69884c49d6ec2bde68e88c4c7a760"
+ },
+ {
+  "id": "pk-7c18931661",
+  "cat": "popup",
+  "title": "Schneemaßparty 2027",
+  "date": "2027-01-05",
+  "time": "Di",
+  "loc": "Mehrzweckhalle",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/schneemaparty-2027-tickets-2005201196758",
+  "desc": "Schneemassparty 2027",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198447692%2F284199257844%2F1%2Foriginal.20261121-145138?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.49&fp-y=0.165&s=87e335ab0465cdb98dfabcb3207ecd2e"
+ },
+ {
+  "id": "pk-f5d4589c75",
+  "cat": "popup",
+  "title": "FabLabKids: Lass' Plexi leuchten!",
+  "date": "2027-01-05",
+  "time": "Di",
+  "loc": "FabLab München e.V.",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/fablabkids-lass-plexi-leuchten-tickets-2004110003971",
+  "desc": "Gestalte Dein eigenes leuchtendes Designobjekt!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F835847949%2F120138891355%2F1%2Foriginal.20240828-082301?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=1%2C0%2C1200%2C600&s=90d789269dfed6baa06d42e1a23281f9"
+ },
+ {
+  "id": "pk-e055eb6310",
+  "cat": "popup",
+  "title": "boomIN x Pacha • 3 years Anniversary • DI 05.01.27",
+  "date": "2027-01-05",
+  "time": "Di",
+  "loc": "Pacha",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/boomin-x-pacha-3-years-anniversary-di-050127-tickets-2006668903709",
+  "desc": "3 YEARS boomIN! Premium HIP HOP. TRAP. AFRO. RnB. Celebrate our Anniversary at PACHA Munich",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199715863%2F1051638315133%2F1%2Foriginal.20261213-183527?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e0c64804c14d6c1f6ab2654040f71187"
  },
  {
   "id": "se-a66ec45e78",
@@ -105,7 +153,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Queeramnesty",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFiqd28jO2h88_QauKFAaVK-UbjGkKNkqIkb6BiZjb62bRoTCA-pc56QFw5sN4YDBbSXW3OHmNzceXc_g"
+  "img": "https://serpapi.com/searches/6b38d8311a5b5e3d3c0734fa/images/d5slLWwT_AwQ794NVKxDLhKmZaa96ZjY2OrObb9icM0.jpg"
  },
  {
   "id": "se-efe42602ac",
@@ -117,7 +165,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=AfterWork%20Tasting%3A%20Alkoholfreie%20Weine",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/6t1HtnxqP3UiwirVf6ROZhdiyuSe8LO4sESK8BCh0B0.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/9vtnwssw_xQlEONZ1MPxJMu175-A4dO2wn-AIzneRqA.jpg"
  },
  {
   "id": "se-c3af91540f",
@@ -144,6 +192,18 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT939c1UkLQvkmgTOFDGL1Qvrl5LUh93dTLAGvTj5puELEBWyS-rMmG_Vh6WhofKkiKxF8rPaKcJR-JCbM"
  },
  {
+  "id": "se-ec42edc295",
+  "cat": "popup",
+  "title": "Matching Night",
+  "date": "2027-01-08",
+  "time": "Jan 8, 7:30 PM",
+  "loc": "794 JIDAI, Munich, Germany",
+  "ig": "",
+  "igUrl": "https://www.google.com/search?q=Matching%20Night",
+  "desc": "Gefunden über Google Events.",
+  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtIWy4lPO7Uw0-a9TyCE98Q8wpXsY6s5xE5imcGgiqlKQvOTlTjTFh-amj9OL_vg7P074HffBvYq3Dv8c"
+ },
+ {
   "id": "se-8fb2b268b5",
   "cat": "walk",
   "title": "Wine & Food Walking Tour | Munich Wine Rebels",
@@ -153,7 +213,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/RP1SIa16tGJzw5tcGSwtc6dUTgVH94GNwxjKxNmshOY.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/p1_5wRpMV9WuJlYOvX4HqyqnmvtrT_ZLHi_C3lV7H7o.jpg"
  },
  {
   "id": "se-25250bdd5f",
@@ -165,7 +225,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=WINE%20GAMES%20-%20Tasting%20Room",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/LpJjMB5-P45uvSwiVWYQZjoJicRwpV4M89D_oniaRNw.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/KSmZ-5-Zop4wFnu0j4bc3sedGyR0DR8KYUnXh0zxErc.jpg"
  },
  {
   "id": "se-14df8a9cb9",
@@ -228,6 +288,18 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRhYAKVKOg2oNBJpsCP9biZjVHdWYcANAXiythKvhtxwOGbSsnRUkAiMIMTklzAhGj96yzIzyk-y10I7o"
  },
  {
+  "id": "pk-5e0b567c2c",
+  "cat": "popup",
+  "title": "Nähwerkstatt | 19 – 21 Uhr | Für Erwachsene und Jugendliche ab 16 Jahren",
+  "date": "2027-01-13",
+  "time": "Mi",
+  "loc": "MIXT Kinderkunsthaus gGmbH",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/nahwerkstatt-19-21-uhr-fur-erwachsene-und-jugendliche-ab-16-jahren-tickets-2002494858026",
+  "desc": "Nähwerkstatt | 19 – 21 Uhr | Für Erwachsene und Jugendliche ab 16 Jahren",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194623219%2F200674814992%2F1%2Foriginal.20260929-130838?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7589e76eb64718492ca88692d769930b"
+ },
+ {
   "id": "se-0a78cda90e",
   "cat": "biz",
   "title": "Female Business Lunch",
@@ -261,7 +333,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Eataly%20Vino%20Festival%20-%20Essen%2C%20Wein%20%26%20Musik",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/5CHc3dL68RcV41gLsHw4CKpAZZ1LAmEtGqBl7i0PIco.png"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/udgy5habkT2sMYWAOlHPq4I3Br7GGc8q3glF5G00t-c.png"
+ },
+ {
+  "id": "pk-26f8414e0a",
+  "cat": "popup",
+  "title": "Maria Anastasia",
+  "date": "2027-01-14",
+  "time": "Do",
+  "loc": "Johannissaal",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.com/e/maria-anastasia-tickets-2004217736201",
+  "desc": "ALBA - Neoklassik & Crossover",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197486154%2F402532934537%2F1%2Foriginal.20261107-111303?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50d38efda4a45bad2146900306b7eab1"
  },
  {
   "id": "se-31440f2b84",
@@ -273,7 +357,31 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20Dating%20-%20Wine%20Tasting%20%26%20Gruppen-Speed%20Dating%20Event%21%20%2835-49%20J.%29",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/l5I-Vt7BgWdcsfKSvBLz1MehPnUWIeXK-akwAqX0lAQ.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/XdiJeV2RaturE9HDV0H8VP-9Nk03HGb7iFCrJgXVsss.jpg"
+ },
+ {
+  "id": "pk-bb665a7cc9",
+  "cat": "popup",
+  "title": "Familienzeit-Workshop: Ins Blaue hinein! | 3- bis 6-Jährige m. erw. Begl.",
+  "date": "2027-01-15",
+  "time": "Fr",
+  "loc": "MIXT Kinderkunsthaus gGmbH",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/familienzeit-workshop-ins-blaue-hinein-3-bis-6-jahrige-m-erw-begl-tickets-2004279240161",
+  "desc": "Familienzeit-Workshop: Ins Blaue hinein! | Für 3- bis 6-Jährige mit erwachsener Begleitung",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1153915273%2F200674814992%2F1%2Foriginal.20251015-142010?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C247%2C4030%2C2015&s=88e5db376ed2cbc589712b4d5479ff2d"
+ },
+ {
+  "id": "pk-bd55ddbb72",
+  "cat": "music",
+  "title": "Print After Work – Linocut Taster Evening Munich (Linoldruck)",
+  "date": "2027-01-15",
+  "time": "Fr",
+  "loc": "Ideenreich Solln",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/print-after-work-linocut-taster-evening-munich-linoldruck-tickets-2005635035381",
+  "desc": "Switch off after work: learn linocut basics & print your own mini motif.  No experience needed, all materials included.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186866425%2F164264745195%2F1%2Foriginal.20260614-134329?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c641888f41890746820238e69fce331b"
  },
  {
   "id": "se-430525c4ab",
@@ -297,7 +405,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20Casino%3A%20Gamble%2C%20Sip%2C%20Win%21",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/YQ6eaynwgJVEEPb4He57UC2CEvXoBoWobgbFK34iVnc.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXujCWKGn2FvkC_3gfuIHuiT8.jpg"
  },
  {
   "id": "se-e353c3b357",
@@ -309,7 +417,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Neuhausen%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/s-apLWTU75PgXCSZHeIcHMiYi7rxem6FGRxT-4-wySQ.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/jRwsUDzEnjr7EyLqMPpWpAWCZq4lW4lw7TFgrn3na4E.jpg"
  },
  {
   "id": "se-193180e196",
@@ -321,7 +429,67 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=An%20Idiot%E2%80%99s%20Guide%20to%20Wine%3A%20Comedy%20%26%20Wein",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfMUnN3P9lvafDQjQ-akX8_vK92NA9EyfpUqJ1OTP5W9o9b7U0hQQg727VIk68otQqGH8nHrYxc8SNupU"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXukfuLhwLq6twkJme4DdvsxY.jpg"
+ },
+ {
+  "id": "pk-f711902a7e",
+  "cat": "popup",
+  "title": "FabLabKids: Trickfilm - Stop-Motion-Movies mit dem iPad erstellen",
+  "date": "2027-01-16",
+  "time": "Sa",
+  "loc": "FabLab München e.V.",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/fablabkids-trickfilm-stop-motion-movies-mit-dem-ipad-erstellen-tickets-2000300736349",
+  "desc": "Tauche ein in die Welt des Trickfilms und bringe Deine Ideen auf die Leinwand und erstelle mit dem iPad einen Trickfilm!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F140148799%2F120138891355%2F1%2Foriginal.20210629-062542?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C225%2C1256%2C628&s=7bee7ab3e3a32e1b02c7f88d7e50f440"
+ },
+ {
+  "id": "pk-6e4190ba52",
+  "cat": "popup",
+  "title": "FabLabKids: Entdecke die Welt der Roboter und Programmierer",
+  "date": "2027-01-16",
+  "time": "Sa",
+  "loc": "FabLab München e.V.",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/fablabkids-entdecke-die-welt-der-roboter-und-programmierer-tickets-2000298405377",
+  "desc": "Workshop für unseren Programmiernachwuchs (Alter 5 bis 7 Jahre)",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198750117%2F120138891355%2F1%2Foriginal.20261126-163730?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4a9f1a7cd6d40afc5e918e557368225a"
+ },
+ {
+  "id": "pk-29035c337a",
+  "cat": "music",
+  "title": "We Found Love! • 2000s, 2010s, 2020s - Pop Hits Party • Strom München",
+  "date": "2027-01-16",
+  "time": "Sa",
+  "loc": "Strom",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/we-found-love-2000s-2010s-2020s-pop-hits-party-strom-munchen-tickets-2005632974216",
+  "desc": "Sounds like Rihanna, Shakira, Bad Bunny, Taylor Swift, Lady Gaga, Bruno Mars, Justin Bieber & more...",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188245062%2F539487482247%2F1%2Foriginal.20260705-195218?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cef032d4de2b07919004370118654e56"
+ },
+ {
+  "id": "pk-44a169a945",
+  "cat": "music",
+  "title": "Konzert der Band Dobranotch",
+  "date": "2027-01-16",
+  "time": "Sa",
+  "loc": "Kulturzentrum GOROD",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.com/e/konzert-der-band-dobranotch-tickets-2005131752047",
+  "desc": "Tanzbare jüdische, balkanische, Sinti- und Roma-Musik sowie Lieder auf Jiddisch.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198384854%2F3020887783948%2F1%2Foriginal.20261120-105813?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70bbb3f93a5708110df3b850a568ea7b"
+ },
+ {
+  "id": "pk-d958cea62e",
+  "cat": "music",
+  "title": "Terrably Funny! English Comedy Night @Terra",
+  "date": "2027-01-17",
+  "time": "So",
+  "loc": "Terra",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/terrably-funny-english-comedy-night-terra-tickets-2007891205647",
+  "desc": "An English Comedy Open-Mic every Sunday featuring Munich's funniest, wittiest and baddest comedians",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187277158%2F2308292224493%2F1%2Foriginal.20260619-155752?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.483&s=eb91c35d7198bc5ce25a881c7f6eafcb"
  },
  {
   "id": "se-303ee85302",
@@ -369,7 +537,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Politics%20and%20Business%20Networking%20%7C%20Elevating%20Your%20Potential",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794b82106d46876c790bf/images/ziNfFDk-cdNRC5bGEYxrLrapTRWSuyHDNwG6aNQaFYI.jpg"
+  "img": "https://serpapi.com/searches/6b38d8307fab93efd4854cab/images/gq18pLG4b3B4ryeSaGh8jj8oHcs42DmstuhCHHqYBA0.jpg"
+ },
+ {
+  "id": "pk-03d87e0e01",
+  "cat": "music",
+  "title": "Offshore Comedy – Stand Up by the boat",
+  "date": "2027-01-20",
+  "time": "Mi",
+  "loc": "Alte Utting",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/offshore-comedy-stand-up-by-the-boat-tickets-2006384302459",
+  "desc": "Come join us for a night of live English stand-up comedy in a mongolian tent—right next to a ship on a bridge in Munich!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196915994%2F2957369868281%2F1%2Foriginal.20261030-091209?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.548&fp-y=0.496&s=638d68ab42c9694a9216d30cd37b6450"
  },
  {
   "id": "se-8f22a43fc8",
@@ -393,7 +573,31 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Weinprobe%3A%20Wine%20%26%20Art%20Tasting%20%22South%20African%20New%20Year%20Special%22",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/reOvMxf8poktckkjFGm1AfTmak_RYcIBcfbvtgySzU4.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/0G-6Fx7I2UnQgBKCmifqzDpRCIxKFNPZMS61RRWWNE0.jpg"
+ },
+ {
+  "id": "pk-97dd129b32",
+  "cat": "music",
+  "title": "Festland Comedy - Stand Up Comedy beim Schiff!",
+  "date": "2027-01-21",
+  "time": "Do",
+  "loc": "Alte Utting",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/festland-comedy-stand-up-comedy-beim-schiff-tickets-2006384108880",
+  "desc": "Festland Comedy - Über den Straßen Münchens testen Profis und Newcomer ihr neuestes Material",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196916108%2F2957369868281%2F1%2Foriginal.20261030-091403?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.535&fp-y=0.52&s=f118bb9e67c76abc230d067d5602255f"
+ },
+ {
+  "id": "pk-3475115e53",
+  "cat": "popup",
+  "title": "APEROL SPRITZ NIGHT",
+  "date": "2027-01-21",
+  "time": "Do",
+  "loc": "Eataly Muenchen",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/aperol-spritz-night-tickets-2004379138961",
+  "desc": "Es wird bunt bei Eataly, wir feiern den beliebten Drink Aperol Spritz!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F434767519%2F266025923809%2F1%2Foriginal.20230105-113725?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=44%2C22%2C2116%2C1058&s=ffc11c6ddafd99fe8535510a0adab5d6"
  },
  {
   "id": "se-bc28e09c32",
@@ -417,7 +621,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Cheese",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/WpLnw_aT7J-L7RIlFbtv5Ghj2LT0ybko_bWU8bSK5vs.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/AOfnqsbvHGdoRNHE_2PZ5ZoZ3DrsjcHPRYMKSI5v58s.jpg"
  },
  {
   "id": "se-d608863265",
@@ -430,6 +634,18 @@
   "igUrl": "https://www.google.com/search?q=Finest%20Spirits",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzkwaxry9N_BG3gyD5dHgUO3YGWkoFVbGl8J2XwjlkHIbhoANhTLbKYZUb0uTI4n01b8KZI-tHUM8rf8g"
+ },
+ {
+  "id": "pk-59b2019b4b",
+  "cat": "popup",
+  "title": "Pop Girly Night • Milla • München",
+  "date": "2027-01-22",
+  "time": "Fr",
+  "loc": "Milla Club",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/pop-girly-night-milla-munchen-tickets-2005145685723",
+  "desc": "Your party with Power Pop by Zara, Gracie, Taylor, Sabrina and more!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186958672%2F2991870614721%2F1%2Foriginal.20260615-183948?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e443f350abb368731a5a8db212006e67"
  },
  {
   "id": "tm-Z698xZC2Z16vAF8Z_v",
@@ -466,6 +682,30 @@
   "igUrl": "https://www.google.com/search?q=Ladies%20Day%20Disco",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrKHNA2WRIUv1Xk8eCCZoCEWXWUKLrBtt-q7Ww-goxGhSiuNMXuSHkUcmzt0a5xbBLW8ZVpFJjQ4peMSg"
+ },
+ {
+  "id": "pk-1fe85730b1",
+  "cat": "music",
+  "title": "Venezianischer Maskenball der Kirnarra",
+  "date": "2027-01-23",
+  "time": "Sa",
+  "loc": "Bürgerhaus Haar",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/venezianischer-maskenball-der-kirnarra-tickets-2006797522411",
+  "desc": "Großer Galaball der Kirnarra mit Live Musik und Tanz sowie Tanz- und Showeinlagen unseres Prinzenpaars, unserer Garden und  Gastgarden.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200308306%2F1760144835283%2F1%2Foriginal.20261223-124030?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.206&s=e824bf8e5e59d897d5f6c30dff4d5865"
+ },
+ {
+  "id": "pk-0544c2dbdf",
+  "cat": "popup",
+  "title": "7th IEEE  Symposium on Joint Communications & Sensing + 2nd Winterschool",
+  "date": "2027-01-25",
+  "time": "Mo",
+  "loc": "Airbus Defence and Space GmbH",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/7th-ieee-symposium-on-joint-communications-sensing-2nd-winterschool-tickets-2004416884860",
+  "desc": "Check out the Website of both Events: https://jcns-symposium.org/",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197338461%2F2121492314693%2F1%2Foriginal.20261105-122059?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.023&fp-y=0.513&s=0f1b3b46eb752955bcc9e876c8c786ed"
  },
  {
   "id": "se-4595779bd4",
@@ -513,7 +753,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Antipasti%20%26%20Wein",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7Y_CWiBNUVPZUb4-yln-DqG4k7ooi849S9Tw-7Jl0VucGtbwM_JAN_fGOESyZAJ6-sqUk2tU-8s65Pms"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXuutEvZJKeov10aIIwd2Qlyw.jpg"
  },
  {
   "id": "se-e65be2feca",
@@ -525,7 +765,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Aperitivo%20all%E2%80%99Eataliana%3A%20Lernen%20%26%20Gemeinsam%20Genie%C3%9Fen",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkiTvXykhZhcAU43SkrDaOkvAB9F2e60la8VeMJEhAwTEZv5hsmp2b5IUKAZNBFTSepWOweYcukI1oQQI"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXup8ww5KUo2Jah0rB560ulwY.jpg"
  },
  {
   "id": "se-bb5b778c94",
@@ -549,7 +789,43 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Lehel",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuRZ6mI3un6oaTw5IGg2Y15oWpaJ-4eHV5RgxFPGztpzU2FEWmwL7fb8e7egUiwiqkJkspYlly4paNrYc"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXuhV746_InhOLXHPMvCFpnSU.jpg"
+ },
+ {
+  "id": "pk-5f320151f0",
+  "cat": "music",
+  "title": "ANYALISE • The Body Club Night • Ampere München",
+  "date": "2027-01-29",
+  "time": "Fr",
+  "loc": "Ampere",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/anyalise-the-body-club-night-ampere-munchen-tickets-2005788513438",
+  "desc": "the fan night featuring ''The Body'' edits & your favorite y2k pop & queer anthems.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061537%2F3000885310945%2F1%2Foriginal.20261202-142453?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=861e3fcda32fcdbed2eda0d2beaf4096"
+ },
+ {
+  "id": "pk-d0d45872d6",
+  "cat": "music",
+  "title": "THE WINTERFEST 2027 – Hip Hop, R&B & Afrohouse | Ampere München",
+  "date": "2027-01-30",
+  "time": "Sa",
+  "loc": "Ampere",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/the-winterfest-2027-hip-hop-rb-afrohouse-ampere-munchen-tickets-2004530772501",
+  "desc": "THE WINTERFEST 2027 im Ampere München – Hip Hop, R&B, Afro House, Amapiano & Edits mit Dino Might, Sonix, Preecie, Sidekickz & Dinho",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200253843%2F660092003353%2F1%2Foriginal.20261222-075305?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=29658d87c14e13dca174cc9c0bc121b0"
+ },
+ {
+  "id": "pk-c4d1a3a069",
+  "cat": "music",
+  "title": "Pedja Medenica Live!",
+  "date": "2027-01-30",
+  "time": "Sa",
+  "loc": "Park Palast Event Center",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/pedja-medenica-live-tickets-2002699605431",
+  "desc": "Pedja Medenica Live!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194798620%2F229145853881%2F1%2Foriginal.20261001-084611?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4b3fc6878a6b6e06083cd4f49a72f9b5"
  },
  {
   "id": "tm-Z698xZC2Z16evJ7N0E",
@@ -621,7 +897,43 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20%26%20Food%20Walking%20Tour%20Dreim%C3%BChlenviertel%20%7C%20Munich%20Wine%20Rebels",
   "desc": "Gefunden über Google Events.",
-  "img": "https://serpapi.com/searches/6b3794bd6a1f111de96f1079/images/reOvMxf8poktckkjFGm1Ab3EDRr07cp5F2-uRJXwc9k.jpg"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXuvo6_qZ7c3Ph2hUIkPgHY8Q.jpg"
+ },
+ {
+  "id": "pk-0dbaa57954",
+  "cat": "popup",
+  "title": "Traditionelle Medizinerball, nicht nur für Mediziner (da nur Motto)",
+  "date": "2027-02-05",
+  "time": "Fr",
+  "loc": "Hotel Bayerischer Hof",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/traditionelle-medizinerball-nicht-nur-fur-mediziner-da-nur-motto-tickets-2004211219710",
+  "desc": "Der Ball mit über 80 Mitwirkende einizigartige Shows und tanzen, flanieren und gesehen werden",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F899843513%2F227491417329%2F1%2Foriginal.20241115-155003?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C58%2C960%2C480&s=1d4b3a115523f84a71d961fc059e679c"
+ },
+ {
+  "id": "pk-fdcbcdff87",
+  "cat": "popup",
+  "title": "Familienzeit-Workshop | Druck dich glücklich! | ab 3 J. m. erw. Begleitung",
+  "date": "2027-02-05",
+  "time": "Fr",
+  "loc": "MIXT Kinderkunsthaus gGmbH",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/familienzeit-workshop-druck-dich-glucklich-ab-3-j-m-erw-begleitung-tickets-2004279349488",
+  "desc": "Workshop | Druck dich glücklich! | Kinder ab 3 Jahren mit Begleitung",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1118819923%2F200674814992%2F1%2Foriginal.20250909-145339?w=400&auto=format%2Ccompress&q=75&sharp=10&s=1a077f3ee24ba3b07cce1cb6c8f57ac4"
+ },
+ {
+  "id": "pk-ab7b91ccf4",
+  "cat": "popup",
+  "title": "Noć Hrvatske Dijaspore",
+  "date": "2027-02-06",
+  "time": "Sa",
+  "loc": "Löwenbräukeller - Das Original",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/noc-hrvatske-dijaspore-tickets-2007429286033",
+  "desc": "Noć Hrvatske Dijaspore",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200127759%2F229145853881%2F1%2Foriginal.20261219-203021?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=af6021f7f8ac3a7f59f6950a3102dbda"
  },
  {
   "id": "tm-Z698xZC2Z16v7z7yeZ",
@@ -634,6 +946,18 @@
   "igUrl": "https://www.ticketmaster.de/event/yungpalo-the-neon-tour-tickets/1138139080?language=en-us",
   "desc": "Music · Hip-Hop/Rap in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/a73/32f25fbd-e065-4ac2-961b-41eeb1493a73_SOURCE"
+ },
+ {
+  "id": "pk-594241fd21",
+  "cat": "popup",
+  "title": "Pierluca Mariti - ABBI PAZIENZA | Monaco",
+  "date": "2027-02-07",
+  "time": "So",
+  "loc": "The Jungle Comedy Club",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/pierluca-mariti-abbi-pazienza-monaco-tickets-2004123407060",
+  "desc": "Il nuovo spettacolo comico di Pierluca Mariti: un viaggio tra le nevrosi di una società che corre senza sosta.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196928443%2F2929601923841%2F1%2Foriginal.20261030-140618?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7b42e64da22189b8548c18fe67fe759d"
  },
  {
   "id": "tm-Z698xZC2Z1kbg_ov0",
@@ -658,6 +982,18 @@
   "igUrl": "https://www.ticketmaster.de/event/og-lu-alle-chayas-alle-bitches-tour-2027-tickets/881841089?language=en-us",
   "desc": "Music · Hip-Hop/Rap in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/1a1/2305696e-33df-4028-9813-29f719e831a1_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+ },
+ {
+  "id": "pk-a129243a19",
+  "cat": "music",
+  "title": "Westside Gunn Live in Munich",
+  "date": "2027-02-10",
+  "time": "Mi",
+  "loc": "Backstage Kulturzentrum",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.com/e/westside-gunn-live-in-munich-tickets-2003435828494",
+  "desc": "Westside Gunn is set to perform live in Munich feat. Smoke DZA, Brother Tom Sos, Feed The Family & DJ Relly Rell on february 10th 2027.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195856565%2F234361575136%2F1%2Foriginal.20261015-112339?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b243ca6ec8c345af06793a49cea64dba"
  },
  {
   "id": "tm-Z698xZC2Z16eeZAo8o",
@@ -693,7 +1029,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wild%2C%20lebendig%20%26%20nachhaltig%20%E2%80%93%20Naturweine%20kennenlernen%20%28Weintasting/%20Weinverkostung%29",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUiJQ7gIECGoN1QUPI1A2GIweTsU7g5wU-XVvXIoorVm3TTbyo_-TIhch7vTYURAbNBXq05TyEEv7_5yA"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXus1uJ7gdUNTY0_J1YbRHug4.jpg"
  },
  {
   "id": "tm-Z698xZC2Z1kvoGzqw",
@@ -816,6 +1152,18 @@
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROnFr5LxkwTCvoYRwLSFr3PAOHKlpnsq3IVzHhGWlYI8wUspbrbiIaBhP03qUIPg10Xc48YX_SPfWGARE"
  },
  {
+  "id": "pk-936af7e890",
+  "cat": "music",
+  "title": "Ü60 PARTY– LEGENDEN UNTER SICH - Sa, 20.2. von 19-23 Uhr Filmcasino",
+  "date": "2027-02-20",
+  "time": "Sa",
+  "loc": "Filmcasino",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/u60-party-legenden-unter-sich-sa-202-von-19-23-uhr-filmcasino-tickets-2003943169966",
+  "desc": "München bekommt ein Event für die Generation, die Ausgehen noch richtig gelernt hat: Die Ü60 PARTY – Legenden unter sich.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196641178%2F327467203069%2F1%2Foriginal.20261026-224921?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ec0fb53901ffadc47d2e7c4ca742c080"
+ },
+ {
   "id": "se-c2b7ba56ff",
   "cat": "popup",
   "title": "Community Dance",
@@ -825,7 +1173,7 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Community%20Dance",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXoS49PMNzhR45YwJuXUf_SYOhq4pI16vKYW8QH0cmG2Xa6O4Gsx1i6vlfd2WoGhBe7QIeSENsvSW5X4c"
+  "img": "https://serpapi.com/searches/6b38d8311a5b5e3d3c0734fa/images/dGmpOmEMgJBX6ZZDcQWYmtwOK4kRD5Z4mHCOehso-fA.jpg"
  },
  {
   "id": "tm-Z698xZC2Z16v0zA740",
@@ -888,6 +1236,18 @@
   "img": "https://s1.ticketm.net/dam/a/c56/73108d81-6326-48dd-b276-5ff00e842c56_SOURCE"
  },
  {
+  "id": "pk-42ac9523c0",
+  "cat": "popup",
+  "title": "FabLabKids: 3D-Kids - 3D-Modellierung und 3D-Druck",
+  "date": "2027-02-27",
+  "time": "Sa",
+  "loc": "FabLab München e.V.",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/fablabkids-3d-kids-3d-modellierung-und-3d-druck-tickets-2005359893424",
+  "desc": "Wolltest Du immer schon wissen, wie ein 3D-Drucker funktioniert und wie du Deine Ideen mit dem 3D-Drucker umsetzen kannst?",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F109286307%2F113795659389%2F1%2Foriginal.jpg?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C66%2C1134%2C567&s=585d7da6245f28fee654fafd731fb226"
+ },
+ {
   "id": "tm-Z698xZC2Z16vJppdv4",
   "cat": "music",
   "title": "Melrose Avenue - UK / EU Tour 2027",
@@ -898,6 +1258,30 @@
   "igUrl": "https://www.ticketmaster.de/event/melrose-avenue-uk-eu-tour-2027-tickets/1996583055?language=en-us",
   "desc": "Music · Metal in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/785/bfb40035-e524-42df-a3c7-754b79145785_SOURCE"
+ },
+ {
+  "id": "pk-5a66acb2d6",
+  "cat": "popup",
+  "title": "Female Longevity Festival 2027",
+  "date": "2027-03-04",
+  "time": "Do",
+  "loc": "Munich Urban Colab",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/female-longevity-festival-2027-tickets-1999663403068",
+  "desc": "Keynotes, Masterclasses & Networking rund um Frauengesundheit und Longevity. Am 4.3.2027 in München – sei dabei!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171873360%2F1128600364553%2F1%2Foriginal.20251127-134425?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C69%2C800%2C400&s=d1f4c0ab875a23e87fde42fb5f229baf"
+ },
+ {
+  "id": "pk-eb91d7e997",
+  "cat": "music",
+  "title": "Matija Cvek Live!",
+  "date": "2027-03-05",
+  "time": "Fr",
+  "loc": "Freiheitshalle",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/matija-cvek-live-tickets-2005024617605",
+  "desc": "Matija Cvek Live!  -  München 2027",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198233358%2F229145853881%2F1%2Foriginal.20261118-113854?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.901&fp-y=0.504&s=a3a47a71f6e7c3c307bfb7650ed56821"
  },
  {
   "id": "tm-Z698xZC2Z1kJpovqg",
@@ -945,7 +1329,19 @@
   "ig": "",
   "igUrl": "https://www.google.com/search?q=Wine%20Fair",
   "desc": "Gefunden über Google Events.",
-  "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR5TlBDazua_M-7_TqpyWayN9PfRsXGnsY9vzeY0ZGTBHxKoNK7QzEUbavjGRegFngO3Es7ZWpFc_VUVs"
+  "img": "https://serpapi.com/searches/6b38d8372bcc24e5eea0e3ac/images/GDYYuUPOdi5cL_v3iWuXulysTWUeSogKly14HQe8DkU.png"
+ },
+ {
+  "id": "pk-5fcb43a4ce",
+  "cat": "music",
+  "title": "CREATE FESTIVAL 2027 – Make Your Next Move | sheciety × Fortunalista",
+  "date": "2027-03-06",
+  "time": "Sa",
+  "loc": "Sofitel Hotel München Bayerpost",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/create-festival-2027-make-your-next-move-sheciety-fortunalista-tickets-2004830999488",
+  "desc": "Finanzen, KI, Karriere & Mindset. Ein Tag für Frauen, die mehr wollen und endlich ins Handeln kommen. Make your next move!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199891517%2F1511514954293%2F1%2Foriginal.20261216-092111?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=672aff953619722e407494fe57ce6678"
  },
  {
   "id": "tm-Z698xZC2Z16voE8vjN",
@@ -960,6 +1356,18 @@
   "img": "https://s1.ticketm.net/dam/a/0b1/04402fba-f400-4ded-baa1-9a72f81690b1_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
+  "id": "pk-1d12ca3ec3",
+  "cat": "popup",
+  "title": "Enviolo Retail Training München | Season 2026-2027",
+  "date": "2027-03-09",
+  "time": "Di",
+  "loc": "Panasonic Automotive & Industrial Systems Europe GmbH",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.nl/e/enviolo-retail-training-munchen-season-2026-2027-tickets-1997677653638",
+  "desc": "Enviolo Retail Training München | Season 2026-2027",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190798653%2F3009825530456%2F1%2Foriginal.20260811-140119?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=74d4e642082d435867d4b4ed42d53fa6"
+ },
+ {
   "id": "tm-Z698xZC2Z1kJk_xPs",
   "cat": "music",
   "title": "oskar med k",
@@ -970,6 +1378,18 @@
   "igUrl": "https://www.ticketmaster.de/event/oskar-med-k-tickets/986662971?language=en-us",
   "desc": "Music · Dance/Electronic in . Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/bd5/36a372c9-6b7e-4d03-a7e3-5e52c843cbd5_SOURCE"
+ },
+ {
+  "id": "pk-c8716745f7",
+  "cat": "popup",
+  "title": "FabLabFun - 3D-Modellieren (für 3D-Druck)",
+  "date": "2027-03-11",
+  "time": "Do",
+  "loc": "FabLab München e.V.",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/fablabfun-3d-modellieren-fur-3d-druck-tickets-2005360398936",
+  "desc": "DIY-Abend - Schnupper-Kurs - Maker-Event",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1175924351%2F120138891355%2F1%2Foriginal.20260127-065323?w=400&auto=format%2Ccompress&q=75&sharp=10&s=2b006cc21994beb58d82dad854c438b2"
  },
  {
   "id": "tm-Z698xZC2Z1k_ap30U",
@@ -994,6 +1414,30 @@
   "igUrl": "https://www.google.com/search?q=Shine%202027",
   "desc": "Gefunden über Google Events.",
   "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ42yn030-qKmoi4RMVcI54pwKdq7FxlFB_WfmzJwXZrP0GOfzR2oD0QFfpbdwKhwqUHkujFPtWvWs0dNs"
+ },
+ {
+  "id": "pk-ebc76c4577",
+  "cat": "music",
+  "title": "Rap Über Hass - Party • Fr, 12.03.27 • Strom München",
+  "date": "2027-03-12",
+  "time": "Fr",
+  "loc": "Strom",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/rap-uber-hass-party-fr-120327-strom-munchen-tickets-2003908898459",
+  "desc": "Hier kannst du eine Nacht lang vollkommen eskalieren und im Club zu den besten Deutschrap-und Raverap-Songs feiern.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189199752%2F539487482247%2F1%2Foriginal.20260720-093310?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4791a5858ebf0e36593d1126fb22593e"
+ },
+ {
+  "id": "pk-605b6a8004",
+  "cat": "popup",
+  "title": "Familienzeit-Workshop: Coole Collagen",
+  "date": "2027-03-12",
+  "time": "Fr",
+  "loc": "MIXT Kinderkunsthaus gGmbH",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/familienzeit-workshop-coole-collagen-tickets-2004280424704",
+  "desc": "Familienzeit-Workshop: Coole Collagen | Für 3- bis 6-Jährige mit erwachsener Begleitung",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F194650089%2F200674814992%2F1%2Foriginal.20211201-160357?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C800%2C400&s=ca0c70d9ed26f9668a8252ad81551988"
  },
  {
   "id": "tm-Z698xZC2Z1ka-ZPa_",
@@ -1344,6 +1788,18 @@
   "img": "https://s1.ticketm.net/dam/a/714/f7eb2dd6-5959-4c55-8276-6e26af72e714_TABLET_LANDSCAPE_LARGE_16_9.jpg"
  },
  {
+  "id": "pk-0c8ae8bfa1",
+  "cat": "music",
+  "title": "Munich Job Fair",
+  "date": "2027-04-22",
+  "time": "Do",
+  "loc": "meetinn Conference Center Munich Neuaubing",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.co.uk/e/munich-job-fair-tickets-1988984302591",
+  "desc": "Munich Job Fair Spring 2027 — Careers Across All Industries. Meet employers across technology, sales, marketing, HR, finance.",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199058836%2F9525207965%2F1%2Foriginal.20261202-133826?w=400&auto=format%2Ccompress&q=75&sharp=10&s=3f76c797da444dafb2cfbd52c19603af"
+ },
+ {
   "id": "tm-Z698xZC2Z1ku-q-38",
   "cat": "popup",
   "title": "NIGHT of the JUMPs - Freestyle MX World Championship 2027",
@@ -1450,6 +1906,30 @@
   "igUrl": "https://www.ticketmaster.de/event/greta-van-fleet-into-the-beginning-tickets/1124094012?language=en-us",
   "desc": "Music · Rock in Olympiahalle. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/d39/045f547d-bf0c-45fb-8b53-0723109d4d39_SOURCE"
+ },
+ {
+  "id": "pk-8b4cf36e1a",
+  "cat": "popup",
+  "title": "Megamarsch 100/24 München 2027",
+  "date": "2027-05-15",
+  "time": "Sa",
+  "loc": "Eichthalstraße",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/megamarsch-10024-munchen-2027-tickets-1989978590533",
+  "desc": "Sei dabei!",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200463279%2F2989239936984%2F1%2Foriginal.20261228-080251?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9c4e26af340584171752e5db9b5ae893"
+ },
+ {
+  "id": "pk-229377c25b",
+  "cat": "popup",
+  "title": "KINKY CONTACT DAY & NIGHT FESTIVAL",
+  "date": "2027-05-16",
+  "time": "So",
+  "loc": "Nachtgalerie Openair & Indoor",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/kinky-contact-day-night-festival-tickets-2004701330645",
+  "desc": "OPENAI & INDOOR FESTIVAL",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197756580%2F2368647695933%2F1%2Foriginal.20261111-105603?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=88db968a9b3e9db5edd4a4b575a12a67"
  },
  {
   "id": "tm-Z698xZC2Z16v8eJZr7",
@@ -1680,6 +2160,18 @@
   "img": "https://s1.ticketm.net/dam/a/42d/9f11dd24-d1ea-493f-a286-f57136aaa42d_SOURCE"
  },
  {
+  "id": "pk-280a4d0465",
+  "cat": "music",
+  "title": "Dragana Mirković & Saša Matić Live!",
+  "date": "2027-06-19",
+  "time": "Sa",
+  "loc": "Löwenbräukeller - Das Original",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/dragana-mirkovic-sasa-matic-live-tickets-2004824864137",
+  "desc": "Veče uz Draganu Mirković i Sašu Matića",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200358801%2F229145853881%2F1%2Foriginal.20261224-160059?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.056&fp-y=0.495&s=a7eb647199b3e22dd357ddbd5b5a63e8"
+ },
+ {
   "id": "tm-Z698xZC2Z1kqvO_bS",
   "cat": "music",
   "title": "Rod Stewart - \"The Final Encore\"",
@@ -1738,6 +2230,18 @@
   "igUrl": "https://www.ticketmaster.de/event/oasis-live-27-%7C-ticket--hotel-packages-tickets/1641747540?language=en-us",
   "desc": "Music · Rock in Allianz Arena. Tickets & Infos über Ticketmaster.",
   "img": "https://s1.ticketm.net/dam/a/19e/875424a1-1ace-4e57-a098-cc1baa60f19e_SOURCE"
+ },
+ {
+  "id": "pk-2033ae4540",
+  "cat": "music",
+  "title": "RAVE AM SEE 2027",
+  "date": "2027-07-03",
+  "time": "Sa",
+  "loc": "Andys Seehäusl",
+  "ig": "",
+  "igUrl": "https://www.eventbrite.de/e/rave-am-see-2027-tickets-1993264407500",
+  "desc": "DER EINZIGE RAVE AM SEE IN MÜNCHEN",
+  "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188233438%2F2368647695933%2F1%2Foriginal.20260705-150628?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=32f55c7b4470858ffcf4ffd348ea5442"
  },
  {
   "id": "tm-Z698xZC2Z1ke8jzaO",

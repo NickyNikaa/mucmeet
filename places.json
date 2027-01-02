@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2027-01-01T11:58:21.361Z",
+  "generatedAt": "2027-01-02T10:58:31.653Z",
   "curated": 106,
   "osm": 800,
   "total": 859
@@ -12232,7 +12232,8 @@
    ],
    "exclusivity": 1,
    "features": [
-    "terrace"
+    "terrace",
+    "vegan"
    ],
    "pitch": "Aus OpenStreetMap. greek · Riesenfeldstraße · geöffnet: Mo-Su 16:00+",
    "bookingUrl": "https://www.nureinmalleben.de/",
